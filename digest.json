@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-11-29",
+   "window": "Nov 28, 2026",
+   "note": "Another thin holiday-weekend window with no ED drug RCTs, so this issue runs 8 picks led by observational work. The EM items are a HEMS cohort on fentanyl during RSI for TBI, a two-center study of reversal in small parafalcine subdural bleeds, a 19-trial network meta-analysis of stroke thrombolytics, an AJEM audit of ED nerve block complications and an AJEM review of sepsis response teams. A vancomycin-during-TTM cohort, a Spanish ICU pharmacist registry and a nimodipine suspension stability study round it out.",
+   "bottom_line": [
+    "In 423 prehospital RSIs for TBI, fentanyl as an induction adjunct was linked to lower in-hospital mortality and fewer post-laryngoscopy BP spikes, but more BP drops. Use it, at reduced doses with a pressor ready, rather than skip it out of hypotension fear.",
+    "Continuous-infusion vancomycin levels ran higher during targeted temperature management (aOR 2.6 for a higher level category; 46% above range vs 31%). Check a level early and adjust down in cooled post-arrest patients.",
+    "Of 603 ED physician-performed nerve blocks, there was one possible LAST case and no infections, bleeds or nerve injuries. Block programs look safe, provided max mg/kg limits and lipid emulsion are in place."
+   ],
+   "articles": [
+    {
+     "topic": "RSI / Traumatic brain injury",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Fentanyl during prehospital RSI for TBI was linked to lower mortality, with fewer BP spikes but more BP drops",
+     "title": "Association between fentanyl use and mortality during prehospital emergency anaesthesia in traumatic brain injury - a retrospective cohort study.",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "pub_date": "Sep 2026",
+     "population": "423 TBI patients intubated by 1 helicopter EMS unit (353 given fentanyl, 70 not), 2014–2022",
+     "pmid": "43104539",
+     "summary": "After logistic regression adjustment, fentanyl as an anesthetic adjuvant was associated with lower death before discharge (OR 0.38, 95% CI 0.17–0.82). The share of patients leaving the 130–180 mm Hg SBP zone didn't differ, but fentanyl patients had fewer post-intubation BP rises of 10% or 20% (18% and 9% vs 41% and 27%) and more falls (48% and 33% vs 30% and 19%). The authors note large baseline differences, so treatment selection likely explains part of the effect.",
+     "why": "Blunting the laryngoscopy pressor surge protects against ICP spikes in TBI, but hypotension is just as harmful. ED pharmacists can suggest fentanyl about 1–3 mcg/kg given 3 minutes before induction, reduced induction-agent doses and push-dose phenylephrine or norepinephrine drawn up before the tube goes in."
+    },
+    {
+     "topic": "Anticoagulant reversal / Traumatic SDH",
+     "study_type": "Retrospective cohort (2 trauma centers)",
+     "takeaway": "Reversing anticoagulation didn't change hemostasis in small, isolated parafalcine subdural bleeds in alert patients",
+     "title": "Effect of anticoagulation reversal on hemostasis in traumatic isolated parafalcine subdural hematoma.",
+     "journal": "J Clin Neurosci",
+     "pub_date": "Nov 2026",
+     "population": "53 anticoagulated adults (median age 78, median GCS 15, mean SDH thickness 4.1 mm) with an isolated traumatic parafalcine SDH, 2 US trauma centers, 2016–2024",
+     "pmid": "43103248",
+     "summary": "Thirty-five patients got reversal and 18 didn't. The first repeat head CT showed hemostasis in 91.4% with reversal vs 88.9% without, and no patient needed neurosurgery. Hematoma growth over 35%, rescue reversal and death or hospice each occurred in at most one patient. The sample was far too small to prove that skipping reversal is safe.",
+     "why": "Parafalcine SDHs rarely expand, so this adds to the case for a more selective approach than reflexive 4F-PCC or andexanet in neurologically intact patients with tiny bleeds. Until larger data arrive, ED pharmacists can help the team weigh bleed location, size, GCS and last DOAC dose, and avoid the thrombotic risk and cost of reversal when it adds little."
+    },
+    {
+     "topic": "Stroke / Thrombolytic choice",
+     "study_type": "Network meta-analysis (19 RCTs)",
+     "takeaway": "Tenecteplase and reteplase gave slightly better 90-day recovery than alteplase, without more brain bleeding",
+     "title": "Comparison of intravenous thrombolysis agents for acute ischemic stroke: a systematic review and network meta-analysis.",
+     "journal": "Front Pharmacol",
+     "pub_date": "2026",
+     "population": "19 RCTs, 14,464 patients with acute ischemic stroke treated within 4.5 hours, comparing alteplase, tenecteplase, reteplase, prourokinase, staphylokinase and placebo",
+     "pmid": "43105420",
+     "summary": "Compared with alteplase, reteplase raised the chance of an excellent 90-day outcome (mRS 0–1; RR 1.13, 95% CI 1.06–1.19), and tenecteplase did so modestly (RR 1.04, 95% CI 1.00–1.08). Symptomatic ICH didn't differ among reteplase, tenecteplase and alteplase, while prourokinase had less sICH than tenecteplase (RR 0.23). Mortality and any ICH didn't differ. The network was star-shaped around alteplase with no head-to-head trials among newer agents, and several agents were studied mostly in China.",
+     "why": "Supports the US shift to tenecteplase (0.25 mg/kg single bolus, max 25 mg), which is also simpler and faster to give than an alteplase bolus plus 1-hour infusion. Reteplase and prourokinase aren't used for stroke in the US. Pharmacists should guard against confusing the 0.25 mg/kg stroke dose with the higher weight-tiered MI dose."
+    },
+    {
+     "topic": "Acute pain / Regional anesthesia",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Emergency physician nerve blocks had one possible LAST case in 603 and no infections, bleeds or nerve injuries",
+     "title": "Complication rates of emergency physician-performed regional anesthesia in emergency department and inpatient settings: a retrospective cohort study.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Nov 2026",
+     "population": "603 ultrasound-guided nerve blocks by emergency physicians (438 in ED patients, 165 in inpatients), 1 US tertiary center, Aug 2022–Apr 2026",
+     "pmid": "43103895",
+     "summary": "Digital, hematoma, dental, facial and similar minor blocks were excluded. One possible case of local anesthetic systemic toxicity occurred (0.17%), with cardiovascular deterioration about 6 hours after the block and several competing explanations. No infections, clinically significant bleeding or nerve injuries were documented, with an upper 95% confidence limit of 0.61% for each. Follow-up was whatever the chart captured, so delayed problems could be missed.",
+     "why": "Adds safety data for opioid-sparing ED blocks such as fascia iliaca and serratus anterior, including when EPs block admitted patients. Pharmacists can own the guardrails: a max-dose calculator (e.g., bupivacaine 2.5 mg/kg, ropivacaine 3 mg/kg), a LAST kit with 20% lipid emulsion, and alerts for duplicate local anesthetic orders."
+    },
+    {
+     "topic": "Sepsis / Response teams",
+     "study_type": "Systematic review (19 studies)",
+     "takeaway": "ED sepsis response teams sped antibiotics and improved bundle compliance, but mortality effects were inconsistent",
+     "title": "Sepsis response team architecture in the emergency department: A systematic review of process reliability and patient outcomes.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Nov 2026",
+     "population": "19 studies of team-based sepsis interventions in adult EDs, 2010–2025",
+     "pmid": "43103198",
+     "summary": "Interventions were grouped into sepsis identification, team activation, task delegation and treatment delivery. Sepsis response teams and nurse-driven protocols were linked to better adherence to lactate, blood culture, antibiotic and fluid bundle items and shorter time to antibiotics, especially where baseline compliance was low. Effects on mortality, ICU admission and length of stay were inconsistent, likely because team makeup, activation criteria and authority varied widely. The synthesis was narrative, with no pooled estimates.",
+     "why": "Faster antibiotics is where a pharmacist on the response team pays off: real-time drug selection based on allergy and culture history, IV push beta-lactams and full loading doses. When building or refreshing a sepsis alert, pharmacists can make medication tasks an explicit delegated role."
+    },
+    {
+     "topic": "Resuscitation / Post-arrest PK",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Continuous-infusion vancomycin levels ran higher during targeted temperature management, with more supratherapeutic levels",
+     "title": "Vancomycin Exposure During Continuous Infusion in Critically Ill Patients Receiving Targeted Temperature Management.",
+     "journal": "Drug Des Devel Ther",
+     "pub_date": "2026",
+     "population": "310 emergency ICU patients on continuous-infusion vancomycin (536 levels, 97 during TTM), 1 Beijing hospital, Jan 2022–Apr 2026",
+     "pmid": "43104851",
+     "summary": "Levels drawn at least 48 hours into therapy were classed as below (under 16.7 mg/L), within or above (over 25 mg/L) a range matching an AUC of 400–600. During TTM, 46% of levels were above range vs 31% outside TTM, and 24% vs 34% were below. TTM was associated with a higher level category (adjusted OR 2.60, 95% CI 1.38–4.88), with similar odds at 33–34 °C and 34–35 °C. The mean difference in concentration (about 1.9 mg/L) wasn't significant, and only about a third of levels were in range in either group.",
+     "why": "Hypothermia slows renal clearance, so the usual vancomycin dose can overshoot in cooled post-arrest patients, many of whom get it for aspiration pneumonia. ED and ICU pharmacists can give the full loading dose, then check a level early (within 24 hours) and reduce the infusion rate, especially as AKI often follows arrest."
+    },
+    {
+     "topic": "Pharmacist-led care / Critical care",
+     "study_type": "Prospective multicenter registry",
+     "takeaway": "ICU pharmacists in 37 Spanish units made 3,256 interventions in 8 weeks, and 94% were accepted",
+     "title": "Pharmaceutical interventions in Spanish intensive care units: Results from the National Multicenter FARMACRITIC registry.",
+     "journal": "Farm Hosp",
+     "pub_date": "Nov 2026",
+     "population": "1,810 critically ill adults in 37 Spanish ICUs, 8-week prospective recording period",
+     "pmid": "43103853",
+     "summary": "Sepsis or septic shock was the leading admission reason (29%). Anti-infectives were involved in 39% of interventions and high-risk medications in 21%, and 58% of interventions were proactive. The most common types were overdosing from the wrong dose or interval (12.8%), therapeutic drug monitoring (10.6%), continuing home therapy at reconciliation (9.3%) and underdosing (8.4%). Physicians accepted 94.2% of recommendations; the study didn't measure patient outcomes.",
+     "why": "Gives a standardized taxonomy and benchmark numbers for documenting pharmacist work, useful for justifying ED or critical care pharmacist positions. The same mix, dose adjustment for organ dysfunction, TDM and reconciliation, describes what ED pharmacists do for boarding ICU patients."
+    },
+    {
+     "topic": "Neuro emergencies / Nimodipine",
+     "study_type": "Compounding stability study",
+     "takeaway": "A compounded nimodipine suspension stayed stable for 3–4 weeks and passed through feeding tubes without clogging",
+     "title": "Development and stability evaluation of extemporaneously compounded nimodipine oral suspension.",
+     "journal": "J Pharm Pharm Sci",
+     "pub_date": "2026",
+     "population": "Laboratory study of nimodipine suspension in 1:1 ORA-Plus/ORA-Sweet stored refrigerated or at room temperature for 28 days",
+     "pmid": "43105016",
+     "summary": "HPLC showed the suspension kept 90–110% of its labeled strength for 3 weeks refrigerated and 4 weeks at room temperature. Compared with tablets crushed in water, it had better physical stability (zeta potential −21 vs −8 mV; sedimentation volume 0.99 vs 0.26), a shear-thinning flow suited to tube delivery, and more than 98% drug recovery through standard feeding tubes with no occlusion. Bioavailability in patients wasn't tested.",
+     "why": "Nimodipine 60 mg every 4 hours for 21 days is standard after aneurysmal SAH, and intubated or dysphagic patients often can't take capsules. Never draw capsule contents into an IV syringe (IV injection has caused deaths); an oral suspension like this, or the commercial oral solution, gives a safer enteral option."
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "window": "Nov 27, 2026",
    "note": "A thin post-Thanksgiving window with no ED drug RCTs and almost nothing from the core EM or pharmacy journals, so this issue runs 8 picks led by observational work. The EM items are an Ontario survey of hyaluronidase stocking, an OPTPRESS septic shock secondary analysis, a pediatric anaphylaxis epinephrine series, a snakebite coagulopathy cohort and a case against routine benzonatate. A COMBINE-AF patient-level meta-analysis, a factor XIa inhibitor meta-analysis and a psychiatric ADR study round it out.",
@@ -1137,114 +1245,6 @@
      "pmid": "43042756",
      "summary": "Primary prophylaxis likely reduced infection risk (RR 0.64, 95% CI 0.49–0.83; moderate certainty). It made little or no difference to overall survival (HR 0.85, low certainty) or to all-cause mortality during chemotherapy (RR 0.92, moderate certainty). Bone pain was likely much more common (RR 3.55). No trial reported quality of life.",
      "why": "Explains a common ED complaint: severe bone pain a few days after pegfilgrastim, which often responds to an NSAID or loratadine. In febrile neutropenia, prior G-CSF doesn't change the need for antipseudomonal antibiotics within 1 hour."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "window": "Nov 16, 2026",
-   "note": "A thin Monday window for ED pharmacotherapy, with no ED drug RCTs, so this issue runs 8 picks with several reviews. The EM items are a sickle cell analgesia-timing study, a trauma anticoagulation review, a poison center mushroom series and an ICU sepsis antibiotic dosing review. Two large pediatric obesity RCTs (NEJM, JAMA), a stewardship de-escalation cohort and a QT interaction study fill out the rest.",
-   "bottom_line": [
-    "A colored EHR flag for sickle cell patients didn't speed first opioid doses for vaso-occlusive crisis (about 66–72 minutes either way). Getting under the 60-minute goal likely takes nurse-initiated or pharmacist-built standing protocols, not a passive alert.",
-    "Rapid-onset sweating, drooling and GI symptoms after foraged mushrooms point to muscarine; atropine reverses the dangerous bradycardia and hypotension, and severe cases can die before reaching care.",
-    "In a high-resistance hospital, de-escalation was withheld in nearly half of patients whose cultures allowed it, while patients who were de-escalated had fewer adverse events and less AKI. That gap is a ready-made target for stewardship pharmacists."
-   ],
-   "articles": [
-    {
-     "topic": "Acute pain / Sickle cell",
-     "study_type": "Pre/post implementation",
-     "takeaway": "A passive EHR color flag didn't shorten time to first opioid for sickle cell vaso-occlusive crisis",
-     "title": "Impact of an electronic health record visual cue on time to analgesia in patients with sickle cell in vaso-occlusive crisis.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Oct 2026",
-     "population": "841 ED encounters from 168 adults with sickle cell VOC, 1 large US urban academic ED, 1 year",
-     "pmid": "43038892",
-     "summary": "The ED added a salmon-colored EHR marker to identify patients with sickle cell disease and prompt faster treatment of pain crises. Mean time from arrival to first opioid was 66.3 minutes before and 71.7 minutes after (adjusted difference +2.5 minutes, 95% CI −4.2 to 9.2). The odds of getting an opioid within 60 minutes didn't change (aOR 0.97), and results held after excluding frequent visitors at several thresholds. It is a single-center retrospective before-and-after study.",
-     "why": "ASH guidelines call for analgesia within 60 minutes of arrival. ED pharmacists can help close the gap with individualized pain plans in the chart, nurse-initiated IN fentanyl or SC/IV hydromorphone protocols, and pre-verified order sets rather than relying on visual cues."
-    },
-    {
-     "topic": "Anticoagulant reversal / Trauma",
-     "study_type": "Narrative review",
-     "takeaway": "Review lays out a stepwise ED approach to injured patients on anticoagulants, with agent-specific reversal",
-     "title": "Management of the Anticoagulated Trauma Patient.",
-     "journal": "Emerg Med Clin North Am",
-     "pub_date": "Sep 2026",
-     "population": "Review of ED evaluation and reversal for trauma patients on preinjury anticoagulation (4–7% of trauma patients)",
-     "pmid": "43039520",
-     "summary": "Preinjury anticoagulant use, now mostly DOACs, is present in about 4–7% of trauma patients and raises the risk of bleeding complications and death. The authors walk through the primary and secondary surveys, stressing fast identification of the agent and a low threshold for CT. They cover agent-specific labs, transfusion principles and tailored reversal for warfarin, factor Xa inhibitors and dabigatran.",
-     "why": "Pharmacists drive this workflow: confirm the agent, dose and last dose time, then match reversal (4F-PCC plus IV vitamin K for warfarin, andexanet or 4F-PCC for factor Xa inhibitors, idarucizumab for dabigatran). Keep a weight-based PCC dosing reference at the trauma bay."
-    },
-    {
-     "topic": "Toxicology / Mushrooms",
-     "study_type": "Retrospective poison center review",
-     "takeaway": "Muscarinic mushroom poisoning was rare but caused rapid cholinergic toxicity, one atropine-responsive shock and one death",
-     "title": "A 25-Year Analysis of Muscarinic Mushroom Poisoning in Wisconsin.",
-     "journal": "Toxicon",
-     "pub_date": "Nov 2026",
-     "population": "9 confirmed cases among mushroom exposures reported to the Wisconsin Poison Center, 2000–2025",
-     "pmid": "43039086",
-     "summary": "Two reviewers applied a strict clinical case definition, and 5 of the 9 cases had expert mushroom identification (Clitocybe in 3, Inocybe in 2). Symptoms started quickly, led by sweating and excess salivation, then GI upset. Two patients had severe cardiovascular effects: one with bradycardia and hypotension that responded to atropine, and one who died after cardiovascular collapse before treatment. All 8 survivors recovered fully.",
-     "why": "Early-onset cholinergic symptoms after foraged mushrooms suggest muscarine rather than amatoxin, which typically has a delay of 6 hours or more. Titrate IV atropine (adults often start at 1 mg, repeated as needed) to dry secretions and restore heart rate, and call poison control for identification help."
-    },
-    {
-     "topic": "Sepsis / Antibiotic dosing",
-     "study_type": "Narrative review",
-     "takeaway": "Loading doses, prolonged infusions and drug-level monitoring should be standard for antibiotics in ICU sepsis",
-     "title": "Refining antibiotic dosing regimens for the treatment of sepsis in critically ill patients in the intensive care unit.",
-     "journal": "Expert Rev Clin Pharmacol",
-     "pub_date": "Nov 2026",
-     "population": "Literature review (Ovid Medline, April 2026) of antibiotic dose optimization in critically ill adults with sepsis",
-     "pmid": "43039354",
-     "summary": "Critical illness changes volume of distribution and clearance in ways that often leave antibiotic exposure too low or too high. The authors review loading doses, prolonged beta-lactam infusions, dosing nomograms, therapeutic drug monitoring and model-informed precision dosing. They recommend these tools as a foundation of sepsis care, especially in patients with large PK changes, suspected toxicity or treatment failure, or high-MIC pathogens, while noting that exposure targets and outcome links still need work.",
-     "why": "The ED sets the first exposure. Give full loading doses regardless of renal function (e.g., vancomycin 20–35 mg/kg, full first beta-lactam dose), and hand off to extended infusions and AUC- or level-guided dosing once the patient is admitted."
-    },
-    {
-     "topic": "Antimicrobial stewardship / De-escalation",
-     "study_type": "Prospective cohort",
-     "takeaway": "Only 28% of inpatients on empiric IV antibiotics were de-escalated, and it was withheld in 46% of eligible cases",
-     "title": "Real-life de-escalation practices in the era of high antimicrobial resistance rates: Insights from a prospective observational cohort study.",
-     "journal": "Int J Infect Dis",
-     "pub_date": "Nov 2026",
-     "population": "468 hospitalized adults on empiric IV antibiotics for suspected infection, 1 Turkish tertiary center, Jan–Jul 2024",
-     "pmid": "43039213",
-     "summary": "Courses were grouped by change in Antibiotic Spectrum Index into de-escalation, no change or escalation. De-escalated patients had the best clinical response (99% vs 93% vs 85%) and the fewest adverse events (6% vs 12% vs 30%) and AKI (5% vs 10% vs 25%), and 90-day mortality was higher in the no-change (HR 4.1) and escalation (HR 6.7) groups. New resistance at 90 days didn't differ. Because sicker patients are less likely to be de-escalated, the authors present these as practice-gap data rather than a treatment effect.",
-     "why": "Clinical instability, poor source control and a second infection site were the main reasons de-escalation was skipped. Pharmacist culture follow-up at 48–72 hours, including for patients admitted from the ED, is the obvious fix."
-    },
-    {
-     "topic": "Obesity pharmacotherapy / Pediatrics",
-     "study_type": "RCT (phase 3)",
-     "takeaway": "Weekly semaglutide cut BMI by about 16 points more than placebo in children aged 6 to 11",
-     "title": "Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age.",
-     "journal": "N Engl J Med",
-     "pub_date": "Nov 2026",
-     "population": "167 children aged 6 to under 12 with obesity, randomized 2:1 to semaglutide or placebo for 104 weeks (STEP Young)",
-     "pmid": "43037562",
-     "summary": "At week 68, BMI changed by −13.5% with semaglutide vs +2.7% with placebo (difference −16.2 points, 95% CI −19.4 to −12.9). BMI dropped below the obesity threshold in 38% vs 2%, and the effect held at week 104 (difference −17.8 points). Adverse events were common in both arms (96% vs 93%), GI effects were more frequent with semaglutide, and only 1 child stopped because of them. The trial was funded by Novo Nordisk.",
-     "why": "GLP-1 RA use is about to extend into elementary-age children. In the ED, ask about it in kids with vomiting, dehydration or abdominal pain, and remember delayed gastric emptying when planning procedural sedation."
-    },
-    {
-     "topic": "Obesity pharmacotherapy / Pediatrics",
-     "study_type": "RCT (phase 3)",
-     "takeaway": "Tirzepatide lowered BMI by about 19% vs placebo in adolescents with obesity over 72 weeks",
-     "title": "Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial.",
-     "journal": "JAMA",
-     "pub_date": "Nov 2026",
-     "population": "160 adolescents aged 12–17 with obesity, or overweight with a complication, 31 sites in 6 countries",
-     "pmid": "43035096",
-     "summary": "Participants were randomized 2:1 to weekly tirzepatide titrated to 5, 10 or 15 mg, or placebo, plus lifestyle support. At week 72, BMI fell 18.5% with tirzepatide vs a 0.5% rise with placebo (difference −19.0 points, 95% CI −23.9 to −14.1). About 80% of tirzepatide patients lost at least 5% of BMI vs 29% on placebo, and all 10 key secondary outcomes favored tirzepatide. GI adverse events were the most common and mostly mild to moderate.",
-     "why": "Puts a second incretin agent on track for adolescent use. ED pharmacists should add GLP-1/GIP agents to med history questions for teens and counsel on GI effects, dehydration risk and aspiration precautions before sedation."
-    },
-    {
-     "topic": "Drug interactions / QT prolongation",
-     "study_type": "Retrospective cohort",
-     "takeaway": "About 1 in 6 patients on oral anticancer drugs had a potential QT-prolonging drug interaction",
-     "title": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug-Drug Interactions in Patients Receiving Oral Anticancer Drugs.",
-     "journal": "Pharmacotherapy",
-     "pub_date": "Dec 2026",
-     "population": "1,732 patients with advanced cancer on at least 1 oral anticancer drug, EHR data from 1 US cancer program",
-     "pmid": "43035355",
-     "summary": "Overall, 17.1% had at least one potential QT interaction during oral anticancer therapy. Of those, 47.5% were pharmacodynamic only (two QT-prolonging drugs), 21.2% pharmacokinetic only (CYP or transporter effects) and 31.3% both. About half involved the anticancer drug itself, most often pazopanib, palbociclib and vandetanib. The study counted overlapping prescriptions, not actual QT changes or arrhythmias.",
-     "why": "Oncology patients come to the ED with nausea, infection and agitation, where ondansetron, haloperidol, droperidol, azoles and fluoroquinolones pile on QT risk. Check the oral chemo list and a baseline ECG before stacking these drugs."
     }
    ]
   }
