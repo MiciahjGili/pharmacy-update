@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2026-11-30",
+   "window": "Nov 29, 2026",
+   "note": "A very thin Sunday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are a Tunisian ED audit of activated charcoal, a 23-year Iowa review of pediatric cannabis edible exposures, a 799-patient hornet envenomation cohort and a review of the furosemide stress test for de-resuscitation. A midodrine vs atomoxetine pilot RCT, a review of adjunctive beta-lactams for enterococcal bacteremia and a review of pharmacist roles in candidemia stewardship round it out.",
+   "bottom_line": [
+    "Half of the young children with symptomatic cannabis exposure at an Iowa academic center went to the PICU, and gummies were the top source. Think THC in a toddler with sudden lethargy, ataxia or seizure-like activity, and counsel adult cannabis users on locked storage.",
+    "After mass hornet stings, sting count predicted death (0% with 1–5 stings, 52% with more than 50) and presenting 12 or more hours later raised AKI odds about 7-fold. Anaphylaxis was a separate, dose-independent risk, so treat both tracks: epinephrine for allergy, and fluids plus renal and muscle monitoring for venom load.",
+    "In a small pilot RCT after noncardiac surgery, oral midodrine didn't prevent postoperative hypotension (38% vs 19% with placebo), so it isn't a proven way to wean pressors or treat boarding hypotension."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology / Decontamination",
+     "study_type": "Retrospective cohort",
+     "takeaway": "A single 50 g dose of activated charcoal was well tolerated in 89% of ED poisonings, mostly acetaminophen and SSRIs",
+     "title": "Activated Charcoal administration in the emergency department: Indications and tolerance.",
+     "journal": "Tunis Med",
+     "pub_date": "Jun 2026",
+     "population": "88 conscious patients aged 15 and older given one 50 g dose of activated charcoal, 1 ED in Tunisia, 2023–2024",
+     "pmid": "43106437",
+     "summary": "Patients presented a median of 1 hour after ingestion (median age 28, 66% female), and 57% had co-ingestions. The most common agents were acetaminophen (22%), SSRIs (14%), metformin (13%), valproate (13%) and carbamazepine (9%). Charcoal was well tolerated in 89%, and 11% had vomiting or abdominal discomfort; co-ingestion was oddly linked to better tolerance (OR 6.4). There was no comparison group and no outcome data on absorption or toxicity.",
+     "why": "Shows charcoal is easy to give when patients arrive early and are awake with a protected airway. Several of these agents (acetaminophen, carbamazepine, valproate) are the ones where charcoal within 1–2 hours matters; skip it for alcohols, metals, lithium and caustics, and never give it to a drowsy patient without airway protection."
+    },
+    {
+     "topic": "Toxicology / Pediatric cannabis",
+     "study_type": "Retrospective case series (23 years)",
+     "takeaway": "All symptomatic pediatric THC exposures at an Iowa center occurred since 2018, mostly from gummies, and half needed the PICU",
+     "title": "Pediatric cannabis exposures at an academic medical center: A 23-year retrospective review.",
+     "journal": "Toxicol Rep",
+     "pub_date": "Dec 2026",
+     "population": "31 children under 12 with THC exposure as the primary problem, University of Iowa Health Care, 2002–2025, plus Iowa Poison Control Center data",
+     "pmid": "43107042",
+     "summary": "Every case occurred between 2018 and 2025, even though Iowa allows only limited medical cannabis. Most children were 1–3 years old (58%), edible gummies were the leading source (45%), and 52% were admitted to the PICU. Common findings were altered consciousness, irritability, ataxia, seizure-like activity, respiratory depression, mydriasis and vomiting, usually resolving within 48 hours. State poison center data showed the same rise in edible exposures.",
+     "why": "Edibles deliver large THC doses relative to a toddler's weight, and kids can present with coma or respiratory depression. Care is supportive (airway, glucose, observation), and a urine THC screen can spare an extensive workup; ED pharmacists can add storage counseling when discharging adult cannabis users with children at home."
+    },
+    {
+     "topic": "Toxicology / Envenomation",
+     "study_type": "Retrospective cohort (19 years)",
+     "takeaway": "Hornet sting count and late arrival independently predicted organ failure and death; anaphylaxis didn't depend on dose",
+     "title": "Sting burden and time to presentation as independent determinants of organ injury after multiple Vespa stings: A 19-year retrospective cohort study.",
+     "journal": "World Allergy Organ J",
+     "pub_date": "Dec 2026",
+     "population": "799 adults admitted after Vespa (hornet) envenomation, 1 tertiary hospital in central China, 2006–2024",
+     "pmid": "43106918",
+     "summary": "Median sting count was 15; 37% developed multiple organ dysfunction and 11% died. Mortality climbed from 0% with 1–5 stings to 52% with more than 50, and each doubling of sting count raised the odds of death about 4-fold (aOR 4.05), with 31 or more stings best predicting death (AUC 0.89). Arriving 12 hours or more after the stings independently raised the odds of AKI (aOR 7.4) and death (aOR 4.8). Head or neck stings weren't riskier after adjustment, and anaphylactic shock (4.6%) was unrelated to sting count.",
+     "why": "Count the stings at triage. Many stings mean a toxic syndrome (rhabdomyolysis, hemolysis, AKI, coagulopathy) that needs aggressive IV fluids, serial CK, creatinine and urine checks and early dialysis planning; a single sting can still cause anaphylaxis needing IM epinephrine 0.5 mg. US wasp and hornet species are less venomous, but the same two-track approach applies."
+    },
+    {
+     "topic": "Shock / De-resuscitation",
+     "study_type": "Narrative review",
+     "takeaway": "The furosemide stress test may help decide when a fluid-overloaded ICU patient is ready for diuresis, but it's unvalidated for that",
+     "title": "Furosemide stress test and de-resuscitation.",
+     "journal": "Ann Intensive Care",
+     "pub_date": "2026",
+     "population": "Review of physiology and evidence for the furosemide stress test in critically ill adults with fluid accumulation",
+     "pmid": "43107187",
+     "summary": "The test was built to predict AKI progression and need for dialysis by measuring urine output after a standardized furosemide dose. The authors argue that the same response could gauge renal natriuretic capacity and readiness for active fluid removal, combined with hemodynamic assessment and venous congestion markers. They propose a four-step protocol but stress it is hypothesis-generating and needs prospective validation.",
+     "why": "In the original test, furosemide-naive patients get 1 mg/kg IV (1.5 mg/kg if previously exposed), and under 200 mL of urine in 2 hours predicts AKI progression. For long-boarding shock patients who are now overloaded, pharmacists can use this framework to help time diuretics, while watching potassium and magnesium."
+    },
+    {
+     "topic": "Hypotension / Oral vasopressors",
+     "study_type": "RCT (pilot, blinded, 3-arm)",
+     "takeaway": "Oral midodrine didn't prevent hypotension after surgery in a pilot RCT; atomoxetine looked more promising",
+     "title": "Oral midodrine or atomoxetine to prevent hypotension after major noncardiac surgery: a randomised pilot feasibility study.",
+     "journal": "BJA Open",
+     "pub_date": "Dec 2026",
+     "population": "89 adults with SBP under 90 mm Hg for 10 minutes or more in the recovery unit after noncardiac surgery, 1 Australian center",
+     "pmid": "43107337",
+     "summary": "Patients got placebo three times daily, midodrine 10 mg three times daily or atomoxetine 18 mg daily. Recruitment fell short of target (2.8 vs 4 per week), but most patients completed treatment (84%, 83% and 100%) and acceptability was similar. Hypotension within 24 hours after leaving recovery occurred in 19% with placebo, 38% with midodrine and 21% with atomoxetine. Clinical outcomes weren't powered, and the authors recommend studying atomoxetine rather than midodrine.",
+     "why": "Midodrine is often added to wean IV pressors in ICU and boarding patients, but this pilot and the earlier MIDAS trial don't support it. Atomoxetine, a norepinephrine reuptake inhibitor, is an interesting option for future trials but not ready for practice."
+    },
+    {
+     "topic": "Infectious disease / Enterococcal bacteremia",
+     "study_type": "Narrative review",
+     "takeaway": "Adding a beta-lactam helps most in complicated enterococcal infections; ampicillin plus ceftriaxone has the best evidence",
+     "title": "Adjunctive β-lactams in combination therapy for enterococcal bacteremia and endovascular infections: A narrative review.",
+     "journal": "Ther Adv Infect Dis",
+     "pub_date": "2026",
+     "population": "Review of mechanistic, preclinical and clinical data on beta-lactam combinations for enterococcal bacteremia and endovascular infection",
+     "pmid": "43107009",
+     "summary": "Beta-lactams alone kill enterococci poorly, but some boost companion drugs, mainly daptomycin. The strongest clinical data support ampicillin plus ceftriaxone for E. faecalis endocarditis, while mostly retrospective data suggest beta-lactams (such as ampicillin or ceftaroline) can enhance high-dose daptomycin against VRE faecium. The authors favor combination therapy for persistent bacteremia, endovascular or high-inoculum infection, prosthetic material or high daptomycin MICs, and say uncomplicated bacteremia likely gains little.",
+     "why": "E. faecalis endocarditis regimens (ampicillin 2 g every 4 hours plus ceftriaxone 2 g every 12 hours) avoid gentamicin nephrotoxicity. For VRE, daptomycin should be dosed high (8–12 mg/kg), and pharmacists can suggest adding a beta-lactam when cultures stay positive."
+    },
+    {
+     "topic": "Pharmacist-led care / Antifungal stewardship",
+     "study_type": "Narrative review",
+     "takeaway": "Pharmacists improve candidemia care bundles by catching azole interactions, guiding TDM and prompting early treatment",
+     "title": "Role of Pharmacists in Antifungal Stewardship for Invasive Candidemia.",
+     "journal": "Med Mycol J",
+     "pub_date": "2026",
+     "population": "Review of antifungal stewardship and care bundles for candidemia in hospitals, including sites without on-site ID specialists",
+     "pmid": "43107702",
+     "summary": "Core bundle elements are early therapy after yeast is detected, drug choice based on susceptibility and tissue penetration, documenting bloodstream clearance, screening for endophthalmitis and endocarditis, source control (including line removal), appropriate duration and TDM-guided dosing. Pharmacists review charts after the lab flags yeast and coordinate with physicians. Their particular value is catching azole drug interactions, dosing voriconazole by levels and prompting early treatment, especially where ID specialists aren't available.",
+     "why": "A ready checklist for candidemia: echinocandin first for most patients, then step down to fluconazole once susceptible and clinically stable, with repeat cultures, an eye exam and 14 days of therapy after the first negative culture. Azole interactions with tacrolimus, warfarin and QT-prolonging drugs are where pharmacist review pays off."
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "window": "Nov 28, 2026",
    "note": "Another thin holiday-weekend window with no ED drug RCTs, so this issue runs 8 picks led by observational work. The EM items are a HEMS cohort on fentanyl during RSI for TBI, a two-center study of reversal in small parafalcine subdural bleeds, a 19-trial network meta-analysis of stroke thrombolytics, an AJEM audit of ED nerve block complications and an AJEM review of sepsis response teams. A vancomycin-during-TTM cohort, a Spanish ICU pharmacist registry and a nimodipine suspension stability study round it out.",
@@ -1137,114 +1233,6 @@
      "pmid": "43049476",
      "summary": "Clinically important upper GI bleeding developed in 104 patients (2.2%). Median ICU stay was 19 days with bleeding vs 9 days without. Treating bleeding as a time-dependent event to avoid immortal time bias, it was associated with higher ICU mortality (HR 1.56, 95% CI 1.13–2.15) after adjusting for severity, organ support and randomized pantoprazole assignment.",
      "why": "Shows these bleeds aren't benign, which supports stress ulcer prophylaxis (e.g., pantoprazole 40 mg IV daily) in ventilated patients, including ED boarders. Reassess the indication at extubation and transfer so prophylaxis doesn't continue unneeded."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "window": "Nov 17, 2026",
-   "note": "A thin Tuesday window with one small ED RCT (a nerve block vs IV fentanyl pilot) and otherwise observational or review evidence, so this issue runs 8 picks. The EM items cover analgesia, sepsis antibiotic timing, ICH blood pressure, ED OUD bridge programs and kratom; a GLP-1 aspiration pharmacovigilance study and a Cochrane G-CSF review round it out.",
-   "bottom_line": [
-    "For scapular fractures, an ultrasound-guided suprascapular block beat IV fentanyl 1 mcg/kg by about 4 pain points at 30–60 minutes and cut rescue analgesia from 79% to 13% in a small pilot RCT. Regional blocks belong in the ED analgesia toolkit for shoulder-girdle injuries.",
-    "In 62,000 ED sepsis encounters, only about 3% got antibiotics within 1 hour, and a clear mortality penalty appeared only past 24 hours. That doesn't loosen the 1-hour goal for septic shock, but it shows how far real-world timing sits from the guideline.",
-    "A six-element standard now defines a true ED bridge program: same-day buprenorphine, a bedside take-home supply, 24/7 coverage, dedicated staff space, a warm handoff and naloxone at every visit."
-   ],
-   "articles": [
-    {
-     "topic": "Acute pain / Regional anesthesia",
-     "study_type": "RCT (pilot, open-label)",
-     "takeaway": "Suprascapular nerve block gave much better pain relief than IV fentanyl for scapular fractures, with far less rescue analgesia",
-     "title": "Ultrasound-Guided Suprascapular Nerve Block Versus Intravenous Fentanyl for Analgesia in Patients Presenting to the Emergency Department With Traumatic Scapular Fractures.",
-     "journal": "Ann Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "60 adults with traumatic scapular fractures and pain scores of 7 or higher, 1 Level I trauma center ED in North India",
-     "pmid": "43043325",
-     "summary": "Patients were randomized to an ultrasound-guided suprascapular nerve block or IV fentanyl 1 mcg/kg. Median pain at 30 minutes was 3 with the block vs 7 with fentanyl, a 4-point difference that held at 60 minutes and narrowed to 1 point by 6 hours. Rescue analgesia was needed in 13% vs 79%, and drowsiness was more common with fentanyl (12 vs 2 patients). It is a small single-center open-label pilot.",
-     "why": "Supports regional blocks as an opioid-sparing first option for shoulder-girdle fractures. ED pharmacists can support block programs with local anesthetic dosing limits (e.g., ropivacaine or bupivacaine max mg/kg), LAST recognition and lipid emulsion 20% kept at the bedside."
-    },
-    {
-     "topic": "Sepsis / Antibiotic timing",
-     "study_type": "Retrospective cohort (multicenter)",
-     "takeaway": "Only 2.8% of ED sepsis patients got antibiotics within 1 hour; mortality rose clearly only when the first dose came after 24 hours",
-     "title": "Time to Antibiotic Administration in the Treatment of Sepsis: A Retrospective Cohort Study.",
-     "journal": "HCA Healthc J Med",
-     "pub_date": "Oct 2026",
-     "population": "62,153 adult ED encounters with severe sepsis or septic shock, US hospital system, Dec 2023–Dec 2025",
-     "pmid": "43042410",
-     "summary": "Time to first antibiotic was grouped into under 1, 1–3, 4–12, 13–24 and over 24 hours. Compared with under 1 hour, in-hospital mortality didn't differ significantly for any window up to 24 hours, but was higher after 24 hours (OR 1.52, 95% CI 1.18–1.95). Length of stay among survivors grew with delay, about 9% longer at 13–24 hours and 56% longer past 24 hours. Severe sepsis and shock were analyzed together, and sicker patients likely got faster treatment, which can mask harm from moderate delays.",
-     "why": "This shouldn't be read as permission to wait in septic shock, where the 2026 SSC goal is still within 1 hour. It does show how rarely that goal is met; ED pharmacists can close the gap with antibiotics stocked in automated cabinets, first-dose IV push beta-lactams and order sets that don't hold the dose for cultures."
-    },
-    {
-     "topic": "Neuro emergencies / ICH",
-     "study_type": "Prospective single-arm cohort",
-     "takeaway": "Continuous labetalol infusion reached SBP under 140 in a median of 2 hours in ICH; bradycardia was the main adverse effect",
-     "title": "Assessment of safety and effectiveness of continuous intravenous labetalol infusion for blood pressure control in patients with spontaneous intracerebral hemorrhage: a STROBE-compliant observational study.",
-     "journal": "Curr Ther Res Clin Exp",
-     "pub_date": "Nov 2026",
-     "population": "84 adults with spontaneous ICH on continuous labetalol targeting BP under 140/90, 1 Thai center",
-     "pmid": "43041609",
-     "summary": "Median time to target BP was 2 hours, and patients spent a median of 53% of the first 24 hours at target. Hematoma expansion occurred in 8.3%. Nineteen patients had 42 adverse events, most often bradycardia (22.6%), but none needed resuscitation, and rates were similar above and below 300 mg cumulative dose in 24 hours. Lower baseline SBP and heart rate and diabetes predicted adverse events. There was no comparison group.",
-     "why": "A practical option when nicardipine or clevidipine is short or unavailable. Check baseline heart rate before starting, hold or reduce for HR under about 60, and expect to need more frequent titration since time at target was only about half."
-    },
-    {
-     "topic": "Acute pain / Sickle cell",
-     "study_type": "Cross-sectional (Epic Cosmos, 103 EDs)",
-     "takeaway": "Most EDs treated sickle cell pain about as fast as renal colic, but 28% delayed it by a median of 19 minutes",
-     "title": "Assessing Differences in Timeliness of Emergency Department Pain Treatment for Adult Sickle Cell Pain and Renal Colic.",
-     "journal": "Blood Adv",
-     "pub_date": "Nov 2026",
-     "population": "436,692 sickle cell VOE and 5.6 million renal colic encounters at 103 US adult EDs, 2019–2025",
-     "pmid": "43044127",
-     "summary": "The study applied ASH's new site-level quality measure: median time to first pain medication for sickle cell VOE minus that for renal colic. The median gap was +4 minutes, with 56% of sites equivalent (within 10 minutes), 16% faster for sickle cell and 28% slower (median gap +19 minutes, worst +91). The gap wasn't related to sickle cell volume, ED length of stay or admission rates. It sets the first national baseline for this measure.",
-     "why": "A ready-made benchmark for ED pharmacists to track locally. Pairs with yesterday's EHR-flag study: structured protocols such as individualized care plans, nurse-initiated IN fentanyl and pre-verified opioid orders are what move this number."
-    },
-    {
-     "topic": "Toxicology / Opioid use disorder",
-     "study_type": "Narrative review / Proposed standards",
-     "takeaway": "Review defines six essential elements of an ED bridge program, starting with same-day buprenorphine and a take-home supply",
-     "title": "What makes a bridge program a bridge program? Toward evidence-based standards for emergency department-initiated opioid use disorder treatment.",
-     "journal": "Am J Addict",
-     "pub_date": "Nov 2026",
-     "population": "Narrative synthesis of studies, consensus statements and implementation reports through May 2026",
-     "pmid": "43042878",
-     "summary": "The authors argue that 'bridge program' has become a catch-all label and propose six required elements: same-day medication initiation, bedside dispensing of a short medication supply before discharge, 24/7 coverage, dedicated on-site workspace for program staff, a warm handoff to outpatient care, and naloxone at every ED encounter. Programs missing these elements may still help but aren't delivering the evidence-based model, and their outcomes may reflect that. It's a framework, not new outcome data.",
-     "why": "Bedside dispensing and naloxone at every encounter are pharmacy-owned pieces. ED pharmacists can build take-home buprenorphine packs, standing naloxone dispensing and an induction order set that covers high-dose starts for fentanyl-era patients."
-    },
-    {
-     "topic": "Toxicology / Kratom",
-     "study_type": "Retrospective case series (NPDS)",
-     "takeaway": "Maternal kratom use caused neonatal opioid withdrawal, and most affected newborns needed morphine or methadone",
-     "title": "A National Poison Data System description of neonatal opioid withdrawal syndrome related to maternal kratom use.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Nov 2026",
-     "population": "14 neonates under 21 days old with in utero kratom exposure reported to US poison centers, 2015–2023",
-     "pmid": "43043664",
-     "summary": "Of 20 reported neonatal kratom exposures, 14 met inclusion. Symptoms included agitation, tremor, increased tone, tachypnea, poor feeding and weight loss, with a median duration of 8 days. Nine of 14 received opioid treatment, usually morphine and/or methadone, typically starting 1–3 days after the poison center consult. The data predate the spread of concentrated 7-hydroxymitragynine products, so current risk may be higher.",
-     "why": "Kratom isn't caught on standard urine drug screens, so ask about it directly in pregnant ED patients and in newborns with unexplained withdrawal signs. It's another reason to include kratom in med histories alongside opioid and buprenorphine questions."
-    },
-    {
-     "topic": "Medication safety / Procedural sedation",
-     "study_type": "Pharmacovigilance (FAERS)",
-     "takeaway": "GLP-1 RA users had a numerically higher but nonsignificant aspiration signal in perioperative FAERS reports; opioids doubled the odds",
-     "title": "Perioperative pulmonary aspiration reports associated with GLP-1 receptor agonists: a pharmacovigilance analysis of FAERS.",
-     "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-     "pub_date": "Nov 2026",
-     "population": "41,308 deduplicated perioperative FAERS reports (158 GLP-1 RA, 174 SGLT2i), 2016–March 2024",
-     "pmid": "43043463",
-     "summary": "Reports listing a general anesthetic or neuromuscular blocker were used as a stand-in for the perioperative setting. Aspiration reporting odds were not significantly higher with GLP-1 RAs (ROR 1.27; adjusted OR 2.08, P = 0.19), with very few events. Concomitant opioid use was independently linked to aspiration (aOR 2.12, P < 0.001). Spontaneous reports can't give incidence, and the authors call the results hypothesis-generating.",
-     "why": "Absence of a significant signal isn't proof of safety, given how few events there were. For ED sedation and RSI in GLP-1 RA users, still ask about the last dose and GI symptoms, consider gastric ultrasound or RSI precautions, and minimize stacked opioids."
-    },
-    {
-     "topic": "Oncology supportive care / G-CSF",
-     "study_type": "Cochrane systematic review & meta-analysis",
-     "takeaway": "Primary G-CSF prophylaxis cut infections by about a third in solid tumors but didn't improve survival and tripled bone pain",
-     "title": "Prophylactic granulopoiesis-stimulating factors for people with solid tumors undergoing cancer treatment.",
-     "journal": "Cochrane Database Syst Rev",
-     "pub_date": "Nov 2026",
-     "population": "26 RCTs, 5,320 adults with solid tumors on identical chemotherapy with vs without primary G-CSF or GM-CSF",
-     "pmid": "43042756",
-     "summary": "Primary prophylaxis likely reduced infection risk (RR 0.64, 95% CI 0.49–0.83; moderate certainty). It made little or no difference to overall survival (HR 0.85, low certainty) or to all-cause mortality during chemotherapy (RR 0.92, moderate certainty). Bone pain was likely much more common (RR 3.55). No trial reported quality of life.",
-     "why": "Explains a common ED complaint: severe bone pain a few days after pegfilgrastim, which often responds to an NSAID or loratadine. In febrile neutropenia, prior G-CSF doesn't change the need for antipseudomonal antibiotics within 1 hour."
     }
    ]
   }
