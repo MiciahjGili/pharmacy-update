@@ -1,0 +1,233 @@
+<title>Living Room TV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a calm living-room screen read from the sofa
+   IDEA a TV home screen: big clock over a dusk horizon, rows of tiles driven by the remote's arrow keys
+   PICTURE layered dusk scene with the time set large on it; ambient mode fills the screen with it
+   COLOUR night navy ground, warm amber focus glow, dusk violet and teal in the sky
+   TYPE Red Hat Display 800 + Red Hat Text
+   LAYOUT hero scene ~40% top, then full-width tile rows; phone stacks the same order */
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151b31;--panel2:#1d2542;--ink:#f3f1ec;--dim:#a9afc4;--glow:#ffb547;--line:#2a3354}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 clamp(16px,1.05vw,26px)/1.45 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.wrap{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.hero{position:relative;height:clamp(260px,42vh,520px);overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding-block:clamp(16px,3vw,48px)}
+.time{font:800 clamp(56px,8vw,168px)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.date{font-size:clamp(17px,1.5vw,34px);color:#e6e2f0;margin-top:.3em}
+.greet{position:absolute;top:clamp(14px,2.4vw,40px);font:700 clamp(18px,1.4vw,32px) "Red Hat Display",sans-serif}
+.bar{position:absolute;top:clamp(10px,2vw,34px);right:max(4vw,16px);display:flex;gap:.6em}
+h2{font:700 clamp(20px,1.6vw,36px) "Red Hat Display",sans-serif;margin:clamp(20px,2.4vw,44px) 0 .6em;letter-spacing:-.01em}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(140px,10vw,240px),1fr));gap:clamp(10px,1.2vw,24px)}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:16/10;border-radius:clamp(10px,.8vw,18px);padding:.8em;color:#fff;text-decoration:none;background:var(--c,var(--panel2));outline:none;transition:transform .15s,box-shadow .15s;overflow:hidden;border:0;font:inherit;text-align:left;cursor:pointer}
+.tile b{font:800 clamp(18px,1.5vw,34px)/1.05 "Red Hat Display",sans-serif;letter-spacing:-.02em}
+.tile small{opacity:.85;font-size:.8em}
+.tile::before{content:"";position:absolute;right:-12%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12)}
+.tile:focus,.btn:focus{transform:scale(1.07);box-shadow:0 0 0 4px var(--bg),0 0 0 8px var(--glow);z-index:2}
+.tile.add{background:transparent;border:2px dashed var(--line);color:var(--dim);justify-content:center;align-items:center;text-align:center}
+.tile .x{position:absolute;top:.4em;right:.4em;background:rgba(0,0,0,.45);border-radius:99px;padding:.1em .55em;font-size:.75em}
+.btn{background:rgba(11,16,32,.55);color:var(--ink);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:.45em 1em;font:600 clamp(15px,.95vw,22px) "Red Hat Text",sans-serif;cursor:pointer;outline:none;min-height:44px;transition:transform .15s,box-shadow .15s}
+.btn.on{background:var(--glow);color:#1a1205;border-color:var(--glow)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:clamp(10px,1.2vw,24px);margin-bottom:clamp(28px,3vw,60px)}
+.tip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1em 1.1em}
+.tip b{display:block;font-family:"Red Hat Display",sans-serif;font-size:1.1em;margin-bottom:.25em}
+.tip p{margin:0;color:var(--dim)}
+kbd{font:600 .85em "Red Hat Text",sans-serif;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:.05em .45em;color:var(--ink);white-space:nowrap}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:1.4em;width:min(92vw,560px)}
+dialog::backdrop{background:rgba(5,8,18,.7)}
+dialog label{display:block;margin:.8em 0 .3em;color:var(--dim)}
+dialog input{width:100%;font:16px "Red Hat Text",sans-serif;font-size:max(16px,1em);padding:.6em .7em;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);outline:none}
+dialog input:focus{border-color:var(--glow);box-shadow:0 0 0 3px rgba(255,181,71,.35)}
+.swatches{display:flex;flex-wrap:wrap;gap:.5em;margin-top:.3em}
+.sw{width:44px;height:44px;border-radius:10px;border:2px solid transparent;cursor:pointer;outline:none}
+.sw[aria-pressed=true],.sw:focus{border-color:var(--glow)}
+.acts{display:flex;gap:.6em;justify-content:flex-end;margin-top:1.2em}
+.err{color:#ff8a7a;min-height:1.4em;margin:.4em 0 0}
+#ambient{position:fixed;inset:0;z-index:20;background:var(--bg);cursor:none}
+#ambient svg{position:absolute;inset:0;width:100%;height:100%}
+#ambient .over{position:absolute;left:6vw;bottom:9vh}
+#ambient .time{font-size:clamp(72px,13vw,300px)}
+.note{color:var(--dim);font-size:.85em;margin:0 0 2em}
+@media(prefers-reduced-motion:reduce){.tile,.btn{transition:none}.star{animation:none!important}}
+@keyframes tw{50%{opacity:.25}}
+@media(max-width:600px){.bar .btn span{display:none}.greet{max-width:55%}}
+</style>
+
+<section class="hero" id="hero">
+  <svg id="scene" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="over wrap">
+    <div class="greet" id="greet">Good evening</div>
+    <div class="time" id="time">--:--</div>
+    <div class="date" id="date"></div>
+  </div>
+  <div class="bar">
+    <button class="btn" id="editBtn" aria-pressed="false">✎ <span>Edit tiles</span></button>
+    <button class="btn" id="ambBtn">☾ <span>Ambient</span></button>
+  </div>
+</section>
+
+<main class="wrap">
+  <h2>Watch</h2>
+  <div class="row" id="watch"></div>
+  <h2>Listen &amp; play</h2>
+  <div class="row" id="listen"></div>
+  <h2>My tiles</h2>
+  <div class="row" id="mine"></div>
+
+  <h2>Remote guide</h2>
+  <div class="tips">
+    <div class="tip"><b>Move around</b><p>Use the <kbd>◀ ▲ ▼ ▶</kbd> ring on the Samsung remote, then press the centre <kbd>OK</kbd> button to open a tile.</p></div>
+    <div class="tip"><b>Go back</b><p>Press <kbd>Back</kbd> (↩) to close a dialog or leave ambient mode. Any key wakes the screen.</p></div>
+    <div class="tip"><b>Ambient mode</b><p>Turns on after 5 minutes with no key presses: a big clock over the dusk scene. Easy on the panel and the eyes.</p></div>
+    <div class="tip"><b>Make it your home page</b><p>Open this page in the TV's Internet app, then add it to bookmarks so it is one click from the Samsung home bar.</p></div>
+  </div>
+  <p class="note">Tiles open each service's website in the TV browser. Your own tiles are saved on this TV only.</p>
+</main>
+
+<div id="ambient" hidden>
+  <svg id="scene2" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="over"><div class="time" id="time2">--:--</div><div class="date" id="date2"></div></div>
+</div>
+
+<dialog id="dlg">
+  <form id="form" method="dialog">
+    <b style="font:700 1.3em 'Red Hat Display',sans-serif">Add a tile</b>
+    <label for="fName">Name</label>
+    <input id="fName" maxlength="24" placeholder="e.g. Local news" autocomplete="off">
+    <label for="fUrl">Web address</label>
+    <input id="fUrl" placeholder="e.g. weather.gov" autocomplete="off" inputmode="url">
+    <label>Colour</label>
+    <div class="swatches" id="sws"></div>
+    <p class="err" id="err"></p>
+    <div class="acts">
+      <button type="button" class="btn" id="cancel">Cancel</button>
+      <button type="submit" class="btn on" id="save">Add tile</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+{
+const COLORS=['#3346c9','#c2372b','#1d8a6b','#8a3fb8','#d9751a','#0f7fa8','#b0306f','#4a5568'];
+const WATCH=[
+ ['YouTube','Videos','https://www.youtube.com/tv','#c2372b'],
+ ['Netflix','Series & films','https://www.netflix.com','#8f1d1d'],
+ ['Prime Video','Amazon','https://www.primevideo.com','#0f7fa8'],
+ ['Disney+','Family','https://www.disneyplus.com','#3346c9'],
+ ['Max','HBO & more','https://www.max.com','#5a3fd1'],
+ ['Hulu','TV & live','https://www.hulu.com','#1d8a6b'],
+ ['Pluto TV','Free channels','https://pluto.tv','#b0306f'],
+ ['Tubi','Free films','https://tubitv.com','#d9751a']];
+const LISTEN=[
+ ['Spotify','Music','https://open.spotify.com','#1d8a6b'],
+ ['YouTube Music','Music','https://music.youtube.com','#a12f4a'],
+ ['Twitch','Live games','https://www.twitch.tv','#6b3fb8'],
+ ['Weather','Forecast','https://weather.gov','#0f7fa8']];
+const KEY='tvTiles.v1';
+let mine=[];
+try{mine=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+if(!Array.isArray(mine))mine=[];
+let editing=false,color=COLORS[0];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tile=([n,s,u,c],i,own)=>own&&editing
+ ?`<button class="tile" data-del="${i}" style="--c:${esc(c)}"><span class="x">Remove</span><b>${esc(n)}</b><small>${esc(s)}</small></button>`
+ :`<a class="tile" href="${esc(u)}" style="--c:${esc(c)}"><b>${esc(n)}</b><small>${esc(s)}</small></a>`;
+function render(){
+ $('watch').innerHTML=WATCH.map(t=>tile(t)).join('');
+ $('listen').innerHTML=LISTEN.map(t=>tile(t)).join('');
+ $('mine').innerHTML=mine.map((t,i)=>tile(t,i,true)).join('')+`<button class="tile add" id="addT"><b>＋</b><small>Add a tile</small></button>`;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(e){}}
+
+/* scene */
+function scene(svg,stars){
+ let s=7,r=()=>(s=s*16807%2147483647)/2147483647,st='';
+ for(let i=0;i<stars;i++)st+=`<circle class="star" cx="${(r()*1600).toFixed(0)}" cy="${(r()*300).toFixed(0)}" r="${(r()*1.8+.4).toFixed(1)}" fill="#fff" opacity="${(r()*.6+.3).toFixed(2)}" style="animation:tw ${(3+r()*5).toFixed(1)}s ${(r()*4).toFixed(1)}s infinite"/>`;
+ const hill=(y,a,f,col)=>{let d=`M0 600 L0 ${y}`;for(let x=0;x<=1600;x+=40)d+=` L${x} ${(y+Math.sin(x/f)*a+Math.sin(x/(f*.37))*a*.35).toFixed(1)}`;return `<path d="${d} L1600 600Z" fill="${col}"/>`};
+ svg.innerHTML=`<defs><linearGradient id="sky${stars}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#3a2a63"/><stop offset=".85" stop-color="#c2577a"/><stop offset="1" stop-color="#ffb547"/></linearGradient>
+ <radialGradient id="sun${stars}"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".4" stop-color="#ffb547" stop-opacity=".7"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1600" height="600" fill="url(#sky${stars})"/>${st}
+ <circle cx="1180" cy="470" r="220" fill="url(#sun${stars})"/><circle cx="1180" cy="470" r="52" fill="#ffe2a8"/>
+ ${hill(430,26,190,'#6a3d6e')}${hill(470,22,140,'#3f2a55')}${hill(515,18,110,'#241c3e')}${hill(555,12,80,'#141428')}
+ <rect y="590" width="1600" height="10" fill="#0b1020"/>`;
+}
+scene($('scene'),70);scene($('scene2'),160);
+
+/* clock */
+function tick(){
+ const d=new Date(),h=d.getHours();
+ const t=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+ const ds=d.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'});
+ $('time').textContent=$('time2').textContent=t;
+ $('date').textContent=$('date2').textContent=ds;
+ $('greet').textContent=h<5?'Good night':h<12?'Good morning':h<18?'Good afternoon':'Good evening';
+}
+tick();setInterval(tick,1000);
+
+/* ambient */
+let idle=0;
+const amb=on=>{$('ambient').hidden=!on;if(!on)idle=0};
+setInterval(()=>{if(++idle>=300&&!$('dlg').open)amb(true)},1000);
+$('ambBtn').onclick=()=>amb(true);
+$('ambient').onclick=()=>amb(false);
+
+/* spatial D-pad navigation */
+const focusables=()=>[...document.querySelectorAll('.tile,.btn,dialog[open] input,dialog[open] .sw,dialog[open] .btn')].filter(e=>{
+ const dl=$('dlg');return e.offsetParent!==null&&(!dl.open||dl.contains(e))});
+function move(dir){
+ const all=focusables(),cur=document.activeElement;
+ if(!all.includes(cur)){(all.find(e=>e.classList.contains('tile'))||all[0])?.focus();return}
+ const a=cur.getBoundingClientRect(),ax=a.left+a.width/2,ay=a.top+a.height/2;
+ let best=null,bs=1e9;
+ for(const e of all){if(e===cur)continue;
+  const b=e.getBoundingClientRect(),bx=b.left+b.width/2,by=b.top+b.height/2,dx=bx-ax,dy=by-ay;
+  const ok={left:dx<-4,right:dx>4,up:dy<-4,down:dy>4}[dir];if(!ok)continue;
+  const main=dir==='left'||dir==='right'?Math.abs(dx):Math.abs(dy),side=dir==='left'||dir==='right'?Math.abs(dy):Math.abs(dx);
+  const sc=main+side*2.5;if(sc<bs){bs=sc;best=e}}
+ if(best){best.focus();best.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});
+  if(best.closest('.hero'))window.scrollTo({top:0,behavior:'smooth'})}
+}
+const DIRS={37:'left',38:'up',39:'right',40:'down'};
+document.addEventListener('keydown',e=>{
+ const was=!$('ambient').hidden;idle=0;
+ if(was){amb(false);e.preventDefault();return}
+ const back=e.keyCode===10009||e.key==='Escape'||e.key==='BrowserBack'||(e.key==='Backspace'&&document.activeElement.tagName!=='INPUT');
+ if(back){if($('dlg').open){$('dlg').close()}else if(editing){toggleEdit()}e.preventDefault();return}
+ const d=DIRS[e.keyCode];
+ if(d){if(document.activeElement.tagName==='INPUT'&&(d==='left'||d==='right'))return;e.preventDefault();move(d)}
+});
+['mousemove','touchstart','wheel'].forEach(t=>addEventListener(t,()=>idle=0,{passive:true}));
+/* register Tizen remote keys when available */
+try{window.tizen?.tvinputdevice?.registerKeyBatch?.(['MediaPlayPause','ColorF0Red'])}catch(e){}
+
+/* edit + add */
+function toggleEdit(){editing=!editing;$('editBtn').classList.toggle('on',editing);$('editBtn').setAttribute('aria-pressed',editing);render()}
+$('editBtn').onclick=toggleEdit;
+$('sws').innerHTML=COLORS.map(c=>`<button type="button" class="sw" style="background:${c}" data-c="${c}" aria-label="Colour ${c}" aria-pressed="${c===color}"></button>`).join('');
+$('sws').onclick=e=>{const b=e.target.closest('.sw');if(!b)return;color=b.dataset.c;[...$('sws').children].forEach(x=>x.setAttribute('aria-pressed',x===b))};
+document.addEventListener('click',e=>{
+ const del=e.target.closest('[data-del]');
+ if(del){mine.splice(+del.dataset.del,1);save();render();$('mine').querySelector('.tile')?.focus();return}
+ if(e.target.closest('#addT')){$('form').reset();$('err').textContent='';$('dlg').showModal();$('fName').focus()}
+});
+$('cancel').onclick=()=>$('dlg').close();
+$('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('fName').value.trim();let u=$('fUrl').value.trim();
+ if(!n){$('err').textContent='Give the tile a name.';$('fName').focus();return}
+ if(!/^https?:\/\//i.test(u))u='https://'+u;
+ let url;try{url=new URL(u)}catch(_){}
+ if(!url||!url.hostname.includes('.')){$('err').textContent='That web address does not look right.';$('fUrl').focus();return}
+ mine.push([n,url.hostname.replace(/^www\./,''),url.href,color]);save();$('dlg').close();render();
+ const t=$('mine').querySelectorAll('.tile');t[t.length-2]?.focus();
+});
+
+render();
+setTimeout(()=>$('watch').querySelector('.tile')?.focus({preventScroll:true}),50);
+}
+</script>
