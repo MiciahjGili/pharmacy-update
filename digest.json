@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-01",
+   "window": "Nov 30, 2026",
+   "note": "A thin Monday window with no ED drug RCTs and little from the core EM journals (the AEM amikacin-for-cystitis study and an EMJ boarding-and-sepsis paper posted without abstracts, so they're held for now). The EM items are a febrile neutropenia antibiotic-timing audit, the TETHYS hydroxyethyl starch trauma RCT, a review of 253 Datura poisonings, xylazine co-exposure in pregnant fentanyl users and a benzodiazepine premedication meta-analysis. A Pharmacotherapy cefepime neurotoxicity study, a DOAC–azole interaction review and a US drug shortage analysis round out 8 picks.",
+   "bottom_line": [
+    "Only about 1 in 10 ED febrile neutropenia patients got antibiotics within 60 minutes (median nearly 3 hours), and children were least likely to get protocol cefepime. Stock cefepime in the ED, build it into a triage order set and give it by IV push.",
+    "Standard empiric cefepime left half of ICU patients with total levels above 20 µg/mL, a range tied to neurotoxicity, while almost every isolate was already well covered. Suspect cefepime when a boarder turns confused or myoclonic, especially with AKI, and adjust the renal dose promptly.",
+    "Xylazine was found in 63% of fentanyl-positive pregnant patients, spread across the same ZIP codes as xylazine-negative ones. Test every fentanyl-positive patient rather than assuming xylazine is a local hot-spot problem, and expect sedation that naloxone won't reverse."
+   ],
+   "articles": [
+    {
+     "topic": "Sepsis / Febrile neutropenia",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Only 10% of ED febrile neutropenia patients got antibiotics within an hour, and children got protocol cefepime least often",
+     "title": "Emergency department management of febrile neutropenia: Adherence, timeliness, and exploratory analysis of protocol deviation in a tertiary care centre.",
+     "journal": "PLoS One",
+     "pub_date": "2026",
+     "population": "179 patients with febrile neutropenia (median age 28, 66 under 18), 1 tertiary cancer center ED in Riyadh, Saudi Arabia, Sep 2022–Sep 2023",
+     "pmid": "43112248",
+     "summary": "Adherence meant cefepime as the first antibiotic, or a documented alternative for cephalosporin allergy. Overall, 69% of patients got protocol-concordant therapy, but median time from registration to antibiotics was 176 minutes and only 10.5% met the 60-minute target. Adherence was lowest in leukemia (53%) and much lower in children than adults (56% vs 80%). It's a single-center audit without outcome data.",
+     "why": "Febrile neutropenia is one of the few ED infections where every hour of delay is clearly linked to worse outcomes. ED pharmacists can keep cefepime (2 g IV every 8 hours in adults, 50 mg/kg in children) in the automated cabinet, give it by IV push over about 5 minutes, and build weight-based pediatric dosing into the order set so kids aren't left waiting."
+    },
+    {
+     "topic": "Resuscitation / Trauma fluids",
+     "study_type": "RCT (multicenter, non-inferiority)",
+     "takeaway": "Hydroxyethyl starch met a wide non-inferiority margin vs crystalloid in trauma surgery, but the trial was far too small to call it safe",
+     "title": "Safety and efficacy of 6% hydroxyethyl starch in trauma patients: The randomized TETHYS non-inferiority study.",
+     "journal": "J Clin Anesth",
+     "pub_date": "Nov 2026",
+     "population": "159 adults with blunt or penetrating trauma, blood loss of 500 mL or more and surgery expected within 24 hours (median ISS 16), international multicenter",
+     "pmid": "43110471",
+     "summary": "Patients were randomized to 6% HES 130/0.4 or crystalloid to replace blood loss, guided by a MAP and hemodynamic algorithm. The 90-day composite of renal failure or death occurred in 4% with HES vs 8% with crystalloid (OR 0.38, 95% CI 0.09–1.64), which met a deliberately wide non-inferiority margin. Deaths (4% vs 5%), complications and renal function didn't differ. With only 9 primary events, the authors say the results can't establish safety.",
+     "why": "HES carries an FDA boxed warning for mortality, AKI and bleeding in critically ill and septic patients, and FDA says to use it only when adequate alternatives aren't available. This small trial doesn't change that: for bleeding trauma patients, stick with limited crystalloid and early blood products."
+    },
+    {
+     "topic": "Toxicology / Anticholinergic plants",
+     "study_type": "Systematic review of case reports",
+     "takeaway": "Across 253 Datura poisonings, most were recreational seeds or tea, 2% were fatal and standard drug screens missed the cause",
+     "title": "When the devil's trumpet starts to play: a comprehensive review of case reports on Datura stramonium intoxication.",
+     "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+     "pub_date": "Nov 2026",
+     "population": "116 published reports covering 253 human Datura stramonium (jimson weed) poisonings, ages 9 months to over 65, mostly from the US and Europe",
+     "pmid": "43108188",
+     "summary": "Exposures were mostly from eating seeds (30%) or drinking tea (21%), and the motive was usually recreational (46%) or accidental (23%). Cognitive and psychiatric symptoms and the classic anticholinergic toxidrome dominated, and 2% of cases were fatal. Care was mostly supportive (76%), with sedation in 64% and GI decontamination in 45%. Because tropane alkaloids aren't on standard drug screens, misdiagnosis is a real risk.",
+     "why": "Think anticholinergic poisoning in a young patient with delirium, dilated pupils, dry flushed skin, tachycardia and urinary retention plus a negative screen. Benzodiazepines handle agitation, and physostigmine (commonly 0.5–2 mg IV given slowly in adults, with ECG monitoring and toxicology input) can reverse the delirium and help confirm the diagnosis."
+    },
+    {
+     "topic": "Toxicology / Xylazine in pregnancy",
+     "study_type": "Cross-sectional geospatial analysis",
+     "takeaway": "Most fentanyl-positive pregnant patients also had xylazine, and they lived in the same areas as those without it",
+     "title": "Not Just a Hot Spot Problem: Geographic Overlap of Fentanyl and Xylazine in Pregnancy.",
+     "journal": "Am J Perinatol",
+     "pub_date": "Nov 2026",
+     "population": "110 pregnant patients with fentanyl-positive urine screens on the obstetric unit of a St. Louis tertiary center, Dec 2022–Jun 2025",
+     "pmid": "43113146",
+     "summary": "Xylazine was co-detected in 69 of 110 patients (63%), who came from 41 ZIP codes. ZIP code distribution didn't differ statistically between xylazine-positive and xylazine-negative patients (p = 0.59), and distance to the urban core was similar. ZIP codes with both groups sat closer to downtown. The authors argue for universal xylazine testing in fentanyl-positive pregnant patients.",
+     "why": "Xylazine adds deep sedation, bradycardia and hypotension that naloxone doesn't reverse, plus necrotic wounds, and its effects in pregnancy are largely unknown. In fentanyl-positive ED patients, give naloxone titrated to breathing, ask for xylazine testing, examine for wounds and loop in obstetrics for pregnant patients."
+    },
+    {
+     "topic": "Procedural sedation / Benzodiazepines",
+     "study_type": "Systematic review & meta-analysis (40 RCTs)",
+     "takeaway": "Benzodiazepine premedication didn't reliably improve patient satisfaction, but it did add amnesia and slightly slower recovery",
+     "title": "Benzodiazepine Premedication Before General Anesthesia or Deep Sedation: A Systematic Review and Meta-analysis of Randomized Trials.",
+     "journal": "Anesth Analg",
+     "pub_date": "Nov 2026",
+     "population": "40 RCTs of adults having elective procedures under general anesthesia or deep sedation, benzodiazepine premedication vs placebo, none or an active comparator",
+     "pmid": "43112164",
+     "summary": "Binary satisfaction outcomes favored benzodiazepines vs placebo or no premedication (15 trials; RR 1.25, 95% CI 1.09–1.43), but heterogeneity was very high, small-study effects were present and certainty was very low. Continuous satisfaction scores didn't differ (SMD −0.10), and there was no advantage over active comparators. Benzodiazepines tripled postoperative amnesia (RR 2.99) and lengthened recovery by about 2 minutes. Only 2 trials used a validated satisfaction tool.",
+     "why": "Reflexive midazolam before ED procedural sedation adds respiratory depression risk, especially with opioids or propofol, for little proven gain. Use it selectively: for very anxious patients, or as a small dose to blunt ketamine emergence reactions in adults."
+    },
+    {
+     "topic": "Critical care / Cefepime neurotoxicity",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Standard cefepime dosing in the ICU left half of patients with levels in the neurotoxic range while almost all bugs were well covered",
+     "title": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness.",
+     "journal": "Pharmacotherapy",
+     "pub_date": "Dec 2026",
+     "population": "72 adult ICU patients on label- or guideline-recommended empiric cefepime with a measured serum level (72 isolates), 1 US academic center (Maine), 2020–2025",
+     "pmid": "43107877",
+     "summary": "Median total cefepime concentration was 20 µg/mL (IQR 12–46). Estimated free levels were below the MIC for just 4% of isolates, 1–4× the MIC for 29% and more than 4× the MIC for 67%. Meanwhile, 17% of patients had levels of 16–20 µg/mL (moderate neurotoxicity risk) and 51% had levels above 20 µg/mL (high risk). It's a small single-center sample of patients who happened to have levels drawn.",
+     "why": "Cefepime is the go-to anti-pseudomonal in many ED sepsis order sets, and its neurotoxicity (encephalopathy, myoclonus, nonconvulsive status) is most common with AKI. Reassess renal dosing at 24–48 hours in boarders, think of cefepime when mental status worsens on therapy, and use TDM where available."
+    },
+    {
+     "topic": "Drug interactions / DOACs and azoles",
+     "study_type": "Focused systematic review",
+     "takeaway": "Azole antifungals raised DOAC exposure anywhere from 0% to 160%, with ketoconazole consistently the worst",
+     "title": "Focused Review: Clinically Relevant Interactions Between Direct Oral Anticoagulants (DOACs) and Systemically Administered Azole Antifungals.",
+     "journal": "Basic Clin Pharmacol Toxicol",
+     "pub_date": "Jan 2027",
+     "population": "11 published human interaction studies plus product labeling data covering 28 DOAC–azole pairs",
+     "pmid": "43108912",
+     "summary": "DOACs depend on CYP3A4 and P-glycoprotein, which azoles inhibit to varying degrees. Quantified exposure data existed for 20 of 28 DOAC–azole pairs, and AUC increases ranged from none to 160% depending on the pair. Ketoconazole was the best studied and had the largest effect. The review doesn't link exposure changes to bleeding outcomes.",
+     "why": "When an ED patient on apixaban or rivaroxaban is started on an azole (or arrives bleeding while on one), check the pair. Labeling says to avoid rivaroxaban with combined strong CYP3A4 and P-gp inhibitors such as ketoconazole or itraconazole, and to halve apixaban (or avoid it if already on 2.5 mg twice daily); fluconazole interactions are milder but still matter at high doses."
+    },
+    {
+     "topic": "Drug shortages / Outpatient access",
+     "study_type": "Repeated cross-sectional analysis (IQVIA)",
+     "takeaway": "After a reported drug shortage, US outpatient fills fell by a quarter within a month and by 80% at a year",
+     "title": "Population-Level Impact of Drug Shortages on Outpatient Prescription Fills in the United States, 2017-2021.",
+     "journal": "Clin Pharmacol Ther",
+     "pub_date": "Nov 2026",
+     "population": "53 outpatient drug shortages in US prescription fill data (IQVIA Longitudinal Prescription dataset), 2017–2021",
+     "pmid": "43113397",
+     "summary": "Most shortages involved oral drugs (87%), generics (70%) and sole-manufacturer products (51%), with nervous system drugs the largest class. Compared with the pre-shortage trend, fills dropped 26% within a month of the reported supply disruption, 62% at 6 months and 80% at 12 months. The study can't tell whether patients switched to alternatives or went without.",
+     "why": "A discharge prescription for a drug in shortage may never get filled. ED pharmacists can check the ASHP or FDA shortage lists before discharge, suggest an available alternative up front, and ask about gaps at med reconciliation when patients return with uncontrolled chronic conditions."
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "window": "Nov 29, 2026",
    "note": "A very thin Sunday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are a Tunisian ED audit of activated charcoal, a 23-year Iowa review of pediatric cannabis edible exposures, a 799-patient hornet envenomation cohort and a review of the furosemide stress test for de-resuscitation. A midodrine vs atomoxetine pilot RCT, a review of adjunctive beta-lactams for enterococcal bacteremia and a review of pharmacist roles in candidemia stewardship round it out.",
@@ -1125,114 +1233,6 @@
      "pmid": "43056654",
      "summary": "Participants got placebo, rimegepant 75 mg every other day, or rimegepant 75 mg daily for 12 weeks. Both regimens beat placebo on monthly migraine days (−0.6 days every other day; −1.8 days daily). All five key secondary endpoints were met with daily dosing, but not with every-other-day dosing. Most adverse events were mild or moderate.",
      "why": "More ED migraine patients will be on a daily gepant. Rimegepant is a CYP3A4 substrate, so watch strong inhibitors like clarithromycin or azoles, and gepants can be used alongside ED migraine cocktails (dopamine antagonists, NSAIDs)."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "window": "Nov 18, 2026",
-   "note": "No ED drug RCTs this window, so this issue runs 8 picks led by two meta-analyses (prehospital TXA and adjunct intra-arterial thrombolysis after thrombectomy). The other EM items are a droperidol agitation review, a pediatric methemoglobinemia series, a PE catheter-lytic bleeding score and the clinical fallout of the 2024–25 IV fluid shortage; a driving-risk medication study and an ICU GI bleeding analysis round it out.",
-   "bottom_line": [
-    "Pooling the three prehospital RCTs, early TXA in trauma was linked to about 19% lower 30-day mortality, with no significant rise in clots or seizures. The TBI-specific estimate rests on one trial and remains uncertain.",
-    "Droperidol is back as a first-line option for severe ED agitation: in pooled data it sedated about twice as many patients by 15 minutes as ziprasidone or lorazepam, with less respiratory depression and clinically significant QT prolongation in only about 1%.",
-    "In infants with methemoglobinemia, topical lidocaine and prilocaine (often around circumcision) caused most cases. Methylene blue lowered levels further than IV ascorbic acid, and an unexplained case should prompt a look for congenital CYB5R3 deficiency."
-   ],
-   "articles": [
-    {
-     "topic": "Trauma / Hemorrhage",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Prehospital TXA was linked to about 19% lower 30-day mortality across three trauma RCTs, without a clear clot signal",
-     "title": "Prehospital tranexamic acid in trauma and traumatic brain injury: a systematic review with meta-analysis of randomized comparative evidence.",
-     "journal": "BMC Emerg Med",
-     "pub_date": "Aug 2026",
-     "population": "21 reports reviewed; RCT-only pooled analysis of PATCH-Trauma, STAAMP and ROC-TXA",
-     "pmid": "43046131",
-     "summary": "The authors pooled only independent randomized trials for efficacy and summarized observational data separately. Prehospital TXA was associated with lower 28- or 30-day mortality (RR 0.81, 95% CI 0.68–0.95). The TBI estimate came from ROC-TXA alone and wasn't significant (RR 0.87, 95% CI 0.64–1.20). Thromboembolic events and seizures weren't significantly increased, but DVT and PE point estimates leaned toward harm with wide intervals.",
-     "why": "Supports giving TXA early (1 g IV over 10 minutes, ideally within 1 hour and no later than 3 hours from injury) in bleeding trauma, including in the field. ED pharmacists should confirm the time of any prehospital dose so the second gram (1 g over 8 hours) isn't missed or doubled."
-    },
-    {
-     "topic": "Toxicology / Agitation",
-     "study_type": "Narrative review",
-     "takeaway": "Droperidol sedated agitated ED patients faster than ziprasidone or lorazepam, with rare QT problems",
-     "title": "The Role of Droperidol in the Management of Acute Agitation: A Comprehensive Review.",
-     "journal": "J Clin Psychopharmacol",
-     "pub_date": "Nov 2026",
-     "population": "RCTs, systematic reviews and observational studies of droperidol for acute agitation, 2000–2025",
-     "pmid": "43049443",
-     "summary": "Droperidol worked within 3–10 minutes, and 64% of patients were adequately sedated at 15 minutes vs 25–35% with ziprasidone and 29% with lorazepam. Respiratory depression was less common (12% vs 36–39% with ziprasidone and 48% with lorazepam). QT prolongation occurred in 1.3% of 1,009 patients, mostly those with existing risk factors, and torsades was very rare in large series. Adding midazolam sped sedation and cut rescue medication use (41% vs 62%).",
-     "why": "Supports droperidol (commonly 5–10 mg IM/IV in adults, lower in older patients) as a first-line agent for severe agitation, per ACEP. Get an ECG once the patient is calm, check for other QT-prolonging drugs and low potassium or magnesium, and consider pairing it with midazolam."
-    },
-    {
-     "topic": "Toxicology / Methemoglobinemia",
-     "study_type": "Retrospective case series",
-     "takeaway": "Infant methemoglobinemia was mostly caused by local anesthetics; methylene blue lowered levels more than IV vitamin C",
-     "title": "Pediatric methemoglobinemia in the emergency department: etiology, treatment patterns, and short-term outcomes.",
-     "journal": "Postgrad Med",
-     "pub_date": "Nov 2026",
-     "population": "24 children with methemoglobin of 5% or more (median age 4 months, 88% male), 1 Turkish pediatric ED, 2022–2025",
-     "pmid": "43046691",
-     "summary": "Median SpO2 was 88% and median initial methemoglobin 25.5%. Drug exposure explained 79% of cases, mostly lidocaine (10) and prilocaine (7), often around circumcision, and 4 of the 5 patients without an exposure had pathogenic or likely pathogenic CYB5R3 variants. Post-treatment methemoglobin was lower with methylene blue (11 patients) than IV ascorbic acid (13 patients), 2.6% vs 7.8%, though relative reduction didn't differ significantly. The treatment comparison was small and exploratory.",
-     "why": "Think methemoglobinemia in a cyanotic infant with SpO2 stuck near 85–88% after a procedure or topical anesthetic. Methylene blue 1–2 mg/kg IV over 5 minutes is first-line; screen for G6PD deficiency when possible and use ascorbic acid if methylene blue is contraindicated. Watch benzocaine and lidocaine sprays before pediatric intubation."
-    },
-    {
-     "topic": "Stroke / Thrombolysis",
-     "study_type": "Meta-analysis of 10 RCTs",
-     "takeaway": "Adding intra-arterial thrombolysis after successful thrombectomy raised excellent 90-day outcomes from 37% to 45%",
-     "title": "Adjunct Intra-Arterial Thrombolysis following Endovascular Thrombectomy in Different Patient Subgroups: An Updated Meta-Analysis of Ten Randomized Controlled Trials.",
-     "journal": "J Neuroradiol",
-     "pub_date": "Nov 2026",
-     "population": "10 RCTs, 2,988 patients with acute ischemic stroke treated with thrombectomy with or without adjunct IA lytic",
-     "pmid": "43051491",
-     "summary": "Excellent functional outcome (mRS 0–1 at 90 days) occurred in 44.9% with adjunct IA thrombolysis vs 36.9% with thrombectomy alone (RR 1.22, 95% CI 1.10–1.35). Functional independence, symptomatic ICH and mortality didn't differ significantly, but the intervals couldn't rule out meaningful harm. The effect didn't vary by bridging IV lytic, alteplase vs tenecteplase or reperfusion grade, and it was significant only for anterior circulation occlusions.",
-     "why": "Pooled data now favor adjunct IA lytics after anterior-circulation thrombectomy, but the basilar trial INSIST-IT (Nov 8 issue) stopped early for safety. Stroke pharmacists preparing IA alteplase or tenecteplase should confirm the occlusion site and total lytic dose given."
-    },
-    {
-     "topic": "Anticoagulation / PE thrombolysis",
-     "study_type": "Risk model derivation & external validation",
-     "takeaway": "A four-item score (female, hypertension, age, high-risk PE) flagged patients with triple the bleeding risk after catheter-directed lytics",
-     "title": "Major Bleeding After Catheter-Directed Thrombolysis for Acute Pulmonary Embolism: Derivation and Transferability of the F-HARP Risk Assessment Model.",
-     "journal": "J Thromb Haemost",
-     "pub_date": "Nov 2026",
-     "population": "1,246 patients from 16 cohorts and trials of catheter-directed thrombolysis for PE; external cohort of 566 from RIETE",
-     "pmid": "43051620",
-     "summary": "Major bleeding occurred in 6.0% of the derivation cohort, including 10 intracranial hemorrhages. The F-HARP model (female sex, hypertension, age, high-risk PE) had an optimism-corrected AUROC of 0.70. In the independent cohort, high-risk patients bled more often within 30 days (11.2% vs 3.8%; OR 3.18), but discrimination was modest (AUROC 0.64) and calibration imperfect.",
-     "why": "Useful context during PERT discussions about catheter-directed lytics for intermediate- or high-risk PE. Pharmacists can flag high F-HARP patients for tighter heparin anti-Xa monitoring, lower lytic doses and close neuro checks; the authors say it isn't ready for precise risk estimates."
-    },
-    {
-     "topic": "Drug shortages / IV fluids",
-     "study_type": "Retrospective cohort (TriNetX, matched)",
-     "takeaway": "During the post-Hurricane Helene IV fluid shortage, ED patients had slightly more sepsis, AKI and admissions",
-     "title": "Clinical Outcomes Associated With Intravenous Fluid Shortages in Emergency Department Patients: A Propensity Score Matched Cohort Study.",
-     "journal": "Health Serv Insights",
-     "pub_date": "Nov 2026",
-     "population": "About 2.77 million matched adult ED patients per group, aged 18–65, shortage (Oct 2024–May 2025) vs prior adequate-supply period",
-     "pmid": "43048499",
-     "summary": "Fluid administration fell during the shortage (HR 0.87), as expected. Within 7 days, shortage-period visits were linked to small increases in sepsis (HR 1.07), gastroenteritis (HR 1.15), hyponatremia (HR 1.07), AKI (HR 1.01) and hospitalization (HR 1.06), with no difference in mortality. The authors note the effects are statistically significant but small for individual patients, and period-to-period differences may be confounded.",
-     "why": "Conservation strategies like oral rehydration for mild dehydration, IV push instead of piggyback for compatible drugs and smaller diluent volumes appeared mostly safe at the population level. The sepsis and admission signals argue for protecting fluid supply for resuscitation first in the next shortage."
-    },
-    {
-     "topic": "Medication safety / Driving risk",
-     "study_type": "Case-crossover & case-control",
-     "takeaway": "A third of injured road users in the ED had taken a prescription drug that day; muscle relaxants carried the highest crash risk",
-     "title": "Prescription drugs and the risk of road traffic crashes in Bordeaux, France: a study matching emergency department health reports and a pharmaceutical reimbursement registry.",
-     "journal": "BMJ Public Health",
-     "pub_date": "Nov 2026",
-     "population": "17,296 drivers and vulnerable road users seen within 24 hours of a crash, 1 French university hospital ED, 2013–2021",
-     "pmid": "43048298",
-     "summary": "On the day of the crash, 32.9% had been exposed to at least one prescription drug. Drugs in France's highest driving-risk tier (level 3) were linked to crashes in the case-crossover analysis, especially anxiolytics, opioids and antidepressants. In the case-control analysis, level 2 (aOR 1.27) and level 3 (aOR 1.43) drugs raised risk, and centrally acting muscle relaxants carried the highest odds (aOR 2.26). About 4% of crashes were attributable to these medications.",
-     "why": "ED discharge prescriptions for opioids, benzodiazepines and muscle relaxants such as cyclobenzaprine need explicit no-driving counseling, especially for the first doses and when combined. It is another reason to leave muscle relaxants off routine back pain discharges."
-    },
-    {
-     "topic": "Critical care / Stress ulcer prophylaxis",
-     "study_type": "Cohort (secondary analysis of RCT)",
-     "takeaway": "Clinically important upper GI bleeding in ventilated ICU patients was linked to about 56% higher ICU mortality",
-     "title": "ICU Mortality Associated With Clinically Important Upper Gastrointestinal Bleeding: A Multistate Analysis.",
-     "journal": "Crit Care Med",
-     "pub_date": "Nov 2026",
-     "population": "4,821 invasively ventilated adults in an international pantoprazole vs placebo stress ulcer prophylaxis trial",
-     "pmid": "43049476",
-     "summary": "Clinically important upper GI bleeding developed in 104 patients (2.2%). Median ICU stay was 19 days with bleeding vs 9 days without. Treating bleeding as a time-dependent event to avoid immortal time bias, it was associated with higher ICU mortality (HR 1.56, 95% CI 1.13–2.15) after adjusting for severity, organ support and randomized pantoprazole assignment.",
-     "why": "Shows these bleeds aren't benign, which supports stress ulcer prophylaxis (e.g., pantoprazole 40 mg IV daily) in ventilated patients, including ED boarders. Reassess the indication at extubation and transfer so prophylaxis doesn't continue unneeded."
     }
    ]
   }
