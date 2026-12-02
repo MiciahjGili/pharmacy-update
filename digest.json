@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-02",
+   "window": "Dec 1, 2026",
+   "note": "No ED drug RCTs this window, and an AJEM letter on sugammadex in the ED posted without an abstract, so it's held for now. The EM items are a statewide Australian STEMI cohort on prehospital drug bundles, a Clinical Toxicology series on oral naltrexone after naloxone, a JTH study of false-high DOAC anti-Xa levels from prophylactic anticoagulants, a propofol-ketofol systematic review and an Annals of Pharmacotherapy midodrine dosing cohort. A tazobactam PK analysis, an apixaban vs rivaroxaban VTE meta-analysis and the 2026 IAS-USA HIV treatment guideline in JAMA round out 8 picks.",
+   "bottom_line": [
+    "Prophylactic fondaparinux pushed DOAC-calibrated anti-Xa results to 50 ng/mL or more in 30–70% of patients who had taken no DOAC, and dalteparin did so occasionally. Before an anti-Xa level drives andexanet, 4F-PCC or a surgical delay, check the MAR for recent heparin-type prophylaxis.",
+    "In 4,330 confirmed STEMIs, getting every indicated prehospital drug (aspirin, heparin, analgesia, nitrate, oxygen only if hypoxic) was tied to about 30% lower mortality, with heparin the strongest single link. In STEMI mimics the same bundle doubled bleeding, so the ECG read matters as much as the checklist.",
+    "In 12 patients without opioid dependence, oral naltrexone after naloxone let infusions stop a median of 3 hours later with no recurrent toxicity. It's an option for selected opioid-naive or accidental long-acting ingestions, never for patients who use opioids regularly."
+   ],
+   "articles": [
+    {
+     "topic": "Cardiology / Prehospital STEMI",
+     "study_type": "Retrospective cohort (statewide registry)",
+     "takeaway": "Giving every indicated prehospital STEMI drug was linked to 30% lower mortality, but more bleeding in STEMI mimics",
+     "title": "Prehospital Pharmacologic Bundle Adherence and Outcomes in Suspected ST-Segment Elevation Myocardial Infarction.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "8,077 patients with paramedic-suspected STEMI (4,330 confirmed STEMI, 2,875 mimics), Victorian Ambulance STEMI registry, Australia, 2020–2025",
+     "pmid": "43117731",
+     "summary": "The bundle was aspirin, heparin, analgesia, glyceryl trinitrate and oxygen for hypoxemia, each counted only when the patient was eligible. Complete adherence happened in just 43% of confirmed STEMIs, and it was associated with lower 30-day mortality (aOR 0.71, 95% CI 0.57–0.88) and long-term mortality (aHR 0.70), with risk climbing once adherence dropped below 75%. Heparin was the single component most clearly tied to survival (aHR 0.70). In patients who turned out not to have STEMI, mortality wasn't significantly different but bleeding more than doubled (aOR 2.33).",
+     "why": "The ED version of this bundle is the same: chewed aspirin 162–325 mg, a weight-based heparin bolus once STEMI is confirmed, nitrates only without hypotension, RV infarct or recent PDE-5 inhibitor use, and oxygen only below about 90% saturation. ED pharmacists can audit for missed doses on arrival from EMS, and hold off on heparin when the ECG or history points to a mimic such as pericarditis or dissection."
+    },
+    {
+     "topic": "Toxicology / Opioid overdose",
+     "study_type": "Retrospective case series",
+     "takeaway": "Oral naltrexone after naloxone let infusions stop within hours in non-dependent overdose patients, without rebound or withdrawal",
+     "title": "Oral naltrexone as an adjunct to naloxone in acute opioid poisoning: a retrospective case series.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "12 patients (median age 36, 10 male, 1 child) with suspected acute opioid toxicity given oral naltrexone, 1 toxicology service, 2019–2025",
+     "pmid": "43118442",
+     "summary": "Every patient got naloxone first, and 6 were on naloxone infusions before naltrexone. Those infusions were stopped a median of 3 hours (range 1–4) after naltrexone. Five patients had already been accepted to a step-down unit for an expected long infusion, and 4 of them avoided that admission. No patient had recurrent opioid toxicity or precipitated withdrawal, but the series is tiny and uncontrolled.",
+     "why": "Long-acting opioids (methadone, extended-release oxycodone, accidental pediatric ingestions) can mean a day of naloxone drips and monitoring. A long-acting oral antagonist is an interesting off-label shortcut, but in anyone with opioid dependence it would cause prolonged, hard-to-treat withdrawal and block analgesia, so it belongs only in carefully selected patients with toxicology input."
+    },
+    {
+     "topic": "Anticoagulant reversal / DOAC levels",
+     "study_type": "Cross-sectional laboratory study",
+     "takeaway": "Prophylactic fondaparinux and dalteparin made DOAC anti-Xa assays read falsely high in patients on no DOAC",
+     "title": "Effect of prophylactic-dose parenteral anticoagulants on direct oral factor Xa inhibitor-calibrated anti-Xa assays.",
+     "journal": "J Thromb Haemost",
+     "pub_date": "Dec 2026",
+     "population": "88 hospitalized adults on prophylactic SC heparin (28), dalteparin (30) or fondaparinux (30), with no DOAC in the prior 5 days",
+     "pmid": "43119081",
+     "summary": "Each patient's blood was run on apixaban-, edoxaban- and rivaroxaban-calibrated anti-Xa assays. Unfractionated heparin never produced a reading of 30 ng/mL or more. With dalteparin, 3–37% of results were 30 or above (depending on the assay) and 3% were 50 or above. With fondaparinux, 77–93% were 30 or above and 30–70% were 50 or above, the thresholds commonly used to decide on reversal or to delay surgery.",
+     "why": "These assays aren't drug-specific, so a boarder or transfer who got fondaparinux or LMWH prophylaxis can look 'anticoagulated' on a DOAC level. ED pharmacists should check the MAR and last doses before an anti-Xa result triggers andexanet or 4F-PCC, which carry thrombotic risk and high cost."
+    },
+    {
+     "topic": "Procedural sedation / Ketofol",
+     "study_type": "Systematic review",
+     "takeaway": "Ketofol is a reasonable alternative to propofol alone for ED sedation, but no ketamine-propofol ratio is best for everyone",
+     "title": "Current Use and Safety Profile of Propofol and Ketofol in Acute and Emergency Care: A Systematic Review.",
+     "journal": "Curr Pharm Des",
+     "pub_date": "Nov 2026",
+     "population": "RCTs and evidence syntheses on propofol, ketofol and ketamine for procedural sedation, emergency induction and ICU analgosedation",
+     "pmid": "43114081",
+     "summary": "Compared with ketamine alone, ketofol reduced recovery reactions and vomiting (moderate certainty). A network meta-analysis of 82 RCTs within the review found ketamine-propofol gave the best patient satisfaction but more neurological adverse events than midazolam-opioid regimens. For emergency induction, one small RCT found ketofol hemodynamically similar to reduced-dose etomidate. Ratios, doses and outcome definitions varied widely, and the respiratory advantage of ketofol over propofol alone was inconsistent; the protocol wasn't registered.",
+     "why": "Ketofol makes most sense when a patient has limited respiratory or blood pressure reserve, since ketamine offsets some of propofol's hypotension. Pharmacists can standardize one mixture (commonly 1:1, given in small titrated aliquots) and label it clearly to avoid dosing confusion between the two drugs."
+    },
+    {
+     "topic": "Shock / Vasopressor weaning",
+     "study_type": "Propensity-matched cohort",
+     "takeaway": "Starting midodrine at 30 mg a day or more didn't speed vasopressor weaning compared with lower doses",
+     "title": "Association Between Midodrine Dose and Vasopressor Liberation in Critically Ill Adults: A Propensity Score-Matched Cohort Study.",
+     "journal": "Ann Pharmacother",
+     "pub_date": "Dec 2026",
+     "population": "412 matched adult ICU patients (206 per group) on IV vasopressors for at least 24 hours before midodrine, 1 US center",
+     "pmid": "43116631",
+     "summary": "Patients were grouped by initial daily midodrine dose: under 30 mg or 30 mg and above. Time to successful vasopressor liberation didn't differ (adjusted HR 1.01, 95% CI 0.73–1.40), nor did the share alive and off pressors at 24 and 72 hours, ICU stay or bradycardia. In-hospital mortality was higher in the low-dose group (33% vs 23%), which the design can't explain and may reflect residual confounding.",
+     "why": "Coming right after a pilot RCT where midodrine didn't prevent hypotension (Nov 30 issue), this adds to doubts that pushing the dose helps. If midodrine is used to wean boarding patients off norepinephrine, a modest start (such as 10 mg three times daily) with a clear stop plan is reasonable; watch for bradycardia and supine hypertension."
+    },
+    {
+     "topic": "Critical care / Beta-lactam dosing",
+     "study_type": "Population PK analysis (pooled, 9 studies)",
+     "takeaway": "Standard tazobactam doses often fell short of aggressive targets in critically ill patients with high kidney clearance",
+     "title": "Optimising tazobactam dosing in critically ill adult patients without renal replacement therapy: a population pharmacokinetic analysis of individual patient data pooled from multiple clinical studies.",
+     "journal": "Crit Care",
+     "pub_date": "Sep 2026",
+     "population": "421 critically ill adults not on RRT, 1,771 tazobactam concentrations pooled from 9 clinical studies",
+     "pmid": "43114556",
+     "summary": "Tazobactam clearance depended on eGFR, body weight and its partner drug (piperacillin or ceftolozane). Standard regimens met a conservative target (free level above 1 mg/L for 20% of the interval) at eGFRs of 80 and 140 mL/min. More aggressive targets, which may matter for organisms with high beta-lactamase production, were rarely met at an eGFR of 140 and needed higher doses by continuous infusion. It's a modeling study without clinical outcomes.",
+     "why": "Young trauma, burn and septic patients often have augmented renal clearance, and the beta-lactamase inhibitor can run out before the beta-lactam does. For piperacillin-tazobactam in these patients, give a full first dose fast and then use extended or continuous infusion rather than short 30-minute infusions."
+    },
+    {
+     "topic": "Anticoagulation / VTE treatment",
+     "study_type": "Meta-analysis (26 studies, frequentist and Bayesian)",
+     "takeaway": "Apixaban matched rivaroxaban on recurrent VTE with about 25% less bleeding, mostly from observational data",
+     "title": "Apixaban versus rivaroxaban for acute and extended treatment of venous thromboembolism: a frequentist and bayesian meta-analysis.",
+     "journal": "J Thromb Thrombolysis",
+     "pub_date": "Dec 2026",
+     "population": "26 studies (24 pooled) directly comparing apixaban and rivaroxaban in adults with VTE, searched through Oct 2026",
+     "pmid": "43117466",
+     "summary": "Recurrent VTE didn't differ (adjusted HR 0.86, 95% CI 0.63–1.17). Bleeding favored apixaban in adjusted analyses (HR 0.73, 95% CI 0.60–0.89) and in Bayesian models (98% probability of less bleeding), though the raw-count result was borderline and heterogeneous. Extended-treatment results were imprecise, and overall certainty was low to very low.",
+     "why": "Supports apixaban (10 mg twice daily for 7 days, then 5 mg twice daily) as a reasonable default for ED-discharged DVT or low-risk PE when bleeding risk is a concern. Rivaroxaban (15 mg twice daily for 21 days, then 20 mg daily with food) remains an option when once-daily dosing matters later; either way, confirm the loading phase is on the prescription."
+    },
+    {
+     "topic": "Infectious disease / HIV",
+     "study_type": "Guideline (IAS-USA 2026)",
+     "takeaway": "Updated HIV guideline keeps bictegravir or dolutegravir plus two NRTIs first-line and expands long-acting options",
+     "title": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
+     "journal": "JAMA",
+     "pub_date": "Dec 2026",
+     "population": "International expert panel review of evidence published or presented Oct 2024–Sep 2026",
+     "pmid": "43117133",
+     "summary": "Treatment is recommended for everyone with HIV. Initial therapy remains an integrase inhibitor (bictegravir or dolutegravir) plus tenofovir (TAF or TDF) and emtricitabine or lamivudine, with more data supporting dolutegravir-lamivudine as a 2-drug start. New combinations and long-acting injectables widen the options for tailoring regimens. The guideline also covers switching, lab monitoring, pregnancy, TB, transplant, cancer, substance use and cardiometabolic risk.",
+     "why": "ED patients with HIV often get drugs that interact with their regimen: integrase inhibitors bind to calcium, magnesium, iron and antacids, and cobicistat- or ritonavir-boosted regimens raise levels of midazolam, fentanyl, DOACs and some steroids. Check the full regimen at med reconciliation before ordering, and don't let an ED visit interrupt ART doses."
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "window": "Nov 30, 2026",
    "note": "A thin Monday window with no ED drug RCTs and little from the core EM journals (the AEM amikacin-for-cystitis study and an EMJ boarding-and-sepsis paper posted without abstracts, so they're held for now). The EM items are a febrile neutropenia antibiotic-timing audit, the TETHYS hydroxyethyl starch trauma RCT, a review of 253 Datura poisonings, xylazine co-exposure in pregnant fentanyl users and a benzodiazepine premedication meta-analysis. A Pharmacotherapy cefepime neurotoxicity study, a DOAC–azole interaction review and a US drug shortage analysis round out 8 picks.",
@@ -1125,114 +1233,6 @@
      "pmid": "43059105",
      "summary": "Neither approach reduced mortality (SDD RR 0.96; biotics RR 0.93, 95% CI 0.87–1.00). SDD reduced ICU-acquired infections (RR 0.76, 95% CI 0.60–0.98) and halved pneumonia (RR 0.50), while probiotics didn't significantly reduce infections overall (RR 0.82). Prebiotics or synbiotics lowered pneumonia (RR 0.70). The two strategies were compared only indirectly, and the probiotic trials varied widely.",
      "why": "SDD remains a debated, resistance-sensitive strategy, and routine probiotics for ventilated patients still lack mortality benefit (and carry bacteremia risk in the immunocompromised). Expect stewardship pharmacists to weigh local resistance before adopting SDD for long ED boarders on ventilators."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "window": "Nov 19, 2026",
-   "note": "One sepsis RCT (CEMVIS, megadose vitamin C) leads a window that is otherwise mostly observational for ED pharmacotherapy. The other EM items are a Kcentra vs Balfaxar aPTT comparison, a Dutch multicenter ED intubation cohort, a meta-analysis on early VTE prophylaxis after traumatic brain bleeds and Australian wastewater data on illicit etomidate. Three RCTs outside the ED (apixaban in cirrhosis, DOAC prescribing alerts, rimegepant prevention) round out 8 picks.",
-   "bottom_line": [
-    "Megadose IV vitamin C (12 g every 12 hours) didn't lower 28-day mortality in sepsis, caused more hypernatremia, and trended toward harm in septic shock. Keep it off ED and ICU sepsis order sets.",
-    "Starting pharmacologic VTE prophylaxis within 72 hours of a traumatic brain bleed was linked to about half the VTE with no rise in bleed progression, surgery or death across 18,500 patients (observational data).",
-    "Etomidate is showing up as an illicit adulterant and in vapes: Australian wastewater detections rose from 28% to 43% of samples as xylazine fell. Suspect it in overdoses with prolonged sedation, myoclonus or unexplained adrenal suppression."
-   ],
-   "articles": [
-    {
-     "topic": "Sepsis / Adjunctive therapy",
-     "study_type": "RCT (multicenter, single-blind)",
-     "takeaway": "Megadose IV vitamin C didn't reduce 28-day sepsis mortality and caused more hypernatremia",
-     "title": "Effect of megadose vitamin C in patients with sepsis: the CEMVIS randomized clinical trial.",
-     "journal": "Crit Care",
-     "pub_date": "Aug 2026",
-     "population": "231 adults with Sepsis-3 sepsis, 4 tertiary hospitals in China, 2022–2024",
-     "pmid": "43053147",
-     "summary": "Patients were randomized, stratified by septic shock, to IV vitamin C 12 g every 12 hours for 4 days or placebo. 28-day mortality was 30.7% vs 31.0% (OR 0.99, 95% CI 0.56–1.74), and ventilation, vasopressor and RRT duration and SOFA changes didn't differ. Hypernatremia was more common with vitamin C (35% vs 21%). A prespecified subgroup interaction suggested possible benefit without shock (15% vs 34% mortality) and possible harm with shock (39% vs 29%), with harm leaning stronger as lactate rose.",
-     "why": "Adds to LOVIT and VICTAS: high-dose vitamin C isn't a sepsis therapy, and it may hurt patients in shock. Pharmacists can remove it from sepsis protocols; vitamin C can also falsely raise point-of-care glucose readings."
-    },
-    {
-     "topic": "Anticoagulant reversal",
-     "study_type": "Cohort (propensity-matched)",
-     "takeaway": "Balfaxar's higher heparin content didn't raise aPTT more than Kcentra after DOAC or warfarin reversal",
-     "title": "Activated partial thromboplastin time following Kcentra® versus Balfaxar® reversal of apixaban, rivaroxaban, and warfarin: a propensity-score matched cohort study.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "30 matched adults (15 per product) given 4F-PCC for apixaban, rivaroxaban or warfarin reversal with pre and post aPTT, 1 US center",
-     "pmid": "43057151",
-     "summary": "Balfaxar contains roughly 2–10 times more heparin than Kcentra, so the authors checked whether it prolongs aPTT. Patients were matched on baseline aPTT and PCC dose. Median aPTT actually fell slightly with both (−1.2 s with Kcentra, −2.4 s with Balfaxar; difference not significant), and hemostatic effectiveness, 7-day clots and mortality didn't differ. The sample was very small and the confidence intervals were wide, so equivalence isn't proven.",
-     "why": "Reassuring for formularies that stock either 4F-PCC, and for pharmacists fielding questions about heparin content. Still avoid either product in patients with a history of HIT, since both contain heparin."
-    },
-    {
-     "topic": "RSI / Airway",
-     "study_type": "Retrospective cohort (multicenter)",
-     "takeaway": "Dutch EDs hit 94% first-pass success with mostly video laryngoscopy and etomidate, but 1 in 7 had an adverse event",
-     "title": "Endotracheal intubation practices, success rates and adverse events in four Dutch emergency departments: a multicentre retrospective study.",
-     "journal": "Scand J Trauma Resusc Emerg Med",
-     "pub_date": "Aug 2026",
-     "population": "1,250 ED intubations at 4 Dutch teaching hospitals, 2019–2023",
-     "pmid": "43053187",
-     "summary": "Nearly half of intubations were after ROSC (47%), and video laryngoscopy (90%) and etomidate (74%) dominated. First-pass success was 93.8% regardless of operator specialty or training level. Adverse events occurred in 14.5%, mainly hypotension (6.5%) and desaturation (4.7%). Older age and a cardiac indication predicted hypotension, higher BMI and multiple attempts predicted desaturation, and lower pre-intubation SpO2 predicted peri-intubation arrest.",
-     "why": "Peri-intubation hypotension remains the most common complication even with etomidate. ED pharmacists can push for push-dose or infusion vasopressors drawn up before induction in older and post-arrest patients, plus reduced induction doses in shock."
-    },
-    {
-     "topic": "Neuro emergencies / VTE prophylaxis",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Starting VTE prophylaxis within 72 hours of a traumatic brain bleed halved VTE without more bleed progression",
-     "title": "Early pharmacological thromboprophylaxis for patients with traumatic intracranial hemorrhage: a systematic review and meta-analysis.",
-     "journal": "Neurosurg Rev",
-     "pub_date": "Nov 2026",
-     "population": "13 cohort studies, 18,554 patients with traumatic intracranial hemorrhage",
-     "pmid": "43055821",
-     "summary": "Early prophylaxis was defined as starting within 72 hours of admission. It was associated with lower VTE (OR 0.51, 95% CI 0.39–0.67) and no significant difference in ICH progression (OR 0.91), cranial surgery (OR 1.15) or in-hospital mortality (OR 0.99). All included studies were observational, so residual confounding (healthier patients getting earlier prophylaxis) is likely.",
-     "why": "Supports a protocolized start of enoxaparin (commonly 30–40 mg SC, often 24–72 hours after a stable repeat CT) rather than open-ended delays in TBI patients admitted from the ED. Pharmacists can prompt the team to set the start time at admission."
-    },
-    {
-     "topic": "Toxicology / Adulterants",
-     "study_type": "Wastewater surveillance",
-     "takeaway": "Etomidate appeared in Australian wastewater and spread as xylazine detections fell from 41% to 5%",
-     "title": "Emerging Trends in Etomidate and Xylazine: Wastewater-Based Monitoring Reveals the First Detection of Etomidate in Australia.",
-     "journal": "Drug Test Anal",
-     "pub_date": "Nov 2026",
-     "population": "936 influent wastewater samples from metropolitan and regional Australian catchments, Apr 2025–Apr 2026",
-     "pmid": "43053574",
-     "summary": "Xylazine was found in 188 samples and etomidate in 183. Xylazine detection fell steadily from 41% to 5% over the year, while etomidate detection in major cities rose from 28% to 43% and spread to regional areas. Wastewater detection came before other surveillance systems picked up etomidate. The data show population-level presence, not individual exposures or harms.",
-     "why": "Illicit etomidate (in fentanyl and in vapes, already reported in Asia) can cause prolonged sedation, myoclonus and adrenal suppression that naloxone won't fix. Consider a cortisol check and stress-dose hydrocortisone in refractory hypotension after unexplained sedative exposures; routine drug screens won't detect it."
-    },
-    {
-     "topic": "Hepatology / Anticoagulation",
-     "study_type": "RCT (open-label, blinded endpoints)",
-     "takeaway": "Low-dose apixaban cut hepatic decompensation by about 21 points in Child-Pugh B/C cirrhosis without more bleeding",
-     "title": "Apixaban reduces hepatic decompensation in patients with cirrhosis (ApiHep): A randomized controlled trial.",
-     "journal": "Hepatol Commun",
-     "pub_date": "Dec 2026",
-     "population": "134 adults aged 18–60 with Child-Pugh B7–C10 cirrhosis and no portal vein thrombosis, India",
-     "pmid": "43056610",
-     "summary": "Patients got apixaban 2.5 mg twice daily plus standard therapy or standard therapy alone for 12 months. Hepatic decompensation at 1 year was 33.1% vs 54.3% (absolute risk reduction 21.2%, 95% CI 4.5–38.2). Ascites, encephalopathy and variceal bleeding were numerically lower but not individually significant, and mortality didn't differ. Any bleeding (42% vs 46%) and major bleeding (9% vs 12%) were similar.",
-     "why": "Cirrhosis patients on apixaban will increasingly show up in the ED with GI bleeds. Know the reversal plan (4F-PCC or andexanet) and that apixaban is generally avoided in Child-Pugh C outside trials like this one."
-    },
-    {
-     "topic": "Medication safety / Clinical decision support",
-     "study_type": "RCT (prescriber-level)",
-     "takeaway": "Interruptive DOAC dosing alerts cut inappropriate prescribing system-wide; adding a pharmacist referral link didn't help",
-     "title": "Use of Synchronous, Interruptive Electronic Health Record-Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts.",
-     "journal": "J Med Internet Res",
-     "pub_date": "Nov 2026",
-     "population": "286 prescribers (758 alerts) writing inappropriate ambulatory apixaban or rivaroxaban orders, 1 large US academic health system",
-     "pmid": "43056715",
-     "summary": "Prescribers were randomized to an interruptive alert with or without an embedded clinical pharmacist referral option. About 29% of alerts led to a prescription change within 7 days, with no difference between arms (difference 1 point, 95% CI −7 to 9). System-wide, inappropriate DOAC prescriptions dropped by 3.5 percentage points (to 9.7%) right after alert launch. 30-day adverse events were uncommon and similar.",
-     "why": "Well-designed point-of-order alerts can catch routine DOAC dose errors (wrong renal or age dose), freeing pharmacists for complex cases. Wrong-dose DOACs are common at ED discharge, so these rules are worth building into ED order entry."
-    },
-    {
-     "topic": "Neurology / Migraine prevention",
-     "study_type": "RCT (phase 4, placebo-controlled)",
-     "takeaway": "Daily rimegepant cut about 1.8 more monthly migraine days than placebo; every-other-day dosing helped less",
-     "title": "Efficacy and Safety of 2 Rimegepant Dosing Regimens for the Prevention of Episodic Migraine: A Randomized Controlled Study.",
-     "journal": "Neurology",
-     "pub_date": "Dec 2026",
-     "population": "692 adults with episodic migraine (4–14 attacks a month), sites in 10 countries",
-     "pmid": "43056654",
-     "summary": "Participants got placebo, rimegepant 75 mg every other day, or rimegepant 75 mg daily for 12 weeks. Both regimens beat placebo on monthly migraine days (−0.6 days every other day; −1.8 days daily). All five key secondary endpoints were met with daily dosing, but not with every-other-day dosing. Most adverse events were mild or moderate.",
-     "why": "More ED migraine patients will be on a daily gepant. Rimegepant is a CYP3A4 substrate, so watch strong inhibitors like clarithromycin or azoles, and gepants can be used alongside ED migraine cocktails (dopamine antagonists, NSAIDs)."
     }
    ]
   }
