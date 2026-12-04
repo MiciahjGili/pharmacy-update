@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-04",
+   "window": "Dec 3, 2026",
+   "note": "No ED drug RCTs this window. The headliner is the Lancet ROCKet trial of perioperative ketamine, joined on the EM side by an Australian series of retatrutide toxicity from online purchases, a post-arrest oxygen meta-analysis, a review of abrupt vs tapered steroid stops in septic shock, nitrous oxide sedation for ED abscess drainage and a pediatric poisoning series dominated by ADHD medication errors. The CEFMEC cefmetazole vs meropenem RCT and a French PEN-FAST delabeling study round out 8 picks.",
+   "bottom_line": [
+    "In 4,831 surgical patients, a 72-hour low-dose ketamine infusion didn't prevent chronic post-surgical pain (22.6% vs 24.6%) but doubled psychotomimetic effects (28% vs 13%). Keep ketamine for acute opioid-sparing analgesia, and expect about 1 in 4 patients to have dysphoria or hallucinations even at low infusion rates.",
+    "Retatrutide isn't approved anywhere, yet 16 young adults who bought it online presented with protracted vomiting, ketoacidosis, hepatotoxicity or anaphylaxis, mostly after 10-fold dosing errors. Ask about online 'research peptides' and GLP-1 products in any young patient with unexplained prolonged vomiting.",
+    "Low-risk penicillin allergy labels (PEN-FAST 2 or below) were removed after a direct challenge in 97% of challenged inpatients, with only 2 mild delayed reactions. Scoring the label in the ED can get septic patients a first-line beta-lactam instead of vancomycin or aztreonam."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology / Unapproved peptides",
+     "study_type": "Case series (2 toxicology services)",
+     "takeaway": "Online-bought retatrutide caused prolonged vomiting, ketoacidosis, liver injury and anaphylaxis, often after 10-fold dosing errors",
+     "title": "Retatrutide toxicity from online purchases prior to approval for human use: a case series.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "16 patients (median age 31, 11 female) with retatrutide toxicity, 2 tertiary toxicology services in Australia, Feb–Oct 2026",
+     "pmid": "43130599",
+     "summary": "Every patient had bought the product online, and 11 cases were overdoses, most commonly about 10 times the intended dose from an administration error. Vomiting (12), abdominal pain (11) and diarrhea (7) dominated, and 3 patients arrived with ketoacidosis. Most needed antiemetics and IV fluids, with a median stay of 24 hours (range 2–125). One patient went to the ICU with severe anaphylaxis, one developed hepatotoxicity (peak ALT 1,444 U/L) and one had an acute inflammatory reaction, which the authors partly attribute to impurities.",
+     "why": "Retatrutide (a GIP/GLP-1/glucagon triple agonist) is still investigational, and 'research peptide' vials come with unclear concentrations and unit confusion. In the ED, ask about online weight-loss products, check glucose, ketones, electrolytes and LFTs, treat with antiemetics and fluids, and plan for prolonged symptoms given its long half-life; report cases to poison control and FDA MedWatch."
+    },
+    {
+     "topic": "Acute pain / Ketamine",
+     "study_type": "RCT (multicenter, placebo-controlled)",
+     "takeaway": "A 72-hour low-dose ketamine infusion didn't prevent chronic post-surgical pain and doubled psychotomimetic side effects",
+     "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+     "journal": "Lancet",
+     "pub_date": "Dec 2026",
+     "population": "4,831 adults at risk of chronic pain having major noncardiac surgery (abdominal, thoracic, joint replacement, spine), 36 hospitals in Australia, New Zealand and Hong Kong, 2017–2025",
+     "pmid": "43132082",
+     "summary": "Patients got ketamine 0.5 mg/kg before incision and then 0.125 mg/kg per hour for up to 72 hours, or matching saline. Chronic post-surgical pain or death at 3 months occurred in 22.6% vs 24.6% (RR 0.91, 95.1% CI 0.83–1.01), and moderate or severe chronic pain in 14.9% vs 16.4%, both short of the 25% relative reduction the trial aimed for. Psychotomimetic effects occurred in 28.0% vs 13.0% (RR 2.15), and clinicians stopped the infusion early in 17% vs 7.6%. Major complications, readmission and reoperation didn't differ.",
+     "why": "Removes chronic-pain prevention as a reason to run long ketamine infusions in admitted or boarding patients. Ketamine's ED role is unchanged: subdissociative doses (about 0.1–0.3 mg/kg IV given over 10–15 minutes) for opioid-sparing acute analgesia. Warn patients about dysphoria and hallucinations, which affected more than 1 in 4 even at this low infusion rate."
+    },
+    {
+     "topic": "Resuscitation / Post-arrest oxygen",
+     "study_type": "Systematic review & meta-analysis (11 RCTs)",
+     "takeaway": "Conservative oxygen targets after cardiac arrest didn't lower mortality or improve neurologic recovery",
+     "title": "Conservative versus liberal oxygen therapy after cardiac arrest: an updated systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Front Med (Lausanne)",
+     "pub_date": "Nov 2026",
+     "population": "11 RCTs (12 reports), 4,102 patients resuscitated from cardiac arrest, searched through July 2026",
+     "pmid": "43128829",
+     "summary": "Conservative oxygen therapy didn't reduce all-cause mortality (RR 0.96, 95% CI 0.84–1.11; low certainty) or improve favorable neurologic outcome (RR 1.01). Results were similar in the 3 trials dedicated to cardiac arrest (mortality RR 1.05). ICU stay was about 4.5 hours shorter with conservative targets, but hypoxemic episodes trended more frequent (RR 1.75, 95% CI 0.93–3.30). An apparent benefit in smaller, less direct trials wasn't seen in the large arrest trials.",
+     "why": "After ROSC, aim for a normal saturation range (about 92–98%) and avoid both hypoxemia and prolonged 100% FiO2, rather than chasing very low targets. For post-arrest patients boarding in the ED, the bigger drug priorities are still avoiding hypotension (MAP of 65 or more with norepinephrine) and adequate sedation and analgesia on the ventilator."
+    },
+    {
+     "topic": "Shock / Steroid discontinuation",
+     "study_type": "Systematic review & meta-analysis (4 cohorts)",
+     "takeaway": "Stopping hydrocortisone abruptly after septic shock resolved was linked to fewer pressor restarts than tapering",
+     "title": "Abrupt vs gradual discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis.",
+     "journal": "J Clin Anesth",
+     "pub_date": "Dec 2026",
+     "population": "4 retrospective cohort studies, 925 adults with septic shock (460 abrupt stop, 465 gradual taper)",
+     "pmid": "43131978",
+     "summary": "Abrupt discontinuation was associated with lower odds of restarting vasopressors (OR 0.41, 95% CI 0.28–0.59) and a shorter ICU stay (about 2.7 days), with no significant difference in hospital mortality (OR 1.30, 95% CI 0.75–2.26). Hyperglycemia results were too heterogeneous to interpret. All studies were retrospective with serious risk of bias, so certainty was low to very low and the authors call the findings hypothesis-generating.",
+     "why": "Hydrocortisone (50 mg IV every 6 hours) is often tapered over days out of habit, which isn't supported by comparative data. Either approach is reasonable until RCTs report, but patients on chronic steroids before admission are different: return them to at least their home dose rather than stopping."
+    },
+    {
+     "topic": "Procedural sedation / Nitrous oxide",
+     "study_type": "Before–after cohort",
+     "takeaway": "Nitrous oxide let the ED drain most pilonidal abscesses, cutting length of stay from 22 hours to 3",
+     "title": "Nitrous oxide sedation for pilonidal abscess drainage in the emergency department.",
+     "journal": "Dan Med J",
+     "pub_date": "Nov 2026",
+     "population": "230 adults having pilonidal abscess incision and drainage (112 before, 118 after implementation), Copenhagen University Hospital, Denmark",
+     "pmid": "43129971",
+     "summary": "Before May 2023, drainage was done under general anesthesia; afterward, nitrous oxide sedation in the ED was offered. ED drainage rose from 0.9% to 55% of procedures, and 98% of intended nitrous oxide procedures were completed. Successful drainage without re-incision at 30 days was similar (95.5% vs 94.9%), readmissions didn't change, and median length of stay fell from 22 hours to 3. There was no randomization or safety outcome reporting beyond completion.",
+     "why": "Inhaled nitrous oxide (typically a 50% mix with oxygen, patient-controlled) needs no IV, wears off within minutes and pairs well with local anesthetic infiltration. Screen for contraindications (pneumothorax, bowel obstruction, recent eye or ear surgery, B12 deficiency, early pregnancy) and use scavenging; it's a useful option for EDs looking to cut OR time for minor procedures."
+    },
+    {
+     "topic": "Toxicology / Pediatric medication errors",
+     "study_type": "Retrospective case series (10 years)",
+     "takeaway": "In school-age children, most drug poisonings were dosing errors, mainly with ADHD medications",
+     "title": "Poisoning exposures in primary/elementary aged school children reported to a regional toxicology service.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "195 ED toxicology consultations for children aged 7–11, Hunter Area Toxicology Service, Australia, over 10 years",
+     "pmid": "43130607",
+     "summary": "Pharmaceuticals were involved in 110 consultations (56%), and 58% of those were therapeutic administration errors. ADHD medications accounted for 70% and psychotropics 15% of the drugs involved in errors. Four children needed benztropine for antipsychotic-related dystonia. Overall, 30% were admitted, 6% transferred and 3% went to the ICU, though most effects were minor.",
+     "why": "Double doses of stimulants (dexamfetamine, lisdexamfetamine) mostly cause agitation, tachycardia and hypertension, managed with observation and benzodiazepines if needed. Acute dystonia from risperidone or similar drugs responds to diphenhydramine (about 1 mg/kg IV, max 50 mg) or benztropine. At discharge, suggest one designated person gives doses and a pill organizer or dosing log."
+    },
+    {
+     "topic": "Infectious disease / ESBL bacteremia",
+     "study_type": "RCT (open-label, noninferiority)",
+     "takeaway": "Cefmetazole was noninferior to meropenem for 30-day mortality in ESBL E. coli bloodstream infection",
+     "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial.",
+     "journal": "Lancet Infect Dis",
+     "pub_date": "Dec 2026",
+     "population": "199 adults (median age 82) with cefmetazole-susceptible ESBL-producing E. coli bacteremia, 27 hospitals in Japan, 2022–2025",
+     "pmid": "43132089",
+     "summary": "Patients were randomized within 72 hours of blood culture to cefmetazole or meropenem, each 1 g IV every 8 hours for 5–14 days. Thirty-day mortality was 2% with cefmetazole vs 5% with meropenem (risk difference −3.2 points, upper 97.5% bound 2.4), meeting both the 10-point and the stricter 5-point noninferiority margins. Only one possibly drug-related adverse event (liver injury) occurred. Few patients were critically ill, and most infections were likely urinary.",
+     "why": "Unlike piperacillin-tazobactam in MERINO, a cephamycin held up against a carbapenem, supporting carbapenem-sparing definitive therapy for stable patients. Cefmetazole isn't available in the US and cefoxitin data are limited, so for ED septic shock with ESBL risk, a carbapenem stays the empiric choice; the stewardship win comes with de-escalation once susceptibilities return."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Penicillin allergy",
+     "study_type": "Retrospective multicenter cohort",
+     "takeaway": "PEN-FAST-guided challenges removed 97% of low-risk penicillin allergy labels in inpatients, with no anaphylaxis",
+     "title": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study.",
+     "journal": "Int J Antimicrob Agents",
+     "pub_date": "Dec 2026",
+     "population": "163 hospitalized adults (median age 71, 84% with active infection) with a penicillin allergy label, 8 French infectious diseases teams, Mar 2024–Oct 2025",
+     "pmid": "43132143",
+     "summary": "PEN-FAST classified 69% as low risk (score 2 or below), though two added PEN-FAST+ criteria reclassified a quarter of those to higher risk. Penicillin challenge was done in 62 low-risk patients, mostly at full dose and often IV. Two mild delayed reactions (3.2%) occurred and no anaphylaxis; 97% of challenged low-risk patients and 40% of the whole cohort were delabeled.",
+     "why": "Penicillin labels push septic patients toward vancomycin, aztreonam or fluoroquinolones. ED pharmacists can take a specific reaction history and score PEN-FAST at the first antibiotic order, give cefazolin or a dissimilar-side-chain cephalosporin regardless of a low-risk label, and refer for a direct oral amoxicillin challenge once the patient is stable."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "window": "Dec 2, 2026",
    "note": "One ED drug RCT this window, a small open-label levetiracetam vs fosphenytoin trial in status epilepticus. The other EM items are a poison center series on ranolazine overdose, an AJEM summary of the first AHA/ACC acute PE guideline, a JAMA Surgery review of procedural sedation and a GRADE-appraised review of prolonged beta-lactam infusion in sepsis. A 4F-PCC dose comparison in cardiac surgery, an NEJM cancer pain review and an AJHP pharmacist-led CGM program round out 8 picks.",
@@ -1125,114 +1233,6 @@
      "pmid": "43067713",
      "summary": "Recurrent GERD documentation in the following year occurred in 28%. Compared with normal metabolizers, adjusted risk ratios were 1.11 for poor, 1.02 for intermediate, 1.04 for rapid and 0.97 for ultrarapid metabolizers, none significant, and results held when limited to omeprazole. Further reflux testing or procedures were rare (1.2%) and also unrelated to phenotype. PPI dose and ongoing use weren't modeled.",
      "why": "The authors say this doesn't overturn CPIC's advice to raise PPI doses in rapid and ultrarapid metabolizers. In the ED, CYP2C19 status matters more for clopidogrel choice after ACS than for a discharge PPI."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "window": "Nov 21, 2026",
-   "note": "A thin Saturday window with no ED drug RCTs, so this issue runs 8 picks. The EM items are a point-of-care DOAC level test validated in two EDs, a clinician review of semaglutide overdose, real-world low-dose alteplase decisions in stroke and a large pediatric ED influenza antiviral comparison. An opioid-free anesthesia RCT, a ceftazidime-avibactam combination meta-analysis, ampicillin-sulbactam hypokalemia and an HFpEF drug-class network meta-analysis round it out.",
-   "bottom_line": [
-    "A whole-blood point-of-care test measured apixaban and rivaroxaban levels in a median of 14 minutes vs 73 for the lab anti-Xa assay, with strong agreement at the 50 and 100 ng/mL reversal and surgery thresholds. It could speed andexanet or 4F-PCC decisions once it's available.",
-    "Semaglutide overdose mostly means days to weeks of vomiting, dehydration and AKI because of its roughly 1-week half-life; there's no antidote and dialysis doesn't help. Hypoglycemia is the exception, mainly with insulin, sulfonylureas or counterfeit pens.",
-    "About 1 in 5 inpatients on ampicillin-sulbactam became hypokalemic, at a median of day 4. Recheck potassium around days 4–5 in patients over 75 or starting at 3.9 mEq/L or below."
-   ],
-   "articles": [
-    {
-     "topic": "Anticoagulant reversal / DOAC levels",
-     "study_type": "Prospective diagnostic pilot (2 EDs)",
-     "takeaway": "A bedside test measured apixaban and rivaroxaban levels about an hour faster than the lab, with close agreement",
-     "title": "A bicentric pilot study of apixaban and rivaroxaban quantification using a novel point-of-care system in the emergency department.",
-     "journal": "Res Pract Thromb Haemost",
-     "pub_date": "Oct 2026",
-     "population": "69 DOAC-treated ED patients with paired samples, 2 EDs, plus a preliminary lab validation",
-     "pmid": "43065432",
-     "summary": "Paired whole-blood point-of-care results were compared with a standard lab anti-Xa assay calibrated for each drug. In the ED cohort, correlation was 0.965 with a slope near 1 and a median bias of about −10 ng/mL. Agreement at clinical cutoffs improved as thresholds rose (kappa 0.62 at 30, 0.89 at 50 and 0.94 at 100 ng/mL), and precision was acceptable (CV under 6%). Median time to result was 14 minutes vs 73 minutes for the lab.",
-     "why": "Guidance often uses about 50 ng/mL (bleeding) or 30 ng/mL (urgent surgery) to decide on andexanet or 4F-PCC. A 15-minute level could prevent unneeded reversal in patients whose last dose was long ago; agreement was weakest at 30 ng/mL, so confirm low results before surgery."
-    },
-    {
-     "topic": "Toxicology / GLP-1 RA overdose",
-     "study_type": "Narrative review",
-     "takeaway": "Semaglutide overdose causes prolonged vomiting and dehydration; care is supportive and observation should respect its long half-life",
-     "title": "Recognition and management of semaglutide overdose and intoxication: a narrative review for clinicians.",
-     "journal": "Daru",
-     "pub_date": "Nov 2026",
-     "population": "Literature through July 2026: trials, case reports, case series and poison center and pharmacovigilance data on semaglutide excess exposure",
-     "pmid": "43064885",
-     "summary": "Most overdoses come from dosing errors, unit confusion with compounded multi-dose vials and products bought outside regulated supply. The main syndrome is gastrointestinal and protracted (nausea, repeated vomiting, abdominal pain, anorexia) because the half-life is close to a week, and volume loss, electrolyte problems and AKI drive serious outcomes. Isolated overdose rarely causes hypoglycemia, but it does occur with insulin or sulfonylureas, in people without diabetes and with insulin-containing counterfeit pens. Pancreatitis, euglycemic ketoacidosis, ileus and aspiration from delayed gastric emptying are less common but dangerous.",
-     "why": "Expect more of these as compounded semaglutide spreads: confirm the product and units (mg vs mL vs \"units\"), give aggressive antiemetics, fluids and electrolytes, check glucose based on co-medications, and use full-stomach precautions for sedation or RSI. Poison center input helps set the observation period."
-    },
-    {
-     "topic": "Stroke / Thrombolysis dosing",
-     "study_type": "Retrospective registry cohort",
-     "takeaway": "Lower alteplase doses went to older, diabetic patients; worse outcomes reflected who got them, not the dose itself",
-     "title": "Clinician-Selected Alteplase Dosing in Acute Ischemic Stroke: Treatment Patterns and Adjusted Outcomes in a Taiwanese Registry.",
-     "journal": "Brain Behav",
-     "pub_date": "Nov 2026",
-     "population": "418 adults with acute ischemic stroke given IV alteplase without thrombectomy, Taiwan, 2017–2022",
-     "pmid": "43065209",
-     "summary": "Doses were grouped as low (0.46–0.64 mg/kg), medium (0.67–0.84) or standard (0.85–0.94). Each year of age raised the odds of a low dose (aOR 1.07), and diabetes was linked to medium (aOR 1.84) and low (aOR 2.71) doses. Good 90-day function (mRS 0–2) was 44%, 54% and 68% across low, medium and standard groups, but dose category wasn't independently associated with outcome after adjustment. Symptomatic ICH was too rare to compare.",
-     "why": "Low-dose alteplase (0.6 mg/kg) is still used in Asia, but this doesn't show it's safer or equivalent, and ENCHANTED didn't show noninferiority. Standard dosing (0.9 mg/kg, max 90 mg) or tenecteplase remains the default; pharmacists should use a measured or best-estimate weight rather than rounding down."
-    },
-    {
-     "topic": "Pediatric ED / Influenza antivirals",
-     "study_type": "Retrospective cohort (propensity-matched)",
-     "takeaway": "Baloxavir and peramivir cleared fever about half a day faster than oseltamivir in children seen in a pediatric ED",
-     "title": "Clinical features and comparative outcomes of antiviral treatment in children with influenza A and B: a propensity score-matched cohort study.",
-     "journal": "Ital J Pediatr",
-     "pub_date": "Aug 2026",
-     "population": "3,718 children with confirmed influenza A (1,717) or B (2,001) treated within 48 hours of fever, 1 tertiary pediatric ED in China, 2023–2024 season",
-     "pmid": "43065090",
-     "summary": "After matching within each influenza type, fever resolved faster with baloxavir (about 1.5 vs 2.1–2.3 days) and peramivir (about 1.7 vs 2.2 days) than with oseltamivir. Differences in full symptom resolution were smaller and inconsistent. Recorded adverse events were 16.5% with oseltamivir vs 5.0% with peramivir and 3.6% with baloxavir, with no serious events. Influenza A brought more high fever and neurologic complications, and influenza B more GI symptoms.",
-     "why": "Relevant as flu season ramps up: single-dose baloxavir (approved in the US for ages 5 and up) avoids a 5-day oseltamivir course and its vomiting. Oseltamivir is still preferred for hospitalized, severely ill or very young children, and in pregnancy."
-    },
-    {
-     "topic": "Acute pain / Opioid-free anesthesia",
-     "study_type": "RCT (multicenter)",
-     "takeaway": "Dexmedetomidine-esketamine anesthesia slightly improved recovery scores, with less hypotension and nausea than sufentanil",
-     "title": "Opioid-free vs. opioid-inclusive anaesthesia in laparoscopic cholecystectomy: a multicentre randomised controlled trial.",
-     "journal": "Anaesthesia",
-     "pub_date": "Nov 2026",
-     "population": "315 adults having elective laparoscopic cholecystectomy, multicenter in China, 2025",
-     "pmid": "43065122",
-     "summary": "Patients got opioid-free anesthesia (dexmedetomidine, esketamine and sevoflurane) or sufentanil plus sevoflurane, with NSAID and wound infiltration in both arms. The 24-hour overall benefit of analgesia score was better with opioid-free anesthesia (adjusted difference −1.3 points), but that was short of the 3-point clinically important threshold. Pain on movement and chronic pain at 90 days (16% vs 16%) didn't differ. Intraoperative hypotension (20% vs 36%) and postoperative nausea and vomiting (23% vs 34%) were less common without opioids.",
-     "why": "Supports ketamine-plus-alpha-2 agonist combinations as an option when you want to avoid opioid nausea or hypotension, but not as an across-the-board replacement. The same agents show up in ED analgesia and sedation, where subdissociative ketamine is already an opioid-sparing choice."
-    },
-    {
-     "topic": "Infectious disease / CR-GNB",
-     "study_type": "Meta-analysis (25 observational studies)",
-     "takeaway": "Adding a second drug to ceftazidime-avibactam didn't lower mortality in carbapenem-resistant gram-negative infections",
-     "title": "Ceftazidime-avibactam monotherapy versus combination therapy for carbapenem-resistant Gram-negative bacterial infections: a secondary meta-analysis of predominantly critically ill cohorts.",
-     "journal": "Front Pharmacol",
-     "pub_date": "2026",
-     "population": "25 cohort studies, 2,676 adults with carbapenem-resistant gram-negative infections (about 82% in the ICU)",
-     "pmid": "43065403",
-     "summary": "This reanalysis of an existing dataset found 30-day mortality of 31.2% with combination therapy vs 32.8% with monotherapy (RR 0.91, 95% CI 0.79–1.04). Clinical cure, AKI and on-treatment resistance didn't differ significantly, and microbiological eradication was borderline (RR 1.15, p = 0.05). Polymyxin-containing combinations trended toward more nephrotoxicity (RR 1.28, not significant). All included studies were observational, so certainty is very low.",
-     "why": "Supports ceftazidime-avibactam monotherapy as a reasonable default for KPC-type infections, sparing patients polymyxin or aminoglycoside toxicity. Combinations may still make sense for MBL producers (with aztreonam) or very high-risk sources."
-    },
-    {
-     "topic": "Medication safety / Electrolytes",
-     "study_type": "Retrospective cohort",
-     "takeaway": "About 1 in 5 patients on ampicillin-sulbactam developed hypokalemia, usually around day 4",
-     "title": "Incidence of and Factors Associated with Hypokalemia During Sulbactam/Ampicillin Therapy: A Retrospective Observational Study.",
-     "journal": "Hosp Pharm",
-     "pub_date": "Nov 2026",
-     "population": "182 hospitalized adults with normal potassium at the start of more than 2 days of ampicillin-sulbactam, 1 Japanese hospital, 2022–2024",
-     "pmid": "43065620",
-     "summary": "Hypokalemia developed in 39 patients (21.4%), and 6 fell to 3.0 mEq/L or lower. Median time to onset was 4 days (range 2–13). A decision-tree analysis identified baseline potassium of 3.9 mEq/L or lower and age over 75 as the factors associated with hypokalemia. It is a small single-center study without outcome data.",
-     "why": "High-dose penicillins act as nonreabsorbable anions that increase renal potassium loss. For older patients started on ampicillin-sulbactam in the ED for aspiration pneumonia or skin infections, schedule a potassium recheck around days 4–5, especially with diuretics or low-normal baseline levels."
-    },
-    {
-     "topic": "Cardiology / HFpEF",
-     "study_type": "Component network meta-analysis",
-     "takeaway": "SGLT2 inhibitors and MRAs gave the most reliable benefit in HF with EF over 40%; no class lowered mortality",
-     "title": "Incremental associations of pharmacological components in heart failure with mildly reduced or preserved ejection fraction: a systematic review and component network meta-analysis.",
-     "journal": "Expert Rev Clin Pharmacol",
-     "pub_date": "Nov 2026",
-     "population": "24 phase 3/4 RCTs in HFmrEF/HFpEF (LVEF over 40%); primary network of 10 trials and 12 regimens",
-     "pmid": "43065287",
-     "summary": "For cardiovascular death or first HF hospitalization, incretin-based drugs (semaglutide or tirzepatide; HR 0.69), SGLT2 inhibitors (0.80), ARNIs (0.82) and MRAs (0.89) each showed incremental benefit, mostly from fewer hospitalizations. No class significantly reduced mortality. SGLT2 inhibitors and MRAs held up across most sensitivity analyses, while ARNI and incretin results were sensitive to trial selection and low certainty.",
-     "why": "Supports an SGLT2 inhibitor as the foundation, with an MRA added when potassium and renal function allow, for HFpEF patients admitted or discharged from the ED. Watch for MRA-related hyperkalemia in patients who come back with AKI."
     }
    ]
   }
