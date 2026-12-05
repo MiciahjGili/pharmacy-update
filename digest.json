@@ -1,6 +1,90 @@
 {
  "issues": [
   {
+   "date": "2026-12-05",
+   "window": "Dec 4, 2026",
+   "note": "A very thin Friday window with no ED drug RCTs and almost nothing pharmacotherapy-related from the core EM journals, so this issue runs short at 6 picks rather than padding. The EM-side items are a Madrid sepsis-code cohort on early ID input and de-escalation, an RCT of analgesia-heavy light sedation vs propofol deep sedation in older endoscopy patients and a Swedish GI bleeding cohort. A JAMA Network Open opioid taper vs buprenorphine switch study, an Annals of Pharmacotherapy vancomycin SCr-rounding analysis and a GLP-1 FAERS study round it out.",
+   "bottom_line": [
+    "In septic patients, an ID specialist assessment within 12 hours of a sepsis code was linked to about 2.7 times the odds of de-escalating antibiotics by day 5, even when cultures were negative. ED pharmacists can build a 48–72 hour antibiotic review into sepsis order sets so the broad empiric regimen doesn't run on autopilot through boarding.",
+    "Rounding a low serum creatinine up to 1.0 mg/dL made Bayesian software overestimate vancomycin AUC by about 65% and recommend a third less drug than levels supported. Use the measured creatinine for the first estimate in older adults, then correct with levels.",
+    "In older patients, a remifentanil-based light sedation approach cut desaturation from 10% to 4% vs propofol deep sedation, with a third of the propofol. Leaning on analgesia and titrating sedatives down is a useful principle for frail ED sedation patients too."
+   ],
+   "articles": [
+    {
+     "topic": "Sepsis / Antimicrobial de-escalation",
+     "study_type": "Propensity-matched cohort",
+     "takeaway": "Early ID specialist input after a sepsis code was linked to far more antibiotic de-escalation by day 5",
+     "title": "Early Infectious Diseases Specialist Involvement and Antimicrobial De-escalation in a Sepsis Code Program: A Propensity Score-Matched Cohort Study.",
+     "journal": "Open Forum Infect Dis",
+     "pub_date": "Dec 2026",
+     "population": "1,546 adults with a correctly activated sepsis code (412 matched pairs with vs without ID assessment within 12 hours), 1 tertiary hospital in Madrid, Spain",
+     "pmid": "43135350",
+     "summary": "About a quarter of patients (414) were seen by an infectious diseases specialist within 12 hours of sepsis code activation. After matching, early ID involvement went with a much higher likelihood of de-escalating antimicrobials within 5 days (relative risk ratio 2.66, 95% CI 1.98–3.58). The association held in patients with positive cultures (RRR 2.27) and was even stronger when cultures were negative (RRR 3.95). The design is retrospective and single-center, so it can't prove the specialist caused the change.",
+     "why": "The ED sets the empiric regimen (often vancomycin plus piperacillin-tazobactam or meropenem), and in boarding patients nobody may revisit it for days. ED pharmacists can document culture sources and the indication, add a 48–72 hour review or stop date to sepsis orders, and flag culture-negative patients for de-escalation, which is where this study saw the biggest gap."
+    },
+    {
+     "topic": "Procedural sedation / Older adults",
+     "study_type": "RCT (open-label, single-center)",
+     "takeaway": "Remifentanil-based light sedation cut desaturation by more than half vs propofol deep sedation in older endoscopy patients",
+     "title": "Remifentanil-intensive conscious sedation versus conventional deep sedation for oxygen desaturation in elderly patients undergoing bidirectional endoscopy: a randomized clinical trial.",
+     "journal": "Front Med (Lausanne)",
+     "pub_date": "2026",
+     "population": "458 older adults having same-visit upper and lower endoscopy (449 analyzed), 1 tertiary center in Shanghai, China",
+     "pmid": "43135205",
+     "summary": "Patients were randomized to a remifentanil-heavy conscious sedation protocol or conventional propofol-based deep sedation, all on supplemental oxygen. Desaturation below 90% for 10 seconds or more occurred in 4.0% vs 10.2% (OR 0.37, 95% CI 0.17–0.81; absolute difference −6.2 points). Emergence (median 3 vs 6 minutes) and recovery (8 vs 12 minutes) were faster, and median propofol use fell from 168 to 66 mg, with similar endoscopy quality and satisfaction. The result lost significance in sensitivity analyses for missing data, and the trial was unblinded.",
+     "why": "Remifentanil isn't a typical ED sedation drug (it needs an infusion pump and can cause apnea and chest wall rigidity), but the principle carries over: in frail older patients, treat pain first and titrate small propofol or ketamine doses to the lightest effective level. Keep capnography on and naloxone at the bedside whenever an opioid is part of the plan."
+    },
+    {
+     "topic": "Anticoagulation / GI bleeding",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Older GI bleed patients on antithrombotics needed fewer interventions and died less often, likely reflecting earlier presentation",
+     "title": "Antithrombotic Therapy is Correlated With Lower Mortality in Elderly Patients With Gastrointestinal Bleeding.",
+     "journal": "Clin Appl Thromb Hemost",
+     "pub_date": "2026",
+     "population": "436 consecutive patients aged 65 or older admitted with GI bleeding (65% on antiplatelet or anticoagulant therapy), Skåne University Hospital, Sweden, Jan 2018–Jun 2019",
+     "pmid": "43138216",
+     "summary": "Patients on antithrombotics were older and had more comorbidity, yet their bleeds were similar in initial severity. They needed surgery or interventional radiology less often (2.1% vs 7.9%) and had lower in-hospital mortality (2.5% vs 7.9%; adjusted OR 0.19, 95% CI 0.06–0.56). Antiplatelets, warfarin and DOACs weren't analyzed separately, and the small single-center design leaves room for confounding, such as antithrombotics unmasking smaller lesions that bring patients in earlier.",
+     "why": "This doesn't mean antithrombotics are protective, but it does argue against assuming every anticoagulated GI bleed needs reversal. Save 4F-PCC or andexanet for life-threatening or ongoing bleeding with hemodynamic compromise, hold the agent and document the last dose, and push for a restart plan before discharge since most of these patients have strong indications."
+    },
+    {
+     "topic": "Acute pain / Long-term opioids",
+     "study_type": "Target trial emulation (VA cohort)",
+     "takeaway": "Tapering or switching to buprenorphine didn't worsen pain in at-risk veterans on long-term opioids, and pain improved slightly",
+     "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "3,746 veterans on long-term opioid therapy with documented risk of opioid harm (median age 65, 91% male), US Veterans Health Administration, 2014–2021",
+     "pmid": "43137948",
+     "summary": "Over 18 months, 60% continued full agonist opioids, 28% tapered and 11.5% switched to buprenorphine. Pain scores (0–10) fell by 0.62 points after a buprenorphine switch, 0.31 after a taper and 0.08 with continuation at 12–18 months. Compared with continuation, buprenorphine (−0.54) and tapering (−0.24) were significantly better at 12–18 months but not at 6–12 months. The effects are small, and the cohort is observational and mostly older men.",
+     "why": "Counters the worry that moving high-risk patients off full agonists means worse pain. ED pharmacists can support buprenorphine continuation or initiation (including low-dose 'micro-induction' for patients still on full agonists), avoid abrupt discontinuation at discharge and pair any opioid change with naloxone and follow-up."
+    },
+    {
+     "topic": "Antimicrobial dosing / Vancomycin",
+     "study_type": "Paired pharmacokinetic comparison",
+     "takeaway": "Rounding low creatinine to 1.0 made vancomycin software overestimate exposure by about 65% and underdose older adults",
+     "title": "Impact of Rounding Low Serum Creatinine on Bayesian Vancomycin AUC Estimation and Dose Recommendations in Older Adults.",
+     "journal": "Ann Pharmacother",
+     "pub_date": "Dec 2026",
+     "population": "42 older adults with serum creatinine under 1.0 mg/dL at vancomycin steady state, Thailand",
+     "pmid": "43136171",
+     "summary": "The same Bayesian software (PrecisePK) and model were run with the actual creatinine, with creatinine rounded up to 1.0 mg/dL and, as the reference, with actual creatinine plus measured levels. Median AUC24 was 525 mg·h/L by levels, 545 with actual creatinine and 868 with rounding. Median recommended doses were 1,500, 2,250 and 1,000 mg/day, and the actual-creatinine and level-based doses didn't differ significantly. Actual creatinine had little average bias but wide patient-to-patient variation, and the sample was small.",
+     "why": "Many vancomycin protocols still round low creatinine up in frail, low-muscle-mass patients, which this suggests leads to underdosing. In the ED, give a weight-based loading dose (about 20–25 mg/kg, up to 35 mg/kg in critical illness) regardless of renal function, then let the pharmacy team set maintenance with the measured creatinine and early levels."
+    },
+    {
+     "topic": "Medication safety / GLP-1 receptor agonists",
+     "study_type": "Pharmacovigilance study (FAERS)",
+     "takeaway": "Semaglutide's gallbladder signal held up after removing duplicate reports, while several other GLP-1 RA signals faded",
+     "title": "Duplicate-Report Clustering and Within-Class Safety Signals for GLP-1 Receptor Agonists: A FAERS Disproportionality Analysis, 2021-2024.",
+     "journal": "J Pharm Pract",
+     "pub_date": "Dec 2026",
+     "population": "6,464 FAERS reports naming semaglutide, tirzepatide, liraglutide, dulaglutide or exenatide as the sole suspect GLP-1 RA, 2021–2024",
+     "pmid": "43138018",
+     "summary": "Six events (nausea, vomiting, diarrhea, pancreatitis, thyroid and gallbladder) were compared across the class. Eight of 30 drug–event pairs were signals at first, but only 4 survived after collapsing clusters of near-identical reports. Semaglutide and gallbladder events was the most stable (reporting OR 3.64, falling to 2.54 after de-duplication), and liraglutide's thyroid signal shrank from 16.7 to 6.3. Tirzepatide nausea and vomiting and semaglutide diarrhea and pancreatitis signals didn't hold.",
+     "why": "In a patient on semaglutide with right upper quadrant pain, think biliary colic or cholecystitis, not just GI side effects, especially after rapid weight loss. The broader lesson for appraising safety claims: FAERS signals are hypothesis-generating, and duplicate or templated reports can inflate them."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "window": "Dec 3, 2026",
    "note": "No ED drug RCTs this window. The headliner is the Lancet ROCKet trial of perioperative ketamine, joined on the EM side by an Australian series of retatrutide toxicity from online purchases, a post-arrest oxygen meta-analysis, a review of abrupt vs tapered steroid stops in septic shock, nitrous oxide sedation for ED abscess drainage and a pediatric poisoning series dominated by ADHD medication errors. The CEFMEC cefmetazole vs meropenem RCT and a French PEN-FAST delabeling study round out 8 picks.",
@@ -1137,102 +1221,6 @@
      "pmid": "43069533",
      "summary": "Patients who started dupilumab within 30 days of a COPD exacerbation were compared with those continuing triple inhaler therapy. Dupilumab was associated with more heart failure (HR 1.73, 95% CI 1.44–2.08) and atrial fibrillation or flutter (HR 1.57, 95% CI 1.24–1.99), consistent across sensitivity analyses and eosinophil subgroups. MI and ischemic stroke weren't significantly different. The authors stress residual confounding (sicker patients likely got the biologic) and don't claim a causal effect.",
      "why": "A hypothesis-generating safety signal, not a reason to stop dupilumab. When a COPD patient on dupilumab comes to the ED with new dyspnea, keep heart failure and AF on the differential rather than assuming another exacerbation."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "window": "Nov 22, 2026",
-   "note": "A very thin Sunday window with no ED drug RCTs, so this issue runs short at 7 picks rather than padding. The EM items are an open-fracture antibiotic timing meta-analysis, sepsis fluid balance trajectories, frailty and mortality after stroke lytics, and adjunctive nicorandil with STEMI fibrinolysis. A drug anaphylaxis risk-factor study, a UK ICU stewardship audit and a CYP2C19/PPI cohort round it out; all are observational.",
-   "bottom_line": [
-    "Pooled data couldn't confirm a safe time window for antibiotics after open fractures, but the four studies with validated infection definitions saw about 4-fold higher deep infection odds with delay. Keep cefazolin going in as early as possible.",
-    "Septic ICU patients who kept accumulating fluid on days 3–7 had about 30% higher adjusted odds of dying by day 28 (observational). Once resuscitation is done, stop reflexive maintenance fluids in boarding sepsis patients and concentrate drips.",
-    "In UK ICUs, a pre-set stop or review date on an antimicrobial order made a 72-hour review about 9 times more likely. It's an easy field to build into ED antibiotic order sets."
-   ],
-   "articles": [
-    {
-     "topic": "Trauma / Open fracture antibiotics",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Antibiotic delay after open fracture wasn't clearly tied to deep infection overall, but rigorous studies saw about 4x higher odds",
-     "title": "Time From Injury to First Antibiotic Administration and Deep Infection Risk in Open Fractures: A Systematic Review and Meta-Analysis.",
-     "journal": "Cureus",
-     "pub_date": "Oct 2026",
-     "population": "24 observational studies of open fractures; 16 pooled (5,283 patients, 508 deep infections)",
-     "pmid": "43066384",
-     "summary": "The authors kept time-from-injury and time-from-arrival studies in separate analyses because they measure different exposures. Neither stratum showed a significant link between delay and deep infection (injury-anchored OR 1.62, 95% CI 0.87–3.00; arrival-anchored OR 1.34, 95% CI 0.86–2.07), and no time cutoff could be estimated. The split between studies tracked how infection was defined: the 4 studies using a validated definition found OR 4.34 with delay, while 7 using an operative proxy found no effect (OR 0.86). That subgroup finding was post hoc and confounded, and overall certainty was very low.",
-     "why": "Absence of evidence isn't permission to wait. Keep weight-based cefazolin (2 g, 3 g if 120 kg or more) stocked in the trauma bay or automated cabinet so it goes in within the first hour, and document the injury time so delays can be audited."
-    },
-    {
-     "topic": "Sepsis / Fluid stewardship",
-     "study_type": "Retrospective cohort (trajectory analysis)",
-     "takeaway": "Septic ICU patients who kept gaining fluid on days 3–7 had about 30% higher odds of 28-day death",
-     "title": "Association Between Daily Fluid Balance Trajectories and Dynamic Organ Failure Resolution (SOFA-2) in Sepsis: A Latent Class Growth Analysis of 16 262 Patients.",
-     "journal": "J Intensive Care Med",
-     "pub_date": "Nov 2026",
-     "population": "16,262 adults with sepsis who survived at least 72 hours in the ICU, MIMIC-IV database (US)",
-     "pmid": "43066603",
-     "summary": "Daily net fluid balance from ICU day 3 to day 7 sorted patients into three patterns: steady low balance (85%), delayed decline after day 5 (8%) and continuous accumulation (6%). The steady group had the lowest 28-day mortality (20.8%) and the fastest SOFA-2 recovery. After adjusting for illness severity, loop diuretics and dialysis, the delayed group (aOR 1.30) and the accumulating group (aOR 1.27) had higher mortality. The authors treat the trajectories as markers of how sick the patient is, not proof that fluid itself causes harm.",
-     "why": "Fluid is a drug with a cumulative dose. For long ED boarders, pharmacists can flag maintenance fluids that keep running after resuscitation, concentrate antibiotic and vasopressor drips, and prompt a daily fluid balance check."
-    },
-    {
-     "topic": "Stroke / Thrombolysis",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Frailty predicted 1-year death after IV lytics in older stroke patients, but it isn't a reason to withhold treatment",
-     "title": "Hospital frailty risk score and one-year mortality after intravenous thrombolysis in older patients with acute ischemic stroke.",
-     "journal": "BMC Neurol",
-     "pub_date": "Nov 2026",
-     "population": "423 adults aged 65 or older given IV thrombolysis for acute ischemic stroke, 1 center, 2014–2019",
-     "pmid": "43067664",
-     "summary": "About 15% of patients had an elevated Hospital Frailty Risk Score (5 or more). One-year mortality was 34.9% in that group vs 20.6% in the low-risk group, and each additional point raised the hazard of death by about 8.5% after adjusting for age, comorbidity, NIHSS and ASPECTS (HR 1.085). Adding the score improved the prognostic model. The authors stress that the findings don't support withholding reperfusion.",
-     "why": "Frail older patients still benefit from tenecteplase or alteplase, so this belongs in goals-of-care and discharge planning, not the go/no-go decision. Pharmacists should still use an accurate weight for dosing and review antithrombotic plans before discharge."
-    },
-    {
-     "topic": "Cardiology / STEMI fibrinolysis",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Adding nicorandil to pro-urokinase lysis for STEMI was linked to better reperfusion and fewer 30-day MACE",
-     "title": "Adjunctive Nicorandil Ameliorates Cardiac Function and Clinical Outcomes Following Recombinant Human Pro-Urokinase Thrombolysis in Patients With Acute ST-Segment Elevation Myocardial Infarction.",
-     "journal": "Ann Pharmacother",
-     "pub_date": "Nov 2026",
-     "population": "116 adults with STEMI given IV recombinant pro-urokinase (62 with nicorandil, 54 without), China, 2024–2026",
-     "pmid": "43067714",
-     "summary": "Successful reperfusion was 79% with nicorandil vs 61% without, and ST-segment resolution at 2 hours was 74% vs 56%. The nicorandil group also had lower troponin I and CK-MB at 24 hours, better ejection fraction and smaller LV diameter on day 7, and fewer serious arrhythmias and 30-day MACE. Adverse drug reactions were similar. Treatment wasn't randomized and the sample was small.",
-     "why": "Neither nicorandil nor pro-urokinase is available in the US, so this is hypothesis-generating. For US EDs without timely PCI, tenecteplase (weight-based, max 50 mg) plus aspirin, clopidogrel and an anticoagulant remains the regimen to have ready."
-    },
-    {
-     "topic": "Medication safety / Drug anaphylaxis",
-     "study_type": "Retrospective cohort (allergy clinic)",
-     "takeaway": "Asthma, NERD, food allergy and suspected beta-lactam allergy marked adults with a history of drug anaphylaxis",
-     "title": "Clinical patterns of suspected drug hypersensitivity and factors associated with drug-related anaphylaxis: a real-world study of 1,037 adults.",
-     "journal": "Int Arch Allergy Immunol",
-     "pub_date": "Nov 2026",
-     "population": "1,037 adults referred to a tertiary allergy clinic for suspected drug hypersensitivity, 2022–2023",
-     "pmid": "43066607",
-     "summary": "NSAIDs (61%) and antibiotics (51%) were the most commonly suspected culprits, with beta-lactams named by 42% of patients. Urticaria, angioedema and bronchospasm were the most common reactions, and 25% reported drug-related anaphylaxis. Asthma (aOR 1.64), NSAID-exacerbated respiratory disease (aOR 2.79), food allergy (aOR 2.76) and suspected beta-lactam hypersensitivity (aOR 1.81) were independently associated with an anaphylaxis history. It's a referred population, so the associations can't show cause.",
-     "why": "When an ED patient reports an NSAID or beta-lactam allergy, these comorbidities help separate a likely serious reaction from a low-risk label. Take a specific reaction history, keep IM epinephrine (0.5 mg) ready, and refer low-risk penicillin labels for delabeling."
-    },
-    {
-     "topic": "Antimicrobial stewardship / ICU",
-     "study_type": "Prospective national audit",
-     "takeaway": "Three-quarters of empiric ICU antibiotic orders followed local guidance; a set review date made 72-hour review 9x likelier",
-     "title": "Antimicrobial stewardship and resistance in intensive care units in the UK: a prospective national audit.",
-     "journal": "Anaesthesia",
-     "pub_date": "Nov 2026",
-     "population": "2,626 adults in 154 UK ICUs (point-prevalence survey with longitudinal follow-up)",
-     "pmid": "43066529",
-     "summary": "Antimicrobials were prescribed to 61% of ICU patients. Of 2,116 empiric orders, 75% followed unit guidelines; 12% deviated after discussion with infection specialists, and 9.5% deviated with no justification or discussion. Review within 72 hours happened for 93% of eligible orders, and a pre-specified stop or review date was the strongest predictor of that review (adjusted OR 9.3, 95% CI 5.4–16.2).",
-     "why": "Antibiotics started in the ED often run unreviewed through a long boarding stay. A required stop or review date field in ED order sets is a low-effort, pharmacist-owned stewardship fix."
-    },
-    {
-     "topic": "Pharmacogenomics / PPIs",
-     "study_type": "Retrospective cohort (All of Us)",
-     "takeaway": "CYP2C19 metabolizer status wasn't linked to recurrent GERD documentation after starting a PPI",
-     "title": "CYP2C19 metabolizer phenotype and recurrent documented gastroesophageal reflux disease after proton pump inhibitor initiation: A cohort study from the All of Us Research Program.",
-     "journal": "Ann Pharmacother",
-     "pub_date": "Nov 2026",
-     "population": "21,135 adults with GERD, a definitive CYP2C19 phenotype and 1 year of follow-up after PPI start, All of Us Research Program",
-     "pmid": "43067713",
-     "summary": "Recurrent GERD documentation in the following year occurred in 28%. Compared with normal metabolizers, adjusted risk ratios were 1.11 for poor, 1.02 for intermediate, 1.04 for rapid and 0.97 for ultrarapid metabolizers, none significant, and results held when limited to omeprazole. Further reflux testing or procedures were rare (1.2%) and also unrelated to phenotype. PPI dose and ongoing use weren't modeled.",
-     "why": "The authors say this doesn't overturn CPIC's advice to raise PPI doses in rapid and ultrarapid metabolizers. In the ED, CYP2C19 status matters more for clopidogrel choice after ACS than for a discharge PPI."
     }
    ]
   }
