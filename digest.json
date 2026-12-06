@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2026-12-06",
+   "window": "Dec 5, 2026",
+   "note": "A very thin Saturday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are an ENCHANTED2/MT imaging substudy on intensive BP lowering after thrombectomy, a CDC-data analysis showing stimulant overdose deaths falling more slowly than fentanyl deaths, a qualitative study of how stimulant users end up overdosing on fentanyl and an MxA biomarker study for viral vs bacterial infection in acute care. An EPIC-CAD age analysis, an ACCP opinion on acetaminophen in pregnancy and a GLP-1 heart failure meta-analysis round it out.",
+   "bottom_line": [
+    "After thrombectomy, pushing systolic BP below 120 didn't enlarge infarcts or raise bleeding on follow-up CT, so the functional harm seen in ENCHANTED2/MT isn't explained by bigger strokes. The practical answer is unchanged: don't drive post-thrombectomy SBP that low; titrate nicardipine, clevidipine or labetalol to the conventional target instead.",
+    "Since 2023, US synthetic opioid deaths fell by about half while cocaine and methamphetamine deaths fell by under a third, and interviews show stimulant users get fentanyl through mixed supply, shared storage and contaminated equipment. Offer naloxone and fentanyl test strips to every stimulant-using patient, not just those who use opioids.",
+    "In stable AF with coronary disease, edoxaban alone beat edoxaban plus an antiplatelet on net clinical outcomes, and the advantage grew with age (aHR 0.30 at 75 or older) because of less bleeding. Question aspirin or clopidogrel added to a DOAC in older patients without a recent ACS or stent."
+   ],
+   "articles": [
+    {
+     "topic": "Stroke / Blood pressure after thrombectomy",
+     "study_type": "RCT prespecified imaging substudy (ENCHANTED2/MT)",
+     "takeaway": "Intensive BP lowering after thrombectomy didn't enlarge infarcts or raise bleeding, so its harm likely comes from elsewhere",
+     "title": "Effect of intensive blood pressure lowering on follow-up infarct volume in acute ischemic stroke: a prespecified subgroup analysis of ENCHANTED2/MT trial.",
+     "journal": "J Neurol",
+     "pub_date": "Dec 2026",
+     "population": "407 of 816 ENCHANTED2/MT patients with large-vessel stroke and successful thrombectomy who had follow-up CT 12–72 hours after randomization, China",
+     "pmid": "43139990",
+     "summary": "Patients were randomized to a systolic target under 120 mm Hg or conventional management (140–180 mm Hg), and the groups stayed about 20 mm Hg apart over 72 hours. Follow-up infarct volume didn't differ (adjusted common OR 0.91, 95% CI 0.69–1.19), and neither did ASPECTS, intracranial hemorrhage (OR 0.96) or midline shift. The parent trial had stopped early because intensive lowering worsened 90-day function, and this substudy suggests larger infarcts aren't the reason, though no formal mediation analysis was done.",
+     "why": "Post-thrombectomy patients often board in the ED on antihypertensive drips. Keep SBP under about 180 mm Hg, but don't titrate nicardipine or clevidipine down toward 120; build the conventional target into the order set and watch for overshoot after a labetalol bolus."
+    },
+    {
+     "topic": "Toxicology / Overdose trends",
+     "study_type": "Ecological analysis (CDC provisional data)",
+     "takeaway": "US overdose deaths fell in almost every state since 2023, but stimulant deaths fell much more slowly than fentanyl deaths",
+     "title": "Diverging State Trajectories in Synthetic Opioid-, Cocaine-, and Psychostimulant-Involved Overdose Mortality During the National Decline, United States, 2023-2025.",
+     "journal": "Public Health Rep",
+     "pub_date": "Dec 2026",
+     "population": "Provisional overdose death counts for all 50 states and DC, CDC Vital Statistics Rapid Release, 12-month periods ending Dec 2023 vs Dec 2025",
+     "pmid": "43140297",
+     "summary": "Total overdose deaths fell in 47 of 51 jurisdictions (median −37%). Synthetic opioid deaths dropped a median 53%, compared with 31% for cocaine and 28% for psychostimulants such as methamphetamine, a gap of about 20–23 percentage points in paired state comparisons. The ratio of stimulant to synthetic opioid deaths rose almost everywhere, and states with more stimulant-heavy drug mixes saw smaller overall declines (Spearman ρ 0.70). Rate-based analyses agreed; the data are provisional and ecological.",
+     "why": "Stimulant toxicity (agitation, hyperthermia, dysrhythmias, ACS) is now a bigger share of fatal overdoses. ED pharmacists can make sure benzodiazepines, cooling and sodium bicarbonate for wide-QRS cocaine toxicity are ready, while still offering naloxone to stimulant users given frequent fentanyl co-exposure."
+    },
+    {
+     "topic": "Toxicology / Unintentional fentanyl",
+     "study_type": "Qualitative interview study",
+     "takeaway": "Stimulant users who overdosed on fentanyl were exposed during buying, storing and using drugs, not just through contaminated supply",
+     "title": "Mechanisms of overdose from unintentional fentanyl use when intending to use stimulants: a qualitative study of people who use stimulants and avoid opioids.",
+     "journal": "Harm Reduct J",
+     "pub_date": "Sep 2026",
+     "population": "17 people in San Francisco who use methamphetamine or cocaine and avoid opioids, interviewed after a nonfatal overdose attributed to unintentional fentanyl, Aug 2023–Jul 2024",
+     "pmid": "43140175",
+     "summary": "Participants smoked, injected or snorted stimulants in powder and crack forms. The authors identified three points of fentanyl exposure: buying (unreliable sources, look-alike products), storing (mix-ups with others' drugs) and using (shared or contaminated equipment and settings). People had protective habits, but intoxication, unstable housing and criminalization often made them unworkable. The authors argue that 'contamination' alone doesn't explain these overdoses.",
+     "why": "A patient who says 'I don't use opioids' can still arrive apneic from fentanyl. Titrate naloxone to breathing, and at discharge offer naloxone, fentanyl test strips and advice not to use alone to every stimulant-using patient."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Biomarkers",
+     "study_type": "Prospective observational",
+     "takeaway": "MxA reliably separated viral from bacterial infections in acutely ill adults, and adding procalcitonin improved accuracy",
+     "title": "Clinical utility of Myxovirus resistance protein A (MxA) for differentiation between viral and bacterial infection in adult acute care: a prospective observational study.",
+     "journal": "BMC Infect Dis",
+     "pub_date": "Sep 2026",
+     "population": "869 consecutive acutely ill adults grouped by presence and cause of infection, adult acute care setting",
+     "pmid": "43140086",
+     "summary": "MxA, an interferon-driven protein, was elevated in viral infections and coinfections. At a cutoff of 21 µg/L it had an AUC of 0.87, sensitivity of 80% and specificity of 87% for viral infection. Combining it with CRP and procalcitonin (especially as an MxA/PCT ratio) performed about as well as the best statistical model, and comorbidities didn't consistently change MxA levels. The authors also built an antibiotic algorithm for respiratory infections, which still needs testing.",
+     "why": "Point-of-care MxA tests exist, and pairing them with procalcitonin could help ED clinicians skip antibiotics for viral respiratory illness. It shouldn't delay antibiotics in suspected sepsis, and coinfections also raise MxA, so a high value doesn't exclude bacterial disease."
+    },
+    {
+     "topic": "Anticoagulation / AF with coronary disease",
+     "study_type": "RCT secondary analysis (EPIC-CAD)",
+     "takeaway": "Edoxaban alone beat edoxaban plus an antiplatelet in stable AF with CAD, with the biggest benefit in patients 75 and older",
+     "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial.",
+     "journal": "Europace",
+     "pub_date": "Dec 2026",
+     "population": "1,040 patients with AF and stable CAD (mean age 72, mean CHA2DS2-VASc 4.3), 18 centers in South Korea, 2019–2022",
+     "pmid": "43140225",
+     "summary": "Patients got standard-dose edoxaban alone (60 mg daily, or 30 mg if dose-reduction criteria were met) or edoxaban plus aspirin or a P2Y12 inhibitor. The 12-month composite of death, MI, stroke, embolism, urgent revascularization and major or clinically relevant bleeding was lower with monotherapy in every age group: aHR 0.79 under 65, 0.51 at 65–74 and 0.30 at 75 or older (interaction P = 0.21). The difference came mainly from less bleeding, with similar ischemic events across ages.",
+     "why": "Older anticoagulated patients often arrive bleeding on a DOAC plus aspirin started years ago for stable CAD. After the acute bleed is managed, flag the antiplatelet for deprescribing when there's no recent ACS or stent, and check edoxaban dose-reduction criteria (CrCl 15–50, weight 60 kg or less, interacting P-gp inhibitors)."
+    },
+    {
+     "topic": "Acute pain / Acetaminophen in pregnancy",
+     "study_type": "Professional opinion paper (ACCP)",
+     "takeaway": "ACCP says sibling-controlled data don't support acetaminophen causing autism or ADHD, and avoidance risks untreated fever and pain",
+     "title": "A Pharmacist's Perspective on Acetaminophen Use in Pregnancy and Risk of Neurodevelopmental Disorders: A Joint Opinion of the Pediatrics and Women's Health Practice and Research Networks of the American College of Clinical Pharmacy.",
+     "journal": "J Am Coll Clin Pharm",
+     "pub_date": "Dec 2026",
+     "population": "Review of observational and sibling-controlled evidence on prenatal acetaminophen exposure and neurodevelopmental disorders",
+     "pmid": "43140364",
+     "summary": "The authors review studies linking prenatal acetaminophen to autism and ADHD and note that most are observational and confounded by the conditions it treats and by family factors. In sibling-controlled cohorts covering more than 4 million children, the association disappears. They agree with ACOG that judicious use remains appropriate and warn that broad avoidance could leave fever and pain untreated, which carries its own fetal risks. The paper offers counseling language for pharmacists.",
+     "why": "Pregnant ED patients increasingly refuse acetaminophen after recent media coverage, and the alternatives are worse: NSAIDs are generally avoided from 20 weeks, and opioids carry their own risks. Recommend the lowest effective dose for the shortest time (no more than 3–4 g/day), treat fever promptly and acknowledge the concern before explaining the evidence."
+    },
+    {
+     "topic": "Cardiology / GLP-1 in heart failure",
+     "study_type": "Systematic review & meta-analysis (6 RCTs)",
+     "takeaway": "Semaglutide and tirzepatide improved symptoms, walking distance and weight in obesity-related HFpEF, but not consistently in HFrEF",
+     "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
+     "journal": "Cardiovasc Ther",
+     "pub_date": "2026",
+     "population": "6 RCTs, 2,474 adults with established heart failure on semaglutide, tirzepatide, liraglutide or albiglutide, searched through Nov 2026",
+     "pmid": "43140309",
+     "summary": "In obesity-related HFpEF, GLP-1-based drugs improved KCCQ symptom scores by about 7 points, 6-minute walk distance by about 18 m and body weight by about 10 percentage points. Worsening heart failure events favored treatment but were too differently defined to pool. In HFrEF, mostly liraglutide and albiglutide data, results were limited and inconsistent. The authors caution against extending the findings to all GLP-1 agents.",
+     "why": "More HFpEF patients will arrive on semaglutide or tirzepatide. In the ED, think about volume depletion and AKI from GI side effects, delayed gastric emptying before sedation or RSI, and whether to hold doses during acute illness; don't stop them reflexively for a heart failure admission."
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "window": "Dec 4, 2026",
    "note": "A very thin Friday window with no ED drug RCTs and almost nothing pharmacotherapy-related from the core EM journals, so this issue runs short at 6 picks rather than padding. The EM-side items are a Madrid sepsis-code cohort on early ID input and de-escalation, an RCT of analgesia-heavy light sedation vs propofol deep sedation in older endoscopy patients and a Swedish GI bleeding cohort. A JAMA Network Open opioid taper vs buprenorphine switch study, an Annals of Pharmacotherapy vancomycin SCr-rounding analysis and a GLP-1 FAERS study round it out.",
@@ -1125,102 +1221,6 @@
      "pmid": "43074473",
      "summary": "Clinical pharmacists screened the EHR and sent initiation recommendations to primary care physicians; 48% of eligible patients started an SGLT2 inhibitor within a year. In time-dependent analyses, starting one was associated with lower risk of all-cause hospitalization or death (aHR 0.73, 95% CI 0.58–0.92), with 18.2 vs 23.5 events per 100 person-years. Initiators may have differed from non-initiators in ways the models didn't capture.",
      "why": "A practical model for pharmacist-driven guideline therapy. In the ED, remember SGLT2 inhibitors when evaluating euglycemic DKA, volume depletion and genital infections, and advise holding them during acute illness or before procedures."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "window": "Nov 23, 2026",
-   "note": "A thin Monday window with no ED drug RCTs, so this issue runs short at 7 picks rather than padding. The EM items are a London cohort on DOACs and brain bleeds after head injury, a ceftriaxone vs cefazolin-plus-aminoglycoside comparison for type III open fractures, CRRT clearance in diquat poisoning and a 10-hospital sepsis decision-support study. The 1-year AID-ICU haloperidol follow-up, a primary care stewardship program and a dupilumab cardiovascular signal round it out.",
-   "bottom_line": [
-    "Among 11,400 head-injured adults who got a CT in three London EDs, DOAC users had no more acute intracranial hemorrhage than non-anticoagulated patients (7.1% vs 7.7%; aOR 0.93). It supports a less reflexive approach to DOAC head injuries, but reversal agents should still be ready when a bleed is found.",
-    "Ceftriaxone alone had a similar surgical site infection rate to cefazolin plus an aminoglycoside for type III open fractures (12% vs 17%) in a small cohort, with no AKI difference. That makes a single once-daily drug a reasonable option where local guidance allows.",
-    "A sepsis navigation tool (real-time timer, order set shortcuts) was followed by about 27% lower adjusted odds of death or hospice across 10 hospitals, along with faster cultures and antibiotics. It's quasi-experimental, but it shows workflow design moves sepsis outcomes."
-   ],
-   "articles": [
-    {
-     "topic": "Anticoagulation / Head injury",
-     "study_type": "Retrospective cohort",
-     "takeaway": "DOAC users had no more brain bleeding on CT after head injury than patients on no anticoagulant",
-     "title": "Direct Oral Anticoagulant Use and Acute Intracranial Hemorrhage in Adults Undergoing CT After Head Injury.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Nov 2026",
-     "population": "11,401 head CT episodes in 10,625 adults with head injury (565 on a DOAC), 3 EDs in one London NHS trust, 2018–2022",
-     "pmid": "43071377",
-     "summary": "Linked ED, hospital and primary care prescribing records compared patients with an active DOAC prescription to those on no anticoagulant. Acute intracranial hemorrhage on the first CT occurred in 7.1% of DOAC episodes vs 7.7% of the others, and the adjusted odds weren't higher (aOR 0.93, 95% CI 0.70–1.21). Neurosurgery was rare in both groups (0.4%), and although crude 28-day mortality was higher with DOACs (3.0% vs 1.7%), it wasn't after adjustment (aOR 0.70, 95% CI 0.46–1.01). Prescription records don't confirm the patient was actually taking the drug, and clinically important differences can't be excluded.",
-     "why": "Fits with the newer Scandinavian guidance (Nov 16 issue) that relaxes routine CT for every DOAC head injury. Pharmacists should still confirm the agent, dose and last dose time, and have 4F-PCC or andexanet ready if CT shows a bleed."
-    },
-    {
-     "topic": "Trauma / Open fracture antibiotics",
-     "study_type": "Retrospective multicenter cohort",
-     "takeaway": "Ceftriaxone alone prevented infections about as well as cefazolin plus an aminoglycoside for type III open fractures",
-     "title": "Ceftriaxone Compared to Aminoglycoside-based Antibiotic Prophylaxis in Type III Open Fractures.",
-     "journal": "J Surg Res",
-     "pub_date": "Nov 2026",
-     "population": "156 adults with type III open fractures (34 ceftriaxone, 122 cefazolin plus an aminoglycoside), Banner Health hospitals in Arizona, 2017–2021",
-     "pmid": "43072256",
-     "summary": "Surgical site infection by CDC criteria occurred in 12% with ceftriaxone vs 17% with cefazolin plus an aminoglycoside, a difference that wasn't significant (P = 0.60). Acute kidney injury rates also didn't differ (P = 0.74). The ceftriaxone group was small and treatment wasn't randomized, so the study can't show equivalence.",
-     "why": "A single 2 g daily ceftriaxone dose avoids gentamicin dosing, levels and nephrotoxicity in trauma patients who often get IV contrast. If your institution adopts it, ED pharmacists should still add anaerobic coverage (e.g., penicillin) for farm or soil-contaminated wounds and get the first dose in within the hour."
-    },
-    {
-     "topic": "Toxicology / Herbicide poisoning",
-     "study_type": "Prospective observational",
-     "takeaway": "CRRT removed a meaningful share of diquat, more so with poor kidney function and early start, but kidneys did most of the work",
-     "title": "Contribution of continuous renal replacement therapy to diquat elimination relative to native renal excretion in acute diquat poisoning.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Nov 2026",
-     "population": "28 patients with acute diquat poisoning who kept making urine, 76 CRRT sessions, 1 Chinese ED/toxicology center, 2020–2025",
-     "pmid": "43070652",
-     "summary": "Using mass balance, the authors compared diquat removed by CRRT with diquat excreted in urine during the same period. CRRT accounted for a median 46% of elimination per session, and its share rose as eGFR fell and as time from ingestion to CRRT start shortened. Across 120 hours, CRRT removal equaled about 22% of urinary excretion at the patient level. The study didn't measure clinical outcomes, so it can't say whether this removal saves lives.",
-     "why": "Diquat (and its cousin paraquat) have no antidote, so care is decontamination, fluids and extracorporeal removal. This supports starting CRRT or hemoperfusion early, especially if AKI develops; call poison control right away and avoid supplemental oxygen unless the patient is hypoxic if paraquat is possible."
-    },
-    {
-     "topic": "Sepsis / Clinical decision support",
-     "study_type": "Quasi-experimental (multihospital)",
-     "takeaway": "A sepsis navigation tool was followed by lower death-or-hospice rates and faster antibiotics across 10 hospitals",
-     "title": "Impact of a sepsis clinical decision support system and workflow on sepsis-associated mortality or hospice discharge: A multihospital quasi-experimental study from 2018 to 2024.",
-     "journal": "J Hosp Med",
-     "pub_date": "Nov 2026",
-     "population": "631,620 adult hospitalizations (50,911 with sepsis), 10 Prisma Health hospitals in South Carolina, 2018–2024",
-     "pmid": "43070045",
-     "summary": "The tool showed sepsis metrics, a real-time sepsis timer and shortcuts to documentation and order sets. After rollout, death or hospice discharge fell from 18.8% to 16.3% in sepsis and from 40.0% to 36.4% in septic shock, with adjusted odds about 27% lower in both (aOR 0.73). Monthly trends improved for sepsis but not for non-sepsis hospitalizations, which argues against a general secular improvement. Order set use, blood culture timing and antibiotic timing also improved; it isn't randomized, so other concurrent changes can't be ruled out.",
-     "why": "Antibiotic timing improved most when the order set was one click away. ED pharmacists can make sure sepsis order sets default to full loading doses, IV push beta-lactams where compatible and culture draws that don't hold up the first dose."
-    },
-    {
-     "topic": "Critical care / Delirium",
-     "study_type": "RCT 1-year follow-up",
-     "takeaway": "Haloperidol for ICU delirium didn't change cognitive function at 1 year, though missing data limit the answer",
-     "title": "Long-Term Cognitive Function Following Haloperidol Vs. Placebo Treatment in ICU Patients With Delirium.",
-     "journal": "Crit Care Med",
-     "pub_date": "Nov 2026",
-     "population": "624 adults with ICU delirium from the AID-ICU trial; cognitive testing in 134 of 343 survivors, 3 Danish ICUs",
-     "pmid": "43070803",
-     "summary": "This prespecified follow-up compared global cognition (RBANS) 1 year after randomization to IV haloperidol or saline placebo. Median scores were 40 in both groups (mean difference 2 points, 95% CI −3 to 7), and executive function and domain scores didn't differ. Because only 39% of survivors were tested, best-case and worst-case sensitivity analyses pointed in opposite directions, so the authors call the result imprecise rather than proof of no effect.",
-     "why": "Haloperidol neither clearly helps nor harms long-term cognition, which fits the short-term AID-ICU results. For agitated delirium in ED boarders, use it for safety and symptom control at the lowest effective dose, check the QTc, and focus on nondrug measures and removing deliriogenic drugs."
-    },
-    {
-     "topic": "Antimicrobial stewardship / Primary care",
-     "study_type": "Quasi-experimental (difference-in-differences)",
-     "takeaway": "A multifaceted stewardship program with monthly feedback halved antibiotics for respiratory diagnoses that never need them",
-     "title": "Effect of Ambulatory Antimicrobial Stewardship Intervention on Respiratory Antibiotic Prescribing in Primary Care Clinics.",
-     "journal": "Ann Fam Med",
-     "pub_date": "Nov 2026",
-     "population": "20 intervention and 54 control primary care clinics, Prisma Health (South Carolina), Jan 2023–Mar 2025",
-     "pmid": "43073062",
-     "summary": "Respiratory diagnoses were sorted into tiers where antibiotics are always, sometimes or never indicated. In intervention clinics, which got a multifaceted bundle that included monthly clinician feedback reports, prescribing for never-indicated diagnoses fell from 28.2% to 14.2%, while control clinics rose from 31.7% to 33.8% (adjusted OR for the interaction 0.32). Prescribing for sometimes-indicated diagnoses also fell, while prescribing for always-indicated diagnoses didn't change.",
-     "why": "The same tiered approach and peer-comparison feedback work in EDs and urgent care, where viral bronchitis and URIs drive a lot of unnecessary azithromycin. ED pharmacists can build tiered diagnosis lists into discharge order sets and share clinician-level reports."
-    },
-    {
-     "topic": "Drug safety / Biologics",
-     "study_type": "Retrospective cohort (TriNetX, matched)",
-     "takeaway": "COPD patients starting dupilumab had more new heart failure and AF than those on triple inhaler therapy alone",
-     "title": "Association Between Dupilumab and Risk of Cardiovascular Diseases Among US Patients With COPD: A Retrospective Cohort Study.",
-     "journal": "Ann Pharmacother",
-     "pub_date": "Nov 2026",
-     "population": "1,352 propensity-matched pairs of adults 40 and older with COPD on triple inhaler therapy, TriNetX US EHR network, 2024–2025",
-     "pmid": "43069533",
-     "summary": "Patients who started dupilumab within 30 days of a COPD exacerbation were compared with those continuing triple inhaler therapy. Dupilumab was associated with more heart failure (HR 1.73, 95% CI 1.44–2.08) and atrial fibrillation or flutter (HR 1.57, 95% CI 1.24–1.99), consistent across sensitivity analyses and eosinophil subgroups. MI and ischemic stroke weren't significantly different. The authors stress residual confounding (sicker patients likely got the biologic) and don't claim a causal effect.",
-     "why": "A hypothesis-generating safety signal, not a reason to stop dupilumab. When a COPD patient on dupilumab comes to the ED with new dyspnea, keep heart failure and AF on the differential rather than assuming another exacerbation."
     }
    ]
   }
