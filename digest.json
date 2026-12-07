@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-07",
+   "window": "Dec 6, 2026",
+   "note": "A thin Sunday window with no ED drug RCTs and nothing from the core EM journals, so this issue leans on observational work and flags two weaker designs: a single-arm phase II meningitis trial and a rat study of nitazene reversal. The EM items are a post-intubation hypotension score for septic ED patients, a pediatric septic shock vasopressor meta-analysis, adjunctive daptomycin for pneumococcal meningitis, follow-up methods after ED-started buprenorphine and naloxone vs nalmefene for isotonitazene. A sedative comparison in ventilated shock, an AJHP audit of DOAC anti-Xa testing and a large COPD opioid and neuropathic pain drug study round out 8 picks.",
+   "bottom_line": [
+    "In septic ED patients, a 4-point score (age 75 or older, SBP under 110, non-RSI intubation, no etomidate) took post-intubation hypotension risk from about 8% at 0 points to 64% at 4. At 2 or more points, have norepinephrine or push-dose pressors drawn up and cut the induction dose before the tube goes in.",
+    "Across 7 pediatric RCTs, epinephrine matched dopamine and norepinephrine on mortality and resolved shock faster at 1 hour in children past the newborn period. There's no case for dopamine as the first pressor in pediatric septic shock.",
+    "In rats, standard naloxone reversed isotonitazene respiratory depression as well as nalmefene did, but toxicity came back when the opioid dose was raised. For suspected nitazene overdose, titrate naloxone to breathing and plan for repeat doses or an infusion rather than reaching for a longer-acting antagonist."
+   ],
+   "articles": [
+    {
+     "topic": "RSI / Post-intubation hypotension",
+     "study_type": "Retrospective cohort (prediction model)",
+     "takeaway": "A 4-item bedside score flagged septic ED patients likely to crash after intubation, from 8% to 64% risk",
+     "title": "Clinical Prediction Score for Post-Intubation Hypotension Among Patients with Suspected Sepsis: A Retrospective Cohort Study.",
+     "journal": "Arch Acad Emerg Med",
+     "pub_date": "2026",
+     "population": "372 patients aged 15 or older with suspected or confirmed sepsis intubated in the ED, Ramathibodi Hospital, Bangkok, Thailand, 2013–2023",
+     "pmid": "43141168",
+     "summary": "Post-intubation hypotension (SBP under 90 mm Hg within 30 minutes) occurred in 17.7%. Older age (aOR 1.04 per year), lower pre-intubation SBP and intubation without RSI (aOR 2.50) raised the odds, while etomidate use was linked to lower odds (aOR 0.46). One point each for age 75 or older, SBP under 110, non-RSI and no etomidate gave risks rising from 7.7% at 0 points to 63.6% at 4, with moderate discrimination (AUROC about 0.71). The score was only validated internally, and the etomidate finding is observational.",
+     "why": "Septic patients have little hemodynamic reserve, and the peri-intubation period is when they arrest. ED pharmacists can use these four items as a quick pre-RSI checklist: for high scores, start or ready norepinephrine (or push-dose phenylephrine or epinephrine), reduce the induction dose (for example, ketamine 0.5–1 mg/kg or etomidate 0.15–0.2 mg/kg) and use full RSI rather than sedation-only intubation."
+    },
+    {
+     "topic": "Shock / Pediatric vasopressors",
+     "study_type": "Systematic review & meta-analysis (7 RCTs)",
+     "takeaway": "Epinephrine matched dopamine and norepinephrine on mortality in pediatric septic shock, with faster shock reversal past the newborn period",
+     "title": "Epinephrine Versus Vasoactive Agents for Pediatric Septic Shock: A Systematic Review and Meta-Analysis of RCTs.",
+     "journal": "Sage Open Pediatr",
+     "pub_date": "2026",
+     "population": "7 RCTs, 472 children with fluid-refractory septic shock (233 given epinephrine), searched through Oct 2025",
+     "pmid": "43140713",
+     "summary": "Compared with dopamine, epinephrine didn't significantly change all-cause mortality (RR 0.92, 95% CI 0.70–1.22), persistent shock at 1 hour or the need for more vasoactive drugs, and results were similar against norepinephrine. In children older than 1 month, epinephrine resolved shock more often at 1 hour, but neonates showed no benefit. The trials were small, so the pooled estimates are imprecise.",
+     "why": "Fits the Surviving Sepsis Campaign pediatric guidance to choose epinephrine or norepinephrine over dopamine. Epinephrine (often started at 0.05–0.1 mcg/kg/min) can run through a peripheral IV or IO line while central access is pending, so pharmacists can keep a weight-based pediatric infusion ready rather than delaying pressors for a line."
+    },
+    {
+     "topic": "Neuro emergencies / Bacterial meningitis",
+     "study_type": "Single-arm phase II trial (AddaMAP)",
+     "takeaway": "Adding daptomycin to standard treatment for pneumococcal meningitis was well tolerated, with 65% disability-free survival at 30 days",
+     "title": "Adjunctive daptomycin for pneumococcal meningitis: results of the French multicenter phase II AddaMAP trial.",
+     "journal": "EClinicalMedicine",
+     "pub_date": "Dec 2026",
+     "population": "86 adults (mean age 60) with pneumococcal meningitis, multicenter in France, 2018–2024",
+     "pmid": "43140389",
+     "summary": "Daptomycin 10 mg/kg daily for 8 days was added to a third-generation cephalosporin and dexamethasone, on the theory that a non-lytic bactericidal drug limits the inflammation caused by bacterial breakdown. At day 30, 65.1% were alive with an mRS of 2 or less (95% CI 54.1–75.1) and 12% had died. Four patients stopped daptomycin, and 4 had grade 3 study-related events, including one anaphylaxis and one liver injury. With no control group, the comparison is only with historical outcomes.",
+     "why": "This doesn't change the ED regimen yet: dexamethasone 10 mg IV just before or with the first antibiotic dose, then ceftriaxone 2 g every 12 hours plus vancomycin, without waiting for a CT or LP. Pharmacists can make sure dexamethasone isn't skipped or given late, since that's the proven adjunct while daptomycin awaits a randomized trial."
+    },
+    {
+     "topic": "Toxicology / ED-started buprenorphine",
+     "study_type": "Secondary analysis of an RCT",
+     "takeaway": "After ED-started buprenorphine, phone calls beat texts and take-back paper surveys beat outreach visits for reaching patients",
+     "title": "Optimizing follow-up strategies for emergency department-initiated opioid agonist therapy: insights from a randomized controlled trial in Vancouver, British Columbia.",
+     "journal": "CJEM",
+     "pub_date": "Dec 2026",
+     "population": "251 adults (median age 39, 75% male) started on buprenorphine-naloxone at 2 Vancouver EDs who consented to follow-up, 2021–2025",
+     "pmid": "43142401",
+     "summary": "At 5 days, each phone call attempt reached patients more often than each text (15.2% vs 9.2%), and patients contacted both ways responded most often (45% vs 35% phone-only and 27% text-only, not significant). At 30 days, paper surveys patients could drop off at the ED got 42% back, compared with 18% for surveys given by an outreach team. Response rates were low across the board, which shows how hard follow-up is in this population.",
+     "why": "ED buprenorphine only works if patients reach ongoing care. ED pharmacists can collect several contact methods, send patients home with a bridge prescription or take-home doses that cover the gap to their first appointment, add naloxone and give a walk-in option for returning, since flexible, low-barrier contact did best."
+    },
+    {
+     "topic": "Toxicology / Nitazene reversal",
+     "study_type": "Animal study (rats)",
+     "takeaway": "Naloxone and nalmefene reversed isotonitazene respiratory depression about equally in rats",
+     "title": "Isotonitazene cardiorespiratory toxicity and antagonism by naloxone and nalmefene.",
+     "journal": "Drug Alcohol Depend",
+     "pub_date": "Nov 2026",
+     "population": "16 Sprague-Dawley rats (8 per sex, 13 completed) given IV isotonitazene with or without naloxone or nalmefene",
+     "pmid": "43143037",
+     "summary": "Isotonitazene caused dose-dependent, sustained drops in oxygen saturation, with more variable effects on breathing rate and heart rate. Both antagonists substantially blunted the toxicity. At a matched 0.01 mg/kg dose against the same isotonitazene challenge, naloxone and nalmefene protected oxygen saturation, respiratory rate and heart rate about equally over 90 minutes. Toxicity returned when the isotonitazene dose was raised against a fixed antagonist dose.",
+     "why": "Nitazenes are far more potent than fentanyl and are showing up in counterfeit pills and heroin. These animal data support standard naloxone titrated to ventilation, with repeat boluses or an infusion if breathing slips again. Nalmefene showed no edge here, and its long action can lock dependent patients into hours of precipitated withdrawal."
+    },
+    {
+     "topic": "Shock / ICU sedation",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Propofol, dexmedetomidine and midazolam caused similar rates of hypotension in ventilated shock patients",
+     "title": "Hemodynamic Effects of Sedative Medications in Mechanically Ventilated Patients With Shock in the ICU.",
+     "journal": "J Pharm Pract",
+     "pub_date": "Dec 2026",
+     "population": "273 mechanically ventilated ICU patients with shock on a continuous sedative infusion, 1 rural US academic hospital, 2020–2025",
+     "pmid": "43144535",
+     "summary": "Hypotension occurred in 41.7% on propofol, 42.9% on dexmedetomidine and 25.0% on midazolam, a difference that wasn't statistically significant (P = 0.199). Dexmedetomidine was linked to lower odds of deep sedation (OR 0.28, 95% CI 0.11–0.67), and midazolam had the shortest ICU and hospital stays. Patients after cardiac surgery, on ECMO or on paralytics were excluded; the abstract doesn't give group sizes or shock types, and choice of agent wasn't random.",
+     "why": "Shock patients often board in the ED on a ventilator, and no single sedative is clearly safer for blood pressure. The basics still apply: treat pain first (for example, fentanyl), titrate to light sedation, and use propofol or dexmedetomidine over benzodiazepine infusions per PADIS guidance, while watching for hypotension with propofol and bradycardia with dexmedetomidine."
+    },
+    {
+     "topic": "Anticoagulation / DOAC levels",
+     "study_type": "Retrospective chart review",
+     "takeaway": "Most apixaban and rivaroxaban level tests in Alberta changed nothing, and many returned too late to guide care",
+     "title": "Rationale & Clinical Limitations of Unrestricted Anti-Xa Direct Oral Anticoagulant Concentration Measurements within Alberta.",
+     "journal": "Am J Health Syst Pharm",
+     "pub_date": "Dec 2026",
+     "population": "287 apixaban or rivaroxaban anti-Xa assays in 232 adults (of 446 ordered), Alberta, Canada, Feb 2019–Jun 2022",
+     "pmid": "43142696",
+     "summary": "Of 446 assays ordered, 159 were excluded, mostly because the drug calibration ordered didn't match the patient's DOAC. Among the rest, most were for apixaban (79%), 54% came from EDs, and bleeding (45%), pre-operative checks (26%), clotting (16%) and renal dysfunction (14%) were the main reasons. Results changed DOAC therapy in only about 31% of cases, turnaround ranged from about 5 hours in Calgary to about 5 days in Edmonton, and only 12% had a documented clinician interpretation.",
+     "why": "A level that arrives after the patient has left the ED can't guide reversal. For bleeding patients, decisions on 4F-PCC or andexanet still rest on the agent, last dose time, renal function and bleed severity. When a level is useful, pharmacists can make sure the assay matches the drug and remember that prophylactic LMWH or fondaparinux can falsely raise results."
+    },
+    {
+     "topic": "Medication safety / COPD and analgesics",
+     "study_type": "Case-control (CPRD, England)",
+     "takeaway": "Opioids and neuropathic pain drugs were linked to up to 80% higher odds of pneumonia admission in people with COPD",
+     "title": "Opioid and neuropathic pain medication use and adverse respiratory outcomes in people with COPD: a case-control study.",
+     "journal": "Lancet Reg Health Eur",
+     "pub_date": "Feb 2027",
+     "population": "652,240 adults aged 40 or older with COPD in English primary care records linked to hospital data (CPRD and HES)",
+     "pmid": "43141762",
+     "summary": "Recent opioid exposure was linked to higher odds of pneumonia, lower respiratory tract infection and COPD exacerbation, from aOR 1.29 for LRTI treated in primary care to 1.80 for pneumonia hospitalization. Neuropathic pain drugs showed a similar pattern (aOR 1.30 to 1.83). Risk rose with the number of prescriptions, and opioids accounted for an estimated 6.6–6.8% of LRTIs and pneumonia admissions. As a case-control study, it can't rule out confounding by the illness behind the prescription.",
+     "why": "When discharging a COPD patient with pain, lean on acetaminophen, topical NSAIDs and non-drug options, keep opioid courses short and low-dose, and avoid stacking opioids with gabapentinoids or benzodiazepines. When a COPD patient presents with pneumonia or an exacerbation, a recent new opioid or gabapentinoid is worth noting at med reconciliation."
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "window": "Dec 5, 2026",
    "note": "A very thin Saturday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are an ENCHANTED2/MT imaging substudy on intensive BP lowering after thrombectomy, a CDC-data analysis showing stimulant overdose deaths falling more slowly than fentanyl deaths, a qualitative study of how stimulant users end up overdosing on fentanyl and an MxA biomarker study for viral vs bacterial infection in acute care. An EPIC-CAD age analysis, an ACCP opinion on acetaminophen in pregnancy and a GLP-1 heart failure meta-analysis round it out.",
@@ -1113,114 +1221,6 @@
      "pmid": "43084787",
      "summary": "Over a median 4.2 years, each 5 mm Hg reduction in systolic BP lowered major cardiovascular events by about 10% (HR 0.90, 95% CI 0.88–0.92), with the same relative effect in every risk decile. Absolute benefit grew with risk: 5-year NNT was 255 in the lowest decile vs 38 in the highest. Treatment raised hypotension, bradycardia or palpitations (12.0 vs 6.5 per 1,000 person-years), renal events and falls, with a similar relative increase across risk levels.",
      "why": "Supports treating hypertension on BP alone, not just high calculated risk. For ED patients with asymptomatic elevated BP, the job is to arrange outpatient follow-up rather than rapid lowering, and to watch for falls and hypotension in older adults on several antihypertensives."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "window": "Nov 24, 2026",
-   "note": "The headliners are the twin PITSTOP trials in JAMA, which randomized Ontario paramedics' sepsis patients to ambulance ceftriaxone and to liberal fluids. Other EM items are an Edinburgh acetaminophen hepatotoxicity score, a meta-analysis on restarting anticoagulation for AF after ICH, a 62-trial sepsis landscape review and a pediatric sedation RCT. A large postoperative opioid cohort and a pharmacist-led SGLT2 inhibitor program round out 8 picks.",
-   "bottom_line": [
-    "Giving IM ceftriaxone in the ambulance, about 3.5 hours before ED antibiotics, didn't lower hospital mortality in hypotensive febrile sepsis (18.0% vs 18.4%). Prehospital antibiotics aren't a priority for EMS protocols, but the first ED dose should still go in fast.",
-    "An extra 900 mL of prehospital saline didn't change sepsis mortality either (18.0% vs 18.3%), and pulmonary edema was rare. Smaller, SBP-guided boluses are a reasonable default before arrival.",
-    "Restarting oral anticoagulation in AF patients who survived an ICH cut major cardiovascular events by about 40% across 5 small RCTs. Pharmacists can push for a documented restart plan rather than indefinite holding."
-   ],
-   "articles": [
-    {
-     "topic": "Sepsis / Prehospital antibiotics",
-     "study_type": "RCT (factorial, placebo-controlled)",
-     "takeaway": "Ceftriaxone given in the ambulance didn't lower sepsis mortality compared with waiting for ED antibiotics",
-     "title": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial.",
-     "journal": "JAMA",
-     "pub_date": "Nov 2026",
-     "population": "2,048 adults with suspected infection, fever of 38 °C or higher and SBP under 100 mm Hg (median age 75), 4 paramedic services in Ontario, Canada, 2020–2025",
-     "pmid": "43076168",
-     "summary": "Paramedics gave 1 g of IM ceftriaxone or placebo a mean of about 38 minutes after reaching the patient, and more than 92% in both groups got open-label antibiotics in hospital roughly 4 hours after paramedic arrival. Hospital mortality to day 90 was 18.0% with ceftriaxone vs 18.4% with placebo (RR 0.97, 95% CI 0.81–1.17). None of the 17 secondary outcomes, including ICU admission, ventilation, dialysis and positive cultures, differed.",
-     "why": "A 3-hour head start on a single dose made no difference, which tempers the 'every minute counts' message for undifferentiated suspected sepsis. It doesn't change the goal of antibiotics within 1 hour for septic shock in the ED, and a prehospital dose shouldn't stop cultures or the full ED regimen."
-    },
-    {
-     "topic": "Sepsis / Prehospital fluids",
-     "study_type": "RCT (factorial)",
-     "takeaway": "Up to 2 L of saline in the ambulance didn't improve sepsis survival over SBP-guided usual care",
-     "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial.",
-     "journal": "JAMA",
-     "pub_date": "Nov 2026",
-     "population": "1,646 adults with suspected infection, fever and SBP under 100 mm Hg with IV access (median age 76), 4 paramedic services in Ontario, Canada, 2020–2025",
-     "pmid": "43076208",
-     "summary": "The liberal arm got up to 2 L of normal saline regardless of later blood pressure, while usual care gave fluid only for SBP under 90 and stopped at 100. Median prehospital volume was 1,500 mL vs 500 mL (difference about 910 mL). Hospital mortality was 18.0% vs 18.3% (RR 0.98, 95% CI 0.80–1.20), all 17 secondary outcomes were similar, and pulmonary edema during transport was infrequent in both groups.",
-     "why": "Adds to CLOVERS-era evidence that more early fluid isn't better. In the ED, count prehospital volume toward the 30 mL/kg target, reassess before giving more, and start norepinephrine early (peripherally if needed) when hypotension persists."
-    },
-    {
-     "topic": "Toxicology / Acetaminophen",
-     "study_type": "Retrospective cohort (model derivation)",
-     "takeaway": "A score using routine admission labs flagged acetaminophen overdoses likely to get liver injury despite acetylcysteine",
-     "title": "Prediction of Acetaminophen-Induced Hepatotoxicity in Acetylcysteine-Treated Patients Using Routine Admission Biomarkers.",
-     "journal": "Ann Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "4,705 acetaminophen overdose admissions aged 12 and older with admission ALT of 1,000 U/L or less, 3 UK hospitals, 2008–2024",
-     "pmid": "43076808",
-     "summary": "Hepatotoxicity (peak ALT over 1,000 U/L) developed in 2.5% despite acetylcysteine. The Edinburgh Risk Score uses four routine labs per stratum: acetaminophen level, sodium, potassium and lymphocytes when ALT is 50 or below, and ALT, bilirubin, alkaline phosphatase and lymphocytes when ALT is 51–1,000. In a held-out test set its AUC was 0.93 vs 0.82 for an acetaminophen-aminotransferase product over 1,500, with specificity of 83% vs 63% and about half as many false-positive escalations. It still needs external validation.",
-     "why": "Identifying high-risk patients early is what decides who gets intensified therapy, such as higher-dose acetylcysteine, fomepizole or extracorporeal removal for massive ingestions. Until this is validated, keep using the nomogram and AT product with poison center input."
-    },
-    {
-     "topic": "Neuro emergencies / Anticoagulation after ICH",
-     "study_type": "Meta-analysis of 5 RCTs",
-     "takeaway": "Restarting oral anticoagulation for AF after a brain bleed cut major cardiovascular events by about 40%",
-     "title": "Efficacy and Safety of Oral Anticoagulation for Atrial Fibrillation after Intracerebral Hemorrhage: A Systematic Review and Frequentist-Bayesian Meta-Analysis.",
-     "journal": "Neurocrit Care",
-     "pub_date": "Nov 2026",
-     "population": "5 RCTs, 733 adults with atrial fibrillation after spontaneous intracerebral hemorrhage, starting oral anticoagulation vs none",
-     "pmid": "43073627",
-     "summary": "Oral anticoagulation was associated with fewer major adverse cardiovascular events than no anticoagulation (RR 0.59, 95% CI 0.37–0.94; I² 24%). Bayesian analyses also favored anticoagulation across most prior and heterogeneity assumptions, with more than a 90% probability of at least a 20% relative reduction in 6 of 10 scenarios. The total sample was small, so the estimate for recurrent ICH is less certain.",
-     "why": "Many ICH survivors with AF are left off anticoagulation indefinitely. When an ICH patient on a DOAC comes in, reversal is the immediate job, but pharmacists can also flag the need for a documented restart plan (typically a DOAC, often weeks after the bleed) before discharge."
-    },
-    {
-     "topic": "Sepsis / Trial evidence",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Across 62 sepsis RCTs, no treatment domain (fluids, vasopressors, steroids, vitamin C) reliably lowered mortality",
-     "title": "The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.",
-     "journal": "Crit Care",
-     "pub_date": "Nov 2026",
-     "population": "62 adult sepsis and septic shock RCTs, 2000–2025, 36,739 patients",
-     "pmid": "43074020",
-     "summary": "Trials were grouped into six domains. Pooled mortality risk ratios were 0.88 for resuscitation strategies, 0.96 for fluid quantity, 0.95 for fluid type, 0.97 for vasopressors, 0.92 for corticosteroids (95% CI 0.84–1.00) and 0.95 for vitamin C regimens, none clearly significant. Small trials scattered widely while large trials clustered near no effect, and the authors point to late intervention timing, patient heterogeneity, contamination and infrastructure limits as recurring design problems.",
-     "why": "Explains why sepsis care still rests on basics: source control, timely appropriate antibiotics and supportive care. Steroids come closest to benefit, consistent with hydrocortisone for patients on ongoing vasopressors."
-    },
-    {
-     "topic": "Procedural sedation / Pediatrics",
-     "study_type": "RCT (single-center)",
-     "takeaway": "Propofol-ketamine sped recovery by about 1 minute and cut emergence delirium vs mask sevoflurane for pediatric MRI",
-     "title": "Two Anesthetic Strategies for Pediatric Magnetic Resonance Imaging: Face-Mask Sevoflurane Versus an Intravenous Propofol-Ketamine Regimen in a Randomized Parallel-Group Trial.",
-     "journal": "Med Princ Pract",
-     "pub_date": "Oct 2026",
-     "population": "211 children aged 3 months to 10 years having MRI under anesthesia, 1 center",
-     "pmid": "43077315",
-     "summary": "Children got IV ketamine-propofol induction with intermittent propofol boluses or face-mask sevoflurane maintenance. Recovery was slightly faster with propofol-ketamine (4.5 vs 5.3 minutes; trimmed difference about 1 minute) and peak emergence delirium scores were lower, but extra anesthetic was needed more often (29% vs 11%). Discharge time, image quality, and respiratory and hemodynamic events didn't differ.",
-     "why": "Supports ketofol-style regimens for pediatric procedural sedation, with less emergence agitation than volatile agents. Expect to need top-up propofol doses, and draw them up ahead of time with weight-based limits."
-    },
-    {
-     "topic": "Acute pain / Opioid prescribing",
-     "study_type": "Retrospective cohort (6.1M procedures)",
-     "takeaway": "Discharge opioids of 50 MME a day or more, especially beyond 14 days, were tied to earlier opioid use disorder",
-     "title": "Early post-discharge opioid prescribing and opioid use disorder after surgery: multicentre electronic health record cohort study.",
-     "journal": "BJS Open",
-     "pub_date": "Nov 2026",
-     "population": "6,113,697 procedures in patients 12 and older across 57 procedures and 13 surgical departments, US health systems (Oracle Health Real-World Data), 2012–2024",
-     "pmid": "43076447",
-     "summary": "Incident OUD within a year occurred in about 5 per 1,000 surgical patients vs about 1.9 per 1,000 in a comparator without these procedures, peaking 1–2 months after discharge and highest in patients with cancer or chronic pain. High-dose prescriptions (50 MME/day or more), particularly lasting more than 14 days, were associated with a shorter time to an OUD diagnosis across departments (time ratios 0.79–0.94). It's observational and relies on recorded diagnoses.",
-     "why": "The same dose-and-duration logic applies to ED discharge prescriptions: keep daily MME low, limit supply to a few days, pair with scheduled acetaminophen and NSAIDs, and offer naloxone when doses climb."
-    },
-    {
-     "topic": "Pharmacist-led care / Cardiorenal",
-     "study_type": "Retrospective cohort",
-     "takeaway": "A centralized pharmacist program got half of eligible patients on SGLT2 inhibitors, with 27% fewer hospitalizations or deaths",
-     "title": "Clinical Pharmacist-Supported Sodium-Glucose Cotransporter 2 Inhibitor Initiation and Patient Outcomes in Primary Care.",
-     "journal": "Diabetes Obes Metab",
-     "pub_date": "Nov 2026",
-     "population": "1,965 SGLT2 inhibitor-eligible patients identified by clinical pharmacists in a nationwide HMO, 2020–2023",
-     "pmid": "43074473",
-     "summary": "Clinical pharmacists screened the EHR and sent initiation recommendations to primary care physicians; 48% of eligible patients started an SGLT2 inhibitor within a year. In time-dependent analyses, starting one was associated with lower risk of all-cause hospitalization or death (aHR 0.73, 95% CI 0.58–0.92), with 18.2 vs 23.5 events per 100 person-years. Initiators may have differed from non-initiators in ways the models didn't capture.",
-     "why": "A practical model for pharmacist-driven guideline therapy. In the ED, remember SGLT2 inhibitors when evaluating euglycemic DKA, volume depletion and genital infections, and advise holding them during acute illness or before procedures."
     }
    ]
   }
