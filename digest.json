@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-08",
+   "window": "Dec 7, 2026",
+   "note": "A quiet Monday window with no ED-pharmacist, sepsis or vasopressor papers worth including, and the 2026 ILCOR resuscitation summary in Circulation posted without drug-level detail, so it's held for now. The EM items are a FASTEST subgroup on rFVIIa in antiplatelet-associated ICH, a three-way induction RCT in patients 80 and older, an Italian registry on lytics before thrombectomy for distal occlusions, a Japanese study of hyperkalemia care after SZC approval, a 7.6-million-patient ibuprofen vs naproxen comparison and a spider-bite RCT. A pharmacist-led PADIS ICU study and a JAMA Internal Medicine SGLT2 inhibitor cohort round out 8 picks.",
+   "bottom_line": [
+    "In patients 80 and older, propofol induction caused hypotension in 39% vs 13% with remimazolam and 19% with etomidate, and needed pressors far more often. For frail elderly RSI, favor etomidate or reduced-dose ketamine over propofol and have a pressor ready.",
+    "In the FASTEST trial, rFVIIa within 2 hours of ICH onset limited hematoma growth most in patients already on an antiplatelet (8.5 mL less). It's not a practice change yet, but antiplatelet ICH may be the group where hemostatic therapy matters most; platelet transfusion still isn't the answer.",
+    "In 7.6 million Danish NSAID starters, ibuprofen carried modestly more short-term stroke and vascular risk than naproxen but about half the upper GI bleeding. Pick the NSAID by the patient's dominant risk: naproxen for cardiovascular disease, ibuprofen for GI bleed risk, and the shortest course either way."
+   ],
+   "articles": [
+    {
+     "topic": "Neuro emergencies / ICH hemostasis",
+     "study_type": "RCT subgroup analysis (FASTEST)",
+     "takeaway": "rFVIIa given within 2 hours of brain bleed onset limited hematoma growth most in patients on antiplatelets",
+     "title": "Pre-Intracerebral Hemorrhage Antiplatelet Medications and Hematoma Expansion With Recombinant Factor VII.",
+     "journal": "JAMA Neurol",
+     "pub_date": "Dec 2026",
+     "population": "626 adults with acute ICH randomized within 2 hours of onset in the ED or a mobile stroke unit (85 on an antiplatelet), sites in the US, Canada, UK, EU and Japan, 2021–2025",
+     "pmid": "43147575",
+     "summary": "Hematoma volumes on baseline and 24-hour CT were read centrally by blinded assessors. Among patients taking an antiplatelet before the bleed, hematoma growth averaged 11.5 mL with placebo vs 3 mL with rFVIIa (difference 8.5 mL, 95% CI 1.55–15.47). Without prior antiplatelets, growth was 4.7 vs 1.5 mL (difference 3.2 mL, 95% CI 1.5–4.9). Results including intraventricular blood were similar. This abstract reports imaging only, not functional outcome, and the antiplatelet subgroup is small.",
+     "why": "Antiplatelet-associated ICH has no proven reversal: platelet transfusion was harmful in PATCH, and desmopressin data are limited. If FASTEST's clinical results hold up, ultra-early rFVIIa could become the first hemostatic option for this group, and it would only work with door-to-drug times measured in minutes. For now, stick to rapid BP control and document the antiplatelet and last dose."
+    },
+    {
+     "topic": "RSI / Induction in older adults",
+     "study_type": "RCT (single-center, blinded)",
+     "takeaway": "In patients 80 and older, remimazolam and etomidate caused far less post-induction hypotension than propofol",
+     "title": "Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial.",
+     "journal": "Anaesthesia",
+     "pub_date": "Dec 2026",
+     "population": "209 adults aged 80 or older having elective non-cardiac surgery, 1 center",
+     "pmid": "43144702",
+     "summary": "Patients were randomized to induction with propofol, remimazolam or etomidate, with patients and assessors blinded. A MAP below 65 for at least a minute before incision occurred in 39% with propofol, 13% with remimazolam (RR 0.33, 95% CI 0.17–0.64) and 19% with etomidate (RR 0.49, 95% CI 0.27–0.85); remimazolam and etomidate didn't differ from each other. Vasopressors were needed in 61%, 34% and 42%, and postoperative complications were similar. These were elective OR inductions, not emergent intubations.",
+     "why": "Very old ED patients have the same limited reserve, plus sepsis or volume loss on top. Etomidate (consider about 0.15–0.2 mg/kg in the frail) or reduced-dose ketamine are safer defaults than propofol for RSI, with push-dose phenylephrine or norepinephrine drawn up first. Remimazolam is FDA-approved only for procedural sedation, so it's not an ED induction option yet."
+    },
+    {
+     "topic": "Stroke / Thrombolysis before thrombectomy",
+     "study_type": "Prospective registry cohort (IPTW)",
+     "takeaway": "IV lytics before thrombectomy for distal occlusions didn't shift disability scores but were linked to lower mortality",
+     "title": "Intravenous thrombolysis before endovascular thrombectomy in distal medium vessel occlusion: Analysis from the IRETAS registry.",
+     "journal": "J Neurol Sci",
+     "pub_date": "Dec 2026",
+     "population": "4,365 patients with distal medium vessel occlusion stroke (2,319 lytic plus thrombectomy, 2,046 thrombectomy alone; median age 77), Italian national registry",
+     "pmid": "43148501",
+     "summary": "After inverse-probability weighting, adding IV thrombolysis didn't shift the overall 90-day mRS (common aOR 1.13, 95% CI 0.95–1.34). It was associated with more patients at mRS 0–3 (aOR 1.27), lower 90-day mortality (aOR 0.66, 95% CI 0.47–0.94) and about 3 times the odds of early reperfusion, with no increase in symptomatic ICH or procedural complications. Benefit concentrated in patients reaching groin puncture within 270 minutes. Secondary results are exploratory and the design is observational.",
+     "why": "Recent RCTs have not shown thrombectomy itself helps most distal occlusions, so IV lytics remain the core treatment for these patients. Don't hold tenecteplase (0.25 mg/kg, max 25 mg) or alteplase while waiting on a thrombectomy decision; pharmacists can keep the bolus ready so it goes in before transfer or the angio suite."
+    },
+    {
+     "topic": "Electrolyte emergencies / Hyperkalemia",
+     "study_type": "Interrupted time series (claims/EHR)",
+     "takeaway": "After sodium zirconium cyclosilicate was approved in Japan, emergency dialysis for hyperkalemia steadily declined",
+     "title": "Effect of Sodium Zirconium Cyclosilicate Approval on the Management of Acute Hyperkalemia in Japan: Interrupted Time Series Analysis.",
+     "journal": "Am J Nephrol",
+     "pub_date": "Dec 2026",
+     "population": "38,540 adult hospitalizations with potassium 5.5 mmol/L or higher, nationwide Japanese database, Apr 2015–Dec 2024",
+     "pmid": "43147952",
+     "summary": "There was no immediate drop in renal replacement therapy use when SZC was approved in April 2020, but the trend then fell by 0.7 percentage points per month (95% CI −1.2 to −0.1), most clearly after the pandemic. ICU admissions also trended down post-pandemic (−4.2% per month), while in-hospital mortality and new long-term dialysis were unchanged. SZC use wasn't measured patient by patient, and COVID-19 confounds the timeline.",
+     "why": "SZC (10 g three times daily for up to 48 hours) works within hours and may help some patients avoid emergency dialysis, but it never replaces the first steps: IV calcium for ECG changes, then insulin with dextrose and albuterol. Pharmacists can add SZC as the preferred binder in ED hyperkalemia order sets and drop routine sodium polystyrene sulfonate."
+    },
+    {
+     "topic": "Acute pain / NSAID choice",
+     "study_type": "Target trial emulation (Danish registries)",
+     "takeaway": "Ibuprofen carried slightly more stroke and vascular risk than naproxen in the first month, but half the GI bleeding",
+     "title": "Short-term cardiovascular risks associated with ibuprofen versus naproxen initiation: a target trial emulation.",
+     "journal": "Eur Heart J Cardiovasc Pharmacother",
+     "pub_date": "Dec 2026",
+     "population": "7,143,555 new ibuprofen and 489,110 new naproxen users without recent NSAID use, Danish national registries, 1996–2022",
+     "pmid": "43145947",
+     "summary": "Over 30 days, crude major vascular event rates were nearly identical (639 vs 632 per 100,000 person-years). After adjustment, ibuprofen was linked to more major vascular events (HR 1.18, 95% CI 1.02–1.37) and ischemic stroke (HR 1.28), with a non-significant trend for MI (HR 1.22). Upper GI bleeding was about half as common with ibuprofen (HR 0.51, 95% CI 0.43–0.61). Over-the-counter use isn't captured, and residual confounding is possible.",
+     "why": "Short NSAID courses are an ED discharge staple, and the absolute differences here are small. Match the drug to the patient: naproxen (e.g., 500 mg twice daily) for those with cardiovascular disease or prior stroke, ibuprofen (e.g., 400 mg every 6–8 hours) for those at higher GI bleed risk, and consider a PPI or avoiding NSAIDs entirely when both risks are high."
+    },
+    {
+     "topic": "Toxicology / Spider envenomation",
+     "study_type": "RCT (multicenter, placebo-controlled)",
+     "takeaway": "Topical tetracycline nearly doubled complete healing of recluse spider bite wounds at 10 days",
+     "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial.",
+     "journal": "PLoS Negl Trop Dis",
+     "pub_date": "Dec 2026",
+     "population": "375 adults with cutaneous Loxosceles (recluse spider) bites randomized, 181 analyzed, 10 health units in Santa Catarina, Brazil, Oct 2018–Mar 2024",
+     "pmid": "43147867",
+     "summary": "On top of standard care (5 days of oral prednisone, plus antivenom when indicated), patients applied 5% tetracycline or placebo twice daily for 10 days. Complete healing by day 10 occurred in 32.0% vs 17.6% of lesions (HR about 1.88, 95% CI 1.06–3.36; NNT about 7), and the wound-healing rate was 78.3% vs 69.8%. Only 3 mild adverse events occurred. About half of randomized patients lacked complete photos and were left out of the primary analysis, which weakens confidence.",
+     "why": "Brown recluse bites are common in the US South and Midwest, where there's no antivenom and dapsone and steroids lack good evidence. A cheap topical with RCT support is interesting, but there's no commercial 5% tetracycline product in the US; for now, ED care is wound care, tetanus status, analgesia and watching for systemic loxoscelism (hemolysis, AKI)."
+    },
+    {
+     "topic": "Pharmacist-led care / ICU analgosedation",
+     "study_type": "Prospective sequential controlled study",
+     "takeaway": "Adding a pharmacist making PADIS-based recommendations cut opioid adverse events and delirium by about half",
+     "title": "Clinical Pharmacist-Led PADIS-Guided Analgesia, Sedation, and Delirium Management Is Associated With Fewer Opioid-Related Adverse Events in a Resource-Limited Intensive Care Unit: A Prospective Sequential Controlled Study.",
+     "journal": "J Am Coll Clin Pharm",
+     "pub_date": "Dec 2026",
+     "population": "112 adults (56 per period) in an 18-bed ICU with no prior clinical pharmacist, Nov 2022–Apr 2024",
+     "pmid": "43149506",
+     "summary": "In the control period the pharmacist observed rounds silently; in the intervention period she gave advisory recommendations from a written PADIS framework. At least one opioid-related adverse event occurred in 30.4% vs 10.7% (adjusted OR 0.28, 95% CI 0.10–0.77), and delirium in 51.8% vs 26.8%. Every intervention patient got a non-opioid analgesic (vs 73.2%), midazolam use fell (16.1% vs 37.5%), and fewer needed invasive ventilation, with a shorter ICU stay. Opioid totals and mortality didn't change, and the before-after design can't prove cause.",
+     "why": "The gains came from adding multimodal analgesia and cutting benzodiazepines, not from withholding opioids, which is exactly what an ED pharmacist can do for ventilated boarders: scheduled acetaminophen, analgesia-first sedation, propofol or dexmedetomidine over midazolam drips, and daily light-sedation targets. It's also useful data for justifying pharmacist positions."
+    },
+    {
+     "topic": "Cardiology / SGLT2 inhibitors",
+     "study_type": "Active-comparator cohort (UK CPRD)",
+     "takeaway": "SGLT2 inhibitors cut new heart failure by about a quarter, with the biggest absolute benefit in high-risk diabetics",
+     "title": "SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes.",
+     "journal": "JAMA Intern Med",
+     "pub_date": "Dec 2026",
+     "population": "107,419 adults with type 2 diabetes and no cardiovascular disease starting an SGLT2 inhibitor (34,499) or DPP-4 inhibitor (72,920), UK primary care, 2013–2020",
+     "pmid": "43147578",
+     "summary": "Over a median 3.2 years, SGLT2 inhibitors were linked to less heart failure (HR 0.76, 95% CI 0.69–0.84), stroke (HR 0.80) and MACE (HR 0.84), but more genital infections (HR 1.67) and diabetic ketoacidosis (HR 1.24, 95% CI 1.03–1.50). The relative benefit was similar across predicted heart failure risk, but the absolute 3-year reduction was near zero at low risk and about 1 percentage point at high risk. It's observational, so residual confounding is possible.",
+     "why": "More ED patients will arrive on empagliflozin or dapagliflozin. Remember euglycemic DKA: check ketones and an anion gap in any vomiting, fasting or septic patient on an SGLT2 inhibitor even with normal glucose, hold the drug during acute illness, and stop it about 3 days before planned surgery (4 for ertugliflozin)."
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "window": "Dec 6, 2026",
    "note": "A thin Sunday window with no ED drug RCTs and nothing from the core EM journals, so this issue leans on observational work and flags two weaker designs: a single-arm phase II meningitis trial and a rat study of nitazene reversal. The EM items are a post-intubation hypotension score for septic ED patients, a pediatric septic shock vasopressor meta-analysis, adjunctive daptomycin for pneumococcal meningitis, follow-up methods after ED-started buprenorphine and naloxone vs nalmefene for isotonitazene. A sedative comparison in ventilated shock, an AJHP audit of DOAC anti-Xa testing and a large COPD opioid and neuropathic pain drug study round out 8 picks.",
@@ -1113,114 +1221,6 @@
      "pmid": "43086892",
      "summary": "Pooled cross-sectional data linked metformin use to higher odds of peripheral neuropathy (OR 1.84, 95% CI 1.18–2.88; I² 69%), with supportive cohort estimates. B12 deficiency predicted neuropathy (OR 2.09) and affected 32% of metformin users at standard thresholds; one cohort found much higher risk when both were present (HR 5.76). The evidence is observational and heterogeneous.",
      "why": "When a patient on long-term metformin presents with neuropathy, falls or unexplained macrocytic anemia, check a B12 level. ADA already recommends periodic B12 monitoring, and pharmacists can flag it during med reconciliation."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "window": "Nov 25, 2026",
-   "note": "The headliner is FISSH, a blinded Canadian-Saudi RCT of lactated Ringer's vs saline in septic shock, joined by a vasopressin-vs-norepinephrine meta-analysis and an AJEM review of xylazine, medetomidine and nitazenes. Three stroke pharmacotherapy papers (alteplase in minor stroke, early BP lowering in CATIS-2 and ticagrelor by frailty in CHANCE-2), a pediatric ED ketamine-for-agitation series and an NEJM blood pressure meta-analysis round out 8 picks.",
-   "bottom_line": [
-    "Lactated Ringer's and saline gave identical 30-day mortality in septic shock (33.6% vs 33.0%) across about 5.8 L of study fluid. Either crystalloid is acceptable, so choose based on chloride, potassium and compatibility rather than expected survival benefit.",
-    "Pooled data put alteplase for minor, likely non-disabling stroke (mostly NIHSS 5 or below) at no functional benefit and about 6-fold higher symptomatic ICH. It supports holding lytics for non-disabling deficits and saving them for disabling ones.",
-    "Persistent sedation after naloxone, bradycardia or hypotension, or a severe hypertensive withdrawal points to medetomidine or xylazine in the drug supply. Titrate naloxone to breathing, not wakefulness, and expect routine screens to miss these agents."
-   ],
-   "articles": [
-    {
-     "topic": "Sepsis / Fluid choice",
-     "study_type": "RCT (multicenter, blinded)",
-     "takeaway": "Lactated Ringer's didn't lower 30-day mortality vs saline in septic shock",
-     "title": "Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial.",
-     "journal": "Lancet Respir Med",
-     "pub_date": "Nov 2026",
-     "population": "1,103 adults with septic shock enrolled within 6 hours of ED presentation or ICU consult, 30 hospitals in Canada and Saudi Arabia, 2018–2026",
-     "pmid": "43078115",
-     "summary": "All bolus and maintenance fluid through the ICU stay (up to day 30) was blinded lactated Ringer's or 0.9% saline; patients were very sick (mean APACHE II about 25, lactate 4.8 mmol/L) and got about 5.8 L of study fluid. 30-day in-hospital mortality was 33.6% with Ringer's vs 33.0% with saline (RR 1.02, 95% CI 0.86–1.21), and no serious adverse events were attributed to either fluid. Enrollment took more than 7 years, and patients with raised ICP or on dialysis were excluded.",
-     "why": "Joins BaSICS and PLUS in finding no mortality difference between balanced fluids and saline. ED pharmacists can let practical issues drive the choice: avoid large saline volumes in hyperchloremic acidosis, avoid Ringer's with ceftriaxone in the same line or in raised ICP, and focus on stopping fluids once perfusion recovers."
-    },
-    {
-     "topic": "Shock / Vasopressors",
-     "study_type": "Meta-analysis of 6 RCTs",
-     "takeaway": "Vasopressin matched norepinephrine on mortality but cut dialysis, mainly when started first-line",
-     "title": "Vasopressin Versus Norepinephrine in Septic Shock: A Systematic Review and Meta-Analysis of Randomized Trials Focusing on Vasopressor Timing.",
-     "journal": "J Intensive Care Med",
-     "pub_date": "Nov 2026",
-     "population": "6 RCTs, 1,580 adults with septic shock randomized to vasopressin or norepinephrine",
-     "pmid": "43080063",
-     "summary": "Short-term mortality didn't differ (RR 0.98, 95% CI 0.86–1.11; I² 0%), and neither did serious adverse events or ICU stay. Renal replacement therapy was less common with vasopressin (RR 0.83, 95% CI 0.72–0.97), and in subgroups the effect appeared when vasopressin was the first randomized agent (RR 0.65) but not when it was added second-line (RR 0.96). The RRT result relied on a fixed-effect model and the timing subgroup is exploratory.",
-     "why": "Norepinephrine stays first-line, but this supports adding vasopressin (fixed 0.03 units/min) early rather than as a last resort, typically once norepinephrine reaches about 0.25–0.5 mcg/kg/min, especially when AKI is developing. ED pharmacists can keep vasopressin available for boarding shock patients."
-    },
-    {
-     "topic": "Toxicology / Adulterants",
-     "study_type": "Narrative review",
-     "takeaway": "Xylazine, medetomidine and nitazenes cause naloxone-resistant sedation, bradycardia and recurrent respiratory depression",
-     "title": "Emerging designer sedatives and adulterants in the emergency department: A narrative review.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "Review of epidemiology, presentation and ED management of veterinary sedatives (xylazine, medetomidine) and novel synthetic opioids (nitazenes, orphine analogues) in the US drug supply",
-     "pmid": "43085293",
-     "summary": "The alpha-2 agonists xylazine and medetomidine add deep sedation, bradycardia and hypotension to opioid overdoses and aren't reversed by naloxone. Xylazine causes chronic necrotic wounds, and medetomidine can cause prolonged toxicity and a severe withdrawal with hypertension, tachycardia and agitation. Nitazenes and orphine analogues are very potent mu-opioid agonists that can cause recurrent respiratory depression needing repeat naloxone or an infusion, and none of these agents shows up on routine hospital drug screens.",
-     "why": "Give naloxone for the opioid component, titrated to ventilation, then support airway and breathing rather than escalating naloxone for leftover sedation. Medetomidine withdrawal is a newer ED problem; it is often treated with dexmedetomidine or clonidine plus benzodiazepines, so involve poison control early."
-    },
-    {
-     "topic": "Stroke / Thrombolysis",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Alteplase for minor stroke didn't improve function and raised symptomatic brain bleeding about 6-fold",
-     "title": "Alteplase in minor ischemic stroke: a systematic review and meta-analysis of randomized and prospective studies.",
-     "journal": "Front Neurol",
-     "pub_date": "Nov 2026",
-     "population": "11 RCTs, RCT subgroups and prospective studies, 9,680 patients with minor ischemic stroke (mostly NIHSS 5 or below; 3,664 alteplase vs 6,016 control)",
-     "pmid": "43080274",
-     "summary": "Excellent outcome (mRS 0–1) didn't differ with alteplase (OR 1.05, 95% CI 0.83–1.33), nor did functional independence or mortality. Symptomatic ICH was much higher (OR 6.01, 95% CI 2.60–13.89), as was any ICH (OR 1.86). A possible benefit was seen only in higher-risk minor-stroke subgroups. The review mixes randomized and observational data, doesn't clearly separate disabling from non-disabling deficits, and excludes tenecteplase.",
-     "why": "Consistent with PRISMS and ARAMIS: for minor, non-disabling strokes, dual antiplatelet therapy (aspirin plus clopidogrel for 21 days) is usually preferred over lytics. Stroke pharmacists can help the team judge whether a low NIHSS deficit is actually disabling before mixing alteplase or tenecteplase."
-    },
-    {
-     "topic": "Stroke / Blood pressure",
-     "study_type": "RCT secondary analysis (CATIS-2)",
-     "takeaway": "Early BP lowering after non-lysed ischemic stroke raised recurrent strokes in moderate-to-severe cases",
-     "title": "Antihypertensive Treatment Timing and Clinical Outcomes in Acute Ischemic Stroke Without Reperfusion Therapy by Stroke Severity: A Subgroup Analysis of the CATIS-2 Trial.",
-     "journal": "CNS Neurosci Ther",
-     "pub_date": "Nov 2026",
-     "population": "4,802 patients with acute ischemic stroke, elevated SBP and no reperfusion therapy, randomized 24–48 hours after onset, China (3,263 minor, 1,539 moderate-to-severe)",
-     "pmid": "43079758",
-     "summary": "Patients got antihypertensives immediately or starting on day 8. Death or disability at 90 days didn't differ by timing in minor (5.6% vs 4.3%) or moderate-to-severe stroke (26.1% vs 23.2%). In moderate-to-severe stroke, early treatment was linked to more recurrent strokes (8.3% vs 5.1%; OR 1.73), major vascular events and serious adverse events (9.9% vs 6.4%), with significant interactions. These are exploratory subgroup findings with multiple comparisons.",
-     "why": "For patients who didn't get lytics or thrombectomy, there's no rush to lower BP unless it exceeds about 220/120; permissive hypertension remains the default. This doesn't apply to post-lytic patients, who still need BP under 180/105."
-    },
-    {
-     "topic": "Pediatric ED / Agitation",
-     "study_type": "Retrospective cohort (single center)",
-     "takeaway": "Ketamine for severe agitation in a pediatric ED worked after one dose in 85% of episodes, with few adverse events",
-     "title": "Ketamine administration for acute severe agitation in a pediatric emergency department: prevalence and clinical profile-a 6-year retrospective study.",
-     "journal": "Eur J Pediatr",
-     "pub_date": "Nov 2026",
-     "population": "26 agitation episodes in 22 children (median age 16) among 139,295 visits, 1 tertiary pediatric ED in Trieste, Italy, 2020–2025",
-     "pmid": "43083908",
-     "summary": "Agitation accounted for 1.3% of visits, and ketamine was used in 26 episodes, about 9% of all ketamine doses given in the ED; that share rose from zero to about 7.5% over the study. Ketamine was given IV in 65% and IM in 23% of episodes, a single dose controlled agitation in 85%, and adverse events were rare. Half of the patients went home from the ED and 27% were admitted to the ICU. The cohort is very small, with no comparison group.",
-     "why": "Ketamine is a reasonable rescue for dangerous agitation in adolescents when antipsychotics or benzodiazepines fail or would be too slow. Typical dosing is 1–2 mg/kg IV or 4–5 mg/kg IM; monitor for laryngospasm, hypersalivation and emergence reactions with airway equipment at the bedside."
-    },
-    {
-     "topic": "Stroke / Antiplatelets",
-     "study_type": "RCT post hoc subgroup (CHANCE-2)",
-     "takeaway": "Ticagrelor-aspirin beat clopidogrel-aspirin in CYP2C19 loss-of-function carriers, except in the most frail patients",
-     "title": "Ticagrelor-aspirin versus clopidogrel-aspirin by pre-onset frailty status: a subgroup analysis of the CHANCE-2 trial.",
-     "journal": "Age Ageing",
-     "pub_date": "Oct 2026",
-     "population": "6,412 patients with minor ischemic stroke or TIA who carried CYP2C19 loss-of-function alleles, CHANCE-2 trial, China",
-     "pmid": "43084504",
-     "summary": "Patients were split into tertiles of a frailty index built from pre-stroke deficits. Ticagrelor-aspirin reduced 90-day stroke in the least frail (HR 0.64, 95% CI 0.45–0.90) and middle (HR 0.68) tertiles but not the most frail (HR 1.05, 95% CI 0.76–1.44), with a significant interaction. Moderate or severe bleeding didn't differ by frailty. It's a post hoc analysis in a Chinese population, and absolute event rates weren't reported in the abstract.",
-     "why": "Where CYP2C19 testing is available, ticagrelor-based DAPT is the pick for poor clopidogrel metabolizers after minor stroke or TIA. In very frail older patients the benefit is uncertain, so clopidogrel-based DAPT or a shorter course is reasonable while weighing bleeding and dyspnea."
-    },
-    {
-     "topic": "Cardiology / Hypertension",
-     "study_type": "Individual-participant meta-analysis (51 RCTs)",
-     "takeaway": "Each 5 mm Hg drop in systolic BP cut major cardiovascular events 10%, even at lowest baseline risk",
-     "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
-     "journal": "N Engl J Med",
-     "pub_date": "Nov 2026",
-     "population": "51 RCTs, 357,440 participants grouped into deciles of predicted 5-year cardiovascular risk (lowest under 4%, highest over 27%); BPLTTC",
-     "pmid": "43084787",
-     "summary": "Over a median 4.2 years, each 5 mm Hg reduction in systolic BP lowered major cardiovascular events by about 10% (HR 0.90, 95% CI 0.88–0.92), with the same relative effect in every risk decile. Absolute benefit grew with risk: 5-year NNT was 255 in the lowest decile vs 38 in the highest. Treatment raised hypotension, bradycardia or palpitations (12.0 vs 6.5 per 1,000 person-years), renal events and falls, with a similar relative increase across risk levels.",
-     "why": "Supports treating hypertension on BP alone, not just high calculated risk. For ED patients with asymptomatic elevated BP, the job is to arrange outpatient follow-up rather than rapid lowering, and to watch for falls and hypotension in older adults on several antihypertensives."
     }
    ]
   }
