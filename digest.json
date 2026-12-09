@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-09",
+   "window": "Dec 8, 2026",
+   "note": "A light Tuesday window with no ED drug RCTs and nothing pharmacotherapy-related from the core EM or pharmacy journals, so this issue leans on secondary analyses and reviews. The EM items are a TRACE-III analysis of late-window tenecteplase timing, a tenecteplase vs alteplase cohort, a meta-analysis of intra-arterial alteplase after thrombectomy, an ED validation of the Opioid Risk Tool and a procalcitonin meta-analysis for viral respiratory infections. An esketamine meta-analysis, a perioperative methadone safety series and an omadacycline vs moxifloxacin CAP cohort round out 8 picks.",
+   "bottom_line": [
+    "In TRACE-III, tenecteplase's benefit over standard care held steady whether given at 4.5–9, 9–16 or 16–24 hours after last known well in LVO patients with salvageable tissue on imaging. In selected late-window patients who can't get thrombectomy, the clock alone shouldn't rule out a tenecteplase bolus (0.25 mg/kg, max 25 mg).",
+    "Procalcitonin caught only about half of bacterial co-infections in patients with a confirmed respiratory virus (sensitivity 52% at 0.5 ng/mL). A low PCT in a sick flu or COVID patient isn't a reason to hold antibiotics; use it to support stopping them later, not to skip them up front.",
+    "The Opioid Risk Tool overestimated opioid use disorder risk badly in 21,000 ED patients (1.2% developed OUD). Don't let an ORT score alone decide whether a patient in real pain gets an opioid; short courses, naloxone and follow-up are the safer levers."
+   ],
+   "articles": [
+    {
+     "topic": "Stroke / Late-window tenecteplase",
+     "study_type": "RCT secondary analysis (TRACE-III)",
+     "takeaway": "Tenecteplase's benefit didn't fade from 4.5 to 24 hours in LVO patients with salvageable tissue",
+     "title": "Effect of time to treatment with intravenous tenecteplase on clinical outcomes in acute ischaemic stroke: a secondary analysis of the TRACE-III trial.",
+     "journal": "Eur Stroke J",
+     "pub_date": "Dec 2026",
+     "population": "516 patients with large-vessel occlusion and salvageable tissue on perfusion imaging, treated 4.5–24 hours after last known well, mostly without thrombectomy access, China",
+     "pmid": "43153336",
+     "summary": "Patients were split by last-known-well-to-treatment time: 134 at 4.5–9 hours, 232 at 9–16 and 150 at 16–24. Excellent 90-day outcome (mRS 0–1) favored tenecteplase over standard care in every window (31.9% vs 23.1%, 30.6% vs 21.3% and 38.0% vs 29.1%), with no significant interaction by time (P = 0.88). The individual windows weren't significant on their own (e.g., aOR 2.02, 95% CI 0.94–4.34 at 16–24 hours), since the subgroups were small.",
+     "why": "Late-window lysis is being written into some stroke pathways for LVO patients at centers without thrombectomy. ED pharmacists can make sure the weight-based tenecteplase dose (0.25 mg/kg, max 25 mg) is ready the moment perfusion imaging is read, and keep BP under 185/110 before and 180/105 after the bolus."
+    },
+    {
+     "topic": "Stroke / Thrombolytic choice",
+     "study_type": "Propensity-matched cohort",
+     "takeaway": "Tenecteplase beat alteplase on excellent 90-day recovery, and not because of smaller infarcts",
+     "title": "Tenecteplase Benefit in Acute Ischemic Stroke: Counterfactual Mediation Analysis by Infarct Volume and Effect Modification by Diabetes.",
+     "journal": "Neurocrit Care",
+     "pub_date": "Dec 2026",
+     "population": "234 matched patients (117 tenecteplase, 117 alteplase) from 328 eligible IV-lytic stroke patients, 1 center over 6 years",
+     "pmid": "43149839",
+     "summary": "Tenecteplase was linked to better 90-day mRS overall (common OR 0.62, 95% CI 0.39–0.98) and higher odds of mRS 0–1 (OR 1.84, 95% CI 1.04–3.26), while mRS 0–2 didn't differ significantly. Final infarct volume was similar, and mediation analysis found the benefit didn't run through infarct size. The advantage was seen only in patients without diabetes, but that interaction wasn't significant (P = 0.06) and the authors call it exploratory.",
+     "why": "Adds real-world support for the switch to tenecteplase, which is a single 5-second bolus instead of a bolus plus 1-hour alteplase infusion. Pharmacists should guard against mixing up the stroke dose (0.25 mg/kg) with the higher weight-tiered STEMI dose, since both may sit in the same ED."
+    },
+    {
+     "topic": "Stroke / Intra-arterial lytics",
+     "study_type": "Systematic review & meta-analysis (4 RCTs)",
+     "takeaway": "Intra-arterial alteplase after successful thrombectomy modestly raised excellent recovery, but one trial showed higher mortality",
+     "title": "Adjunctive intra-arterial alteplase after successful thrombectomy for acute ischemic stroke: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Front Stroke",
+     "pub_date": "2026",
+     "population": "4 RCTs, 1,116 patients with large-vessel occlusion stroke and successful thrombectomy, searched through Aug 2026",
+     "pmid": "43151135",
+     "summary": "Adjunctive IA alteplase increased mRS 0–1 at 90 days (RR 1.29, 95% CI 1.07–1.56), with the effect limited to anterior-circulation strokes. Functional independence (mRS 0–2), symptomatic ICH and pooled mortality didn't differ significantly, but in CHOICE-2 mortality was higher with alteplase (12.1% vs 6.4%). Trial sequential analysis showed the evidence isn't yet conclusive.",
+     "why": "IA lytics happen in the angio suite, but pharmacists often prepare and verify the dose and track total lytic exposure when the patient already got IV tenecteplase or alteplase in the ED. It isn't standard practice yet, so expect it mostly within protocols or trials."
+    },
+    {
+     "topic": "Acute pain / Opioid risk screening",
+     "study_type": "Validation study (EHR cohort)",
+     "takeaway": "The Opioid Risk Tool sorted ED patients only moderately well and badly overestimated their risk of opioid use disorder",
+     "title": "Validation of the Opioid Risk Tool for predicting opioid use disorder in an emergency department population.",
+     "journal": "BMC Emerg Med",
+     "pub_date": "Sep 2026",
+     "population": "21,266 adults screened with the ORT in the ED and prescribed an opioid within 30 days, 1 urban US health system, 2021–2023",
+     "pmid": "43150023",
+     "summary": "Only 1.2% (244) developed opioid use disorder within a year. The ORT's discrimination was moderate (AUC 0.65, 95% CI 0.61–0.69), and its risk estimates were far too high and too extreme. Decision-curve analysis showed some net benefit only at very low risk thresholds (below 3.5%) and net harm above that, which doesn't fit the tool's original cutoffs.",
+     "why": "Labeling patients 'high risk' from an ORT score can mean undertreated pain without preventing OUD. A better ED approach for opioid discharges: the smallest effective quantity, a check of the state PDMP, naloxone co-prescribing and avoiding co-prescribed benzodiazepines or gabapentinoids."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Procalcitonin",
+     "study_type": "Diagnostic accuracy meta-analysis (22 reports)",
+     "takeaway": "Procalcitonin missed about half of bacterial co-infections in patients with a confirmed respiratory virus",
+     "title": "Procalcitonin at initial hospital assessment for bacterial co-infection in patients with laboratory-confirmed respiratory viral infection: a systematic review and hierarchical diagnostic-accuracy meta-analysis.",
+     "journal": "Front Med (Lausanne)",
+     "pub_date": "2026",
+     "population": "22 reports of hospitalized patients with lab-confirmed respiratory viral infection (about 17,000 in the main analysis), searched through Aug 2026",
+     "pmid": "43151055",
+     "summary": "At 0.5 ng/mL, procalcitonin had a sensitivity of 52% and specificity of 76%, with a negative likelihood ratio of 0.64. Lowering the cutoff to 0.25 ng/mL raised sensitivity to 66% but dropped specificity to 55%. Certainty of evidence was very low, with varied reference standards and sampling.",
+     "why": "With flu, COVID and RSV season underway, a positive viral swab plus a low PCT doesn't rule out bacterial pneumonia in a sick patient. Start empiric antibiotics when the clinical picture calls for it, then use PCT trends and cultures at 48–72 hours to support stopping."
+    },
+    {
+     "topic": "Acute pain / Ketamine adjunct",
+     "study_type": "Systematic review & meta-analysis (16 RCTs)",
+     "takeaway": "Perioperative esketamine cut early pain, emergence agitation and intraoperative hypotension under sevoflurane anesthesia",
+     "title": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.",
+     "journal": "Eur J Clin Pharmacol",
+     "pub_date": "Dec 2026",
+     "population": "16 RCTs, 2,072 adults having sevoflurane-based general anesthesia, esketamine vs placebo, searched through Mar 2026",
+     "pmid": "43149846",
+     "summary": "Esketamine lowered resting pain at 24 hours (SMD −0.86, 95% CI −1.50 to −0.21) but not significantly at 48 hours. Emergence agitation (OR 0.39) and intraoperative hypotension (OR 0.51) were less common, while nausea, vomiting, dizziness and recovery-unit stay didn't differ. Certainty for the pain outcomes was low, and the clinical size of the pain effect is uncertain.",
+     "why": "Esketamine isn't used in US EDs, but racemic ketamine is, and these data echo what we see: modest opioid-sparing analgesia and less blood pressure drop than other sedatives. It supports subdissociative ketamine (about 0.1–0.3 mg/kg IV over 10–15 minutes) as an adjunct, not a replacement, for acute pain."
+    },
+    {
+     "topic": "Medication safety / Perioperative methadone",
+     "study_type": "Incident report case series (webAIRS)",
+     "takeaway": "Most reported perioperative methadone incidents involved respiratory depression, often with other sedatives and dosing errors",
+     "title": "Insights into perioperative methadone safety: A webAIRS case series analysis.",
+     "journal": "Anaesth Intensive Care",
+     "pub_date": "Dec 2026",
+     "population": "18 perioperative methadone incidents among 12,760 anesthesia incident reports, Australia and New Zealand, 2009–2025",
+     "pmid": "43152444",
+     "summary": "Methadone was judged likely or possibly contributory in 14 incidents, and 11 of those (79%) involved opioid-induced ventilatory impairment. Naloxone was given in 8 (typically 40–400 mcg boluses) with variable response, and 10 patients needed unplanned ICU or high-dependency admission. Half of incidents involved drug, dosing, communication or systems errors, often alongside other opioids, sedatives or pregabalin; no cardiac complications were attributed to methadone.",
+     "why": "Methadone's long, variable half-life means delayed respiratory depression after a patient leaves the ED or PACU. When a patient on methadone (perioperative or maintenance) gets extra opioids, gabapentinoids or benzodiazepines, plan for prolonged monitoring and a naloxone infusion rather than single boluses."
+    },
+    {
+     "topic": "Infectious disease / CAP",
+     "study_type": "Propensity-matched retrospective cohort",
+     "takeaway": "Omadacycline matched moxifloxacin for pneumonia response with half the adverse events, mostly GI",
+     "title": "Omadacycline vs. moxifloxacin for community-acquired pneumonia: a real-world retrospective comparative effectiveness and safety study.",
+     "journal": "Front Pharmacol",
+     "pub_date": "2026",
+     "population": "340 matched adults (170 per group) with community-acquired pneumonia, 1 hospital in Guangxi, China, Jun 2022–Dec 2024",
+     "pmid": "43151400",
+     "summary": "Early clinical response at 72–120 hours was 92.9% with omadacycline vs 91.2% with moxifloxacin, and overall response (96.5% vs 94.1%) and bacterial eradication were similar. Documented adverse events were less common with omadacycline (15.3% vs 31.7%), mainly fewer GI reactions (5.9% vs 21.8%). The study was too small to assess rare fluoroquinolone harms, included only patients treated at least 72 hours, and was single-center.",
+     "why": "For CAP patients where a fluoroquinolone is a poor fit (older adults, QT risk, aortic aneurysm, tendon problems), omadacycline is an FDA-approved oral or IV option. Cost and formulary access usually limit it, so the practical ED choice is still a beta-lactam plus azithromycin or doxycycline for most admitted patients."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "window": "Dec 7, 2026",
    "note": "A quiet Monday window with no ED-pharmacist, sepsis or vasopressor papers worth including, and the 2026 ILCOR resuscitation summary in Circulation posted without drug-level detail, so it's held for now. The EM items are a FASTEST subgroup on rFVIIa in antiplatelet-associated ICH, a three-way induction RCT in patients 80 and older, an Italian registry on lytics before thrombectomy for distal occlusions, a Japanese study of hyperkalemia care after SZC approval, a 7.6-million-patient ibuprofen vs naproxen comparison and a spider-bite RCT. A pharmacist-led PADIS ICU study and a JAMA Internal Medicine SGLT2 inhibitor cohort round out 8 picks.",
@@ -1137,90 +1245,6 @@
      "pmid": "43102539",
      "summary": "A drug safety specialist reviewed every transfer, and 43 (38%) were linked to adverse drug reactions. Neurological effects (confusion, altered consciousness, sedation, seizures) and falls were the most common, and antipsychotics (63%) and anxiolytics or hypnotics (35%) were the main culprits. Two independent reviewers judged 58% preventable or potentially preventable, mostly due to doses above the approved label.",
      "why": "Psychiatric patients sent to the ED for confusion, oversedation, falls or seizures often have a drug cause. Review recent antipsychotic and benzodiazepine dose escalations, check for anticholinergic burden, QTc and sodium, and consider NMS or serotonin toxicity before attributing symptoms to the psychiatric illness."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "window": "Nov 26, 2026",
-   "note": "A very thin Thanksgiving window with no ED drug RCTs, so this issue runs short at 6 picks rather than padding. The EM items are a Swedish cohort on opioids given before in-hospital cardiac arrest, a meta-analysis of IV lytics in stroke patients on DOACs and a review of cipepofol, the propofol alternative FDA-approved in May 2026. A CRRT phosphate RCT, an asymptomatic bacteriuria meta-analysis and a metformin–B12 neuropathy meta-analysis round it out.",
-   "bottom_line": [
-    "40% of in-hospital cardiac arrest patients had been given an opioid in the prior 24 hours (16% within 2 hours), yet naloxone was used in only 2% of arrests. Any exposure wasn't linked to outcomes, but higher cumulative doses were tied to lower ROSC, so check the MAR during inpatient and boarder codes.",
-    "Observational data across 9,500 DOAC-exposed stroke patients found no rise in symptomatic ICH with IV lytics, but guidelines still say avoid unless the last dose was over 48 hours ago or drug levels are low. Pharmacists should pin down the agent and last dose time fast so the team can apply local criteria.",
-    "Asymptomatic bacteriuria treatment helped in pregnancy and before urologic procedures but not in kidney transplant recipients, and only modestly reduced UTI in institutionalized older adults. ED urine cultures without symptoms still mostly shouldn't lead to antibiotics."
-   ],
-   "articles": [
-    {
-     "topic": "Resuscitation / Opioids",
-     "study_type": "Retrospective cohort (registry)",
-     "takeaway": "Two in five in-hospital arrest patients got an opioid in the prior 24 hours, but naloxone was rarely given",
-     "title": "Opioid administration prior to in-hospital cardiac arrest.",
-     "journal": "Resuscitation",
-     "pub_date": "Nov 2026",
-     "population": "267 adult in-hospital cardiac arrests, 9 hospitals in southern Sweden, 2024",
-     "pmid": "43098505",
-     "summary": "Medical records were checked for opioids given in the 24 hours before arrest. 40% of patients had received one (16% within the last 2 hours), at a modest median cumulative dose of 17 oral MME, with the last dose a median 2.7 hours before arrest. Naloxone was given in only 6 arrests (2%). Any opioid exposure wasn't associated with ROSC (OR 1.03) or 30-day survival (OR 0.98), but each step up in cumulative dose was linked to slightly lower odds of ROSC (OR 0.91, p = 0.04). Small sample, exploratory analyses.",
-     "why": "Guidelines allow naloxone in suspected opioid-associated arrest, but routine use during IHCA isn't proven. ED pharmacists responding to codes on boarders can quickly review recent opioid, sedative and PCA doses, and naloxone 0.4–2 mg IV is reasonable when respiratory arrest preceded the pulse loss."
-    },
-    {
-     "topic": "Stroke / Thrombolysis on DOACs",
-     "study_type": "Systematic review & meta-analysis (observational)",
-     "takeaway": "IV lytics in stroke patients recently on a DOAC didn't raise symptomatic brain bleeding vs non-anticoagulated patients",
-     "title": "Safety and Efficacy of Intravenous Thrombolysis after DOAC Use in Acute Ischemic Stroke: A Systematic Review and Meta-Analysis in Light of Current Guidelines.",
-     "journal": "J Cent Nerv Syst Dis",
-     "pub_date": "Nov 2026",
-     "population": "11 comparative studies, 262,325 patients with acute ischemic stroke given IV thrombolysis, 9,497 with prior DOAC use",
-     "pmid": "43095188",
-     "summary": "Symptomatic ICH (RR 1.01, 95% CI 0.79–1.29), any ICH (RR 1.47, 95% CI 0.77–2.83) and mortality (RR 0.63, not significant) didn't differ between DOAC-exposed and non-anticoagulated patients. DOAC users had more good 3-month outcomes (mRS 0–2; RR 2.43), likely reflecting selection, and more major extracranial bleeding (RR 1.62, 95% CI 1.18–2.21). All data were observational, with patients on DOACs carefully selected (e.g., by timing, levels or idarucizumab).",
-     "why": "Supports the growing practice of considering lytics in selected DOAC patients (e.g., last dose over 48 hours, low anti-Xa or dabigatran level, or after idarucizumab). The ED pharmacist's job is to confirm the agent, dose, last dose time and renal function within minutes so the stroke team isn't delayed."
-    },
-    {
-     "topic": "Procedural sedation / New drug",
-     "study_type": "Structured narrative review (85 RCTs)",
-     "takeaway": "Newly approved cipepofol works like propofol with less injection pain, but isn't proven safer overall",
-     "title": "Cipepofol Versus Propofol Across Adult Anaesthesia and Sedation: A Comprehensive Clinical Review of Pharmacology, Clinical Efficacy, Recovery, and Safety.",
-     "journal": "Medicina (Kaunas)",
-     "pub_date": "Nov 2026",
-     "population": "85 adult randomized comparisons of cipepofol (ciprofol) vs propofol: 41 general anesthesia, 40 procedural sedation, 4 ICU sedation",
-     "pmid": "43091631",
-     "summary": "Cipepofol was FDA-approved in May 2026 for adult surgical induction only. Across trials it achieved high sedation and induction success, and direct comparisons consistently showed less injection pain than propofol. Hemodynamic and respiratory effects varied with dose, population and how events were defined, and recovery results were mixed. No benefit on cognition, organ protection, mortality or rare harms was shown, and there was no formal meta-analysis or bias assessment.",
-     "why": "Expect formulary questions about cipepofol for ED procedural sedation, which is off-label for now. It's dosed far lower per kg than propofol (roughly 0.3–0.5 mg/kg for induction), so pharmacists should guard against mg-for-mg substitution errors and keep the same monitoring standards."
-    },
-    {
-     "topic": "Critical care / CRRT electrolytes",
-     "study_type": "RCT (multicenter)",
-     "takeaway": "Phosphate-containing CRRT replacement fluid cut hypophosphatemia from 69% to 16% but caused some hypoglycemia",
-     "title": "Phosphate-containing versus phosphate-free replacement solution in critically ill patients requiring continuous renal replacement therapy: a randomized controlled trial.",
-     "journal": "Ren Fail",
-     "pub_date": "Dec 2026",
-     "population": "90 critically ill adults starting CRRT, several ICUs in China",
-     "pmid": "43094053",
-     "summary": "Patients were randomized to phosphate-containing or phosphate-free replacement solution. Hypophosphatemia in the first 48 hours occurred in 15.6% vs 68.9% (adjusted OR 0.05, 95% CI 0.01–0.18), and the phosphate group needed less supplementation. Hypoglycemia was more common with the phosphate solution (8.9% vs 0%), and some patients with high baseline phosphate developed hyperphosphatemia. Creatinine and SOFA scores didn't differ, and clinical outcomes weren't assessed.",
-     "why": "Relevant to toxicology and DKA/hyperkalemia patients who start CRRT while boarding. Pharmacists can push for phosphate-containing solutions or scheduled repletion, with glucose checks and avoidance in patients who are already hyperphosphatemic."
-    },
-    {
-     "topic": "Antimicrobial stewardship / ASB",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Treating asymptomatic bacteriuria helped in pregnancy and before urologic procedures, not in transplant recipients",
-     "title": "To treat or not to treat? A systematic review and updated meta-analysis on the management of asymptomatic bacteriuria.",
-     "journal": "Minerva Urol Nephrol",
-     "pub_date": "Oct 2026",
-     "population": "48 studies, 6,477 patients: pregnant women, institutionalized older adults, kidney transplant recipients and endourology patients",
-     "pmid": "43096032",
-     "summary": "In pregnancy, antibiotics reduced symptomatic UTI (OR 0.25) and preterm delivery (OR 0.30). Before endourological procedures they lowered postoperative UTI (OR 0.15). In institutionalized older adults, treatment reduced symptomatic UTI (OR 0.47) but didn't clear bacteriuria, and in kidney transplant recipients it had no effect on UTI, pyelonephritis, rejection or graft loss. Study designs and quality varied.",
-     "why": "Matches IDSA guidance: screen and treat only in pregnancy and before invasive urologic procedures. For confused older ED patients with a positive urinalysis and no urinary symptoms or sepsis, pharmacists can push back on reflexive antibiotics."
-    },
-    {
-     "topic": "Drug safety / Metformin",
-     "study_type": "Systematic review & meta-analysis",
-     "takeaway": "Metformin was linked to more peripheral neuropathy, and about a third of users had low B12",
-     "title": "Association of metformin use with vitamin B12 deficiency and peripheral neuropathy in type 2 diabetes mellitus: a systematic review and meta-analysis.",
-     "journal": "BMC Endocr Disord",
-     "pub_date": "Sep 2026",
-     "population": "20 observational studies, about 292,000 adults with type 2 diabetes in 15 countries",
-     "pmid": "43086892",
-     "summary": "Pooled cross-sectional data linked metformin use to higher odds of peripheral neuropathy (OR 1.84, 95% CI 1.18–2.88; I² 69%), with supportive cohort estimates. B12 deficiency predicted neuropathy (OR 2.09) and affected 32% of metformin users at standard thresholds; one cohort found much higher risk when both were present (HR 5.76). The evidence is observational and heterogeneous.",
-     "why": "When a patient on long-term metformin presents with neuropathy, falls or unexplained macrocytic anemia, check a B12 level. ADA already recommends periodic B12 monitoring, and pharmacists can flag it during med reconciliation."
     }
    ]
   }
