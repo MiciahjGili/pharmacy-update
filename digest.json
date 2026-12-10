@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-10",
+   "window": "Dec 9, 2026",
+   "note": "A stronger Wednesday window with one major ED drug RCT: a double-blind trial of empiric 4F-PCC in bleeding trauma patients that showed harm. The other EM items are an Annals of Pharmacotherapy hydrocortisone vs methylprednisolone septic shock cohort, a large Australian GHB concentration-response study, a registry study of restraint and sedation in drug-related agitation, an ANGEL-TNK subgroup analysis of intra-arterial tenecteplase and a CDC analysis of overdose deaths in adults 65 and older. An NEJM cholera prophylaxis RCT and the 30-year WOSCOPS statin follow-up in JAMA round out 8 picks.",
+   "bottom_line": [
+    "Empiric 4F-PCC in trauma patients predicted to need massive transfusion raised 6-hour mortality (7.2% vs 4.1% with placebo) and nearly doubled dialysis-requiring AKI. Keep PCC for anticoagulant reversal; trauma-induced coagulopathy still gets balanced blood products and early TXA.",
+    "Methylprednisolone reversed septic shock about as fast as hydrocortisone, and steroids started within 12 hours of shock onset were linked to faster reversal. If hydrocortisone is short, an equivalent methylprednisolone dose is a reasonable substitute; either way, don't sit on steroids once pressor needs climb.",
+    "In 1,816 confirmed GHB poisonings, higher blood levels tracked with intubation and deep coma, but levels never come back in time to matter. Base airway decisions on serial exams of airway protection and ventilation, not on the reported dose."
+   ],
+   "articles": [
+    {
+     "topic": "Trauma hemorrhage / Empiric 4F-PCC",
+     "study_type": "RCT (double-blind, placebo-controlled)",
+     "takeaway": "Early empiric 4F-PCC in bleeding trauma patients raised 6-hour mortality and dialysis-requiring AKI vs placebo",
+     "title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion.",
+     "journal": "J Trauma Acute Care Surg",
+     "pub_date": "Dec 2026",
+     "population": "868 injured adults predicted to need a large-volume transfusion (median age 36, median ISS 29, median admission SBP 99), US-led large simple trial, Mar 2023–Sep 2024",
+     "pmid": "43159597",
+     "summary": "Patients got fixed-dose 4F-PCC (2,000 IU under 75 kg, 3,000 IU at 75 kg or more) or placebo on top of standard resuscitation. Death within 6 hours occurred in 7.2% with PCC vs 4.1% with placebo, and the Bayesian model gave only about a 3% probability that PCC lowered mortality at 6 or 24 hours (1.4% at 30 days). Dialysis-requiring AKI was more common with PCC (RR 1.82, 95% CI 1.17–2.83), while thromboembolism, ARDS and multiorgan failure didn't differ. The trial stopped early because of slow enrollment and lower-than-expected mortality.",
+     "why": "This tested PCC as an empiric hemostatic for trauma coagulopathy, not reversal of a known anticoagulant, and it argues firmly against that use. Keep 4F-PCC for documented warfarin or factor Xa inhibitor bleeding, and for trauma coagulopathy stick to balanced blood products plus TXA within 3 hours of injury (1 g over 10 minutes, then 1 g over 8 hours)."
+    },
+    {
+     "topic": "Sepsis / Corticosteroids in septic shock",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Methylprednisolone reversed septic shock about as fast as hydrocortisone during the 2023 shortage",
+     "title": "Time to Shock Reversal with Hydrocortisone Versus Methylprednisolone in Patients with Septic Shock: A Retrospective Cohort Study.",
+     "journal": "Ann Pharmacother",
+     "pub_date": "Dec 2026",
+     "population": "131 medical ICU adults with septic shock (82 hydrocortisone, 49 methylprednisolone; median SOFA 9), UT Southwestern Medical Center, Dallas",
+     "pmid": "43155422",
+     "summary": "Patients were on a median 0.21 mcg/kg/min norepinephrine equivalent when steroids started. Median time to shock reversal was 71 hours with hydrocortisone vs 61 hours with methylprednisolone (P = 0.64), and mortality, ICU and hospital stay and shock recurrence didn't differ. Starting a steroid within 12 hours of shock onset went with faster reversal (51.5 vs 72.5 hours), as did starting it after vasopressin rather than before (62.3 vs 85.8 hours). The study is small, single-center and not randomized.",
+     "why": "Hydrocortisone 50 mg IV every 6 hours stays the default, but if it's short, methylprednisolone at an equivalent dose (about 40 mg/day, with little mineralocorticoid effect) looks like a workable substitute. The more actionable point for boarding patients is timing: start steroids once norepinephrine reaches about 0.25 mcg/kg/min for 4 hours or more rather than letting the decision drift to the ICU."
+    },
+    {
+     "topic": "Toxicology / GHB poisoning",
+     "study_type": "Multicenter ED cohort",
+     "takeaway": "Higher GHB blood levels predicted intubation and deep coma, but other effects plateaued, so levels can't guide airway decisions",
+     "title": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "1,816 patients with quantified blood GHB levels, 18 EDs in Victoria, Australia, Nov 2021–Jun 2026",
+     "pmid": "43158614",
+     "summary": "Median blood GHB was 130 mg/L (range 5–1,800). Intubation and severe CNS depression rose steeply above about 150–200 mg/L, while slow breathing and hypoxemia rose earlier and plateaued by about 250–300 mg/L; hypotension appeared mainly at high levels and hypothermia rose and then fell. Compared with the lowest quartile, the highest had about 6 times the odds of intubation (aOR 6.27, 95% CI 4.50–8.72) and 5 times the odds of severe CNS depression, after adjusting for opioid, benzodiazepine and methamphetamine co-detection.",
+     "why": "GHB has no antidote, and patients often wake abruptly within a few hours. Most do well with positioning, oxygen and close observation; decide on intubation from airway protection, ventilation and aspiration risk, and remember that co-ingested alcohol, benzodiazepines or opioids deepen respiratory depression. Expect withdrawal (sometimes severe) in daily users."
+    },
+    {
+     "topic": "Agitation / Drug-related behavioral disturbance",
+     "study_type": "Multicenter registry cohort",
+     "takeaway": "One in five ED drug-toxicity visits needed restraint or sedation, mostly with methamphetamine, often with two or more sedatives",
+     "title": "Physical Restraint, Parenteral Sedation and Clinical Outcomes in Acute Behavioural Disturbance Associated With Illicit Drug Toxicity: A Multicentre Emergency Department Cohort Study.",
+     "journal": "Emerg Med Australas",
+     "pub_date": "Dec 2026",
+     "population": "4,786 ED presentations with suspected illicit drug toxicity, Emerging Drugs Network of Australia–Victoria registry, Sep 2020–Dec 2025",
+     "pmid": "43156209",
+     "summary": "Restraint or parenteral sedation was used in 22% (1,035): restraint alone in 204, sedation alone in 521 and both in 310. Methamphetamine was detected slightly more often with intervention (73% vs 69%; OR 1.26), though blood levels were similar, while sedative drugs were more common in patients who didn't need it. Sedated patients typically received two agents, and rhabdomyolysis (6% vs 3%; OR 1.81) and longer ED and hospital stays were more common with intervention.",
+     "why": "Stacking several partial sedative doses prolongs restraint and raises the risk of oversedation. ED pharmacists can help standardize an adequate first dose (for example, IM droperidol 5–10 mg or midazolam 5–10 mg, or ketamine 4–5 mg/kg IM for severe agitation) and prompt CK, temperature checks and IV fluids, since stimulant-driven agitation plus restraint is a setup for rhabdomyolysis."
+    },
+    {
+     "topic": "Stroke / Intra-arterial lytics",
+     "study_type": "RCT prespecified secondary analysis (ANGEL-TNK)",
+     "takeaway": "Intra-arterial tenecteplase after thrombectomy improved recovery in moderate strokes but not clearly in the most severe",
+     "title": "Impact of Baseline Clinical Severity on Outcomes of Intra-Arterial Tenecteplase After Successful Endovascular Therapy: A Secondary Analysis of the ANGEL-TNK Trial.",
+     "journal": "J Am Heart Assoc",
+     "pub_date": "Dec 2026",
+     "population": "255 patients with anterior-circulation large-vessel occlusion and successful reperfusion 4.5–24 hours after onset, ANGEL-TNK trial, China",
+     "pmid": "43158146",
+     "summary": "Patients were randomized to IA tenecteplase or standard medical care after successful thrombectomy. With baseline NIHSS under 16, excellent 90-day outcome (mRS 0–1) occurred in 53.5% vs 36.5% (RR 1.48, 95% CI 1.06–2.07); with NIHSS 16 or more it was 23.6% vs 16.7% and not significant. The interaction test wasn't significant (P = 0.79), so the difference between subgroups may be chance, and safety outcomes were similar in both.",
+     "why": "Pairs with yesterday's IA alteplase meta-analysis: adjunctive IA lytics after thrombectomy are gaining evidence but aren't standard yet. Pharmacists verifying IA doses should account for any IV tenecteplase (0.25 mg/kg, max 25 mg) or alteplase already given in the ED, and protocols may end up targeting moderate rather than the most severe strokes."
+    },
+    {
+     "topic": "Toxicology / Overdose in older adults",
+     "study_type": "Population trend analysis (CDC WONDER)",
+     "takeaway": "Overdose deaths in adults 65 and older rose about 7-fold since 2013, with stimulants now involved in nearly two-thirds",
+     "title": "Opioid- and Stimulant-Involved Overdose Mortality Among US Adults Aged 65 Years or Older, 2013-2024.",
+     "journal": "J Am Geriatr Soc",
+     "pub_date": "Dec 2026",
+     "population": "43,391 opioid- or stimulant-involved overdose deaths in US adults aged 65 or older, CDC WONDER mortality data, 2013–2024",
+     "pmid": "43161086",
+     "summary": "Annual deaths climbed from 1,059 in 2013 to 7,290 in 2023 before dipping to 6,829 in 2024 (age-adjusted 2.27, 11.29 and 10.32 per 100,000). Stimulant involvement rose from 21% to 63% of deaths, and opioid-stimulant co-involvement from 5% to 26%. Most deaths were in adults aged 65–74, and non-Hispanic Black men had the steepest rise and the highest rates in every category.",
+     "why": "Older ED patients are rarely asked about drug use, yet they increasingly present with stimulant and opioid toxicity layered on cardiac disease and polypharmacy. Ask regardless of age, offer naloxone at discharge, and consider cocaine or methamphetamine in an older patient with chest pain, stroke symptoms or agitation."
+    },
+    {
+     "topic": "Infectious disease / Cholera prophylaxis",
+     "study_type": "RCT (double-blind, household-randomized)",
+     "takeaway": "One dose of azithromycin cut cholera infection in child household contacts by about 60% without lasting resistance",
+     "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
+     "journal": "N Engl J Med",
+     "pub_date": "Dec 2026",
+     "population": "627 children aged 1–15 in 402 households of patients with confirmed cholera, Bangladesh",
+     "pmid": "43159668",
+     "summary": "Households were randomized to a single dose of azithromycin or placebo for the children. Culture-confirmed V. cholerae infection within 7 days occurred in 8.6% vs 21.4% (HR 0.41, 95% CI 0.25–0.68), and in children who were culture-negative at baseline, 0.4% vs 11.0%. No azithromycin-resistant cholera emerged; stool macrolide-resistance genes rose at day 4 but didn't differ from placebo by 6 months, and no treatment-related serious adverse events occurred.",
+     "why": "Cholera is uncommon in US EDs but appears in returning travelers and outbreak settings, and azithromycin is already the preferred treatment for children and pregnant patients. The broader stewardship takeaway is that a single targeted prophylactic dose worked without a lasting shift in resistance genes."
+    },
+    {
+     "topic": "Cardiology / Statins",
+     "study_type": "RCT long-term follow-up (WOSCOPS)",
+     "takeaway": "Five years of pravastatin in midlife men still cut cardiovascular deaths by 16% nearly 30 years later",
+     "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+     "journal": "JAMA",
+     "pub_date": "Dec 2026",
+     "population": "6,595 Scottish men aged 45–64 with high LDL-C and no prior MI, randomized 1989–1991 and followed up to 30 years through health record linkage",
+     "pmid": "43159101",
+     "summary": "Men got pravastatin 40 mg daily or placebo for a mean of 4.9 years, and by 20 years about 77% in both groups were taking statins anyway. At a median of 25.9 years, the original pravastatin group still had fewer MI hospitalizations (rate ratio 0.80, 95% CI 0.70–0.93) and lower cardiovascular mortality (17.6% vs 20.5%; rate ratio 0.84). All-cause mortality wasn't significantly lower (HR 0.95), though mean survival was about 5 months longer, and noncardiovascular hospitalizations and deaths didn't increase.",
+     "why": "Early LDL lowering pays off for decades, which argues against stopping statins casually. When an ED patient says they quit a statin over side effects, it's worth flagging for follow-up; many complaints resolve with a different agent, lower dose or alternate-day dosing."
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "window": "Dec 8, 2026",
    "note": "A light Tuesday window with no ED drug RCTs and nothing pharmacotherapy-related from the core EM or pharmacy journals, so this issue leans on secondary analyses and reviews. The EM items are a TRACE-III analysis of late-window tenecteplase timing, a tenecteplase vs alteplase cohort, a meta-analysis of intra-arterial alteplase after thrombectomy, an ED validation of the Opioid Risk Tool and a procalcitonin meta-analysis for viral respiratory infections. An esketamine meta-analysis, a perioperative methadone safety series and an omadacycline vs moxifloxacin CAP cohort round out 8 picks.",
@@ -1137,114 +1245,6 @@
      "pmid": "43105016",
      "summary": "HPLC showed the suspension kept 90–110% of its labeled strength for 3 weeks refrigerated and 4 weeks at room temperature. Compared with tablets crushed in water, it had better physical stability (zeta potential −21 vs −8 mV; sedimentation volume 0.99 vs 0.26), a shear-thinning flow suited to tube delivery, and more than 98% drug recovery through standard feeding tubes with no occlusion. Bioavailability in patients wasn't tested.",
      "why": "Nimodipine 60 mg every 4 hours for 21 days is standard after aneurysmal SAH, and intubated or dysphagic patients often can't take capsules. Never draw capsule contents into an IV syringe (IV injection has caused deaths); an oral suspension like this, or the commercial oral solution, gives a safer enteral option."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "window": "Nov 27, 2026",
-   "note": "A thin post-Thanksgiving window with no ED drug RCTs and almost nothing from the core EM or pharmacy journals, so this issue runs 8 picks led by observational work. The EM items are an Ontario survey of hyaluronidase stocking, an OPTPRESS septic shock secondary analysis, a pediatric anaphylaxis epinephrine series, a snakebite coagulopathy cohort and a case against routine benzonatate. A COMBINE-AF patient-level meta-analysis, a factor XIa inhibitor meta-analysis and a psychiatric ADR study round it out.",
-   "bottom_line": [
-    "Only about 20% of Ontario hospitals stocked hyaluronidase on site, even though filler-induced vascular occlusion (skin necrosis, sudden vision loss) needs it within minutes. Check whether your ED can get it fast, or has a defined route to a site that can.",
-    "In 57,600 AF trial patients, DOACs beat warfarin for stroke and major bleeding whether or not aspirin was added, but aspirin on top raised both stroke and bleeding hazards. Ask why any anticoagulated patient is also on aspirin, and deprescribe when there's no clear indication.",
-    "Benzonatate has weak evidence for acute cough and real harms, including fast, fatal overdose in young children. Leave it off reflexive ED cough discharges, and if prescribed, counsel on locked storage."
-   ],
-   "articles": [
-    {
-     "topic": "ED preparedness / Antidote stocking",
-     "study_type": "Cross-sectional survey",
-     "takeaway": "Only 1 in 5 Ontario hospitals stocked hyaluronidase for filler-related vascular occlusion emergencies",
-     "title": "Provincial Assessment of Hyaluronidase Availability in Ontario Emergency Departments for the Treatment of Hyaluronic Acid Filler-Induced Vascular Occlusion.",
-     "journal": "J Otolaryngol Head Neck Surg",
-     "pub_date": "2026",
-     "population": "197 of 205 Ontario public hospitals and affiliated sites (126 with an ED), phone survey of pharmacy or administrative staff, Mar–Jul 2025",
-     "pmid": "43101996",
-     "summary": "Investigators asked each hospital whether hyaluronidase was on formulary and how many vials were on hand. Just 40 of 197 sites (20%) had it on site, most with only 1–5 vials; 8 relied on a partner hospital and 4 couldn't say how much they held. The study measured availability only, not patient outcomes or time to treatment.",
-     "why": "Cosmetic filler complications are rising and patients go to the nearest ED, where hyaluronidase may be the only treatment that can reverse an occlusion. ED pharmacists can review stocking (or a rapid-transfer pathway), keep a dosing reference with the antidote list and flag visual symptoms as an ophthalmology emergency."
-    },
-    {
-     "topic": "Shock / Vasopressor response",
-     "study_type": "RCT post hoc analysis (OPTPRESS)",
-     "takeaway": "Slow time to MAP target in older septic shock patients predicted death mainly when lactate was high",
-     "title": "Effect modification by baseline lactate in the association between time to assigned mean arterial pressure target and outcomes in older patients with septic shock: a post hoc analysis of the OPTPRESS trial.",
-     "journal": "J Anesth Analg Crit Care",
-     "pub_date": "Sep 2026",
-     "population": "472 older adults with septic shock from the OPTPRESS trial of MAP targets, multicenter in Japan",
-     "pmid": "43099683",
-     "summary": "The authors measured how long it took each patient to first reach their randomized MAP target and tested whether baseline lactate changed how that time related to outcomes. The interaction was significant: patients with high lactate and a slow time to target had higher 90-day and 28-day mortality and fewer ventilator-free and dialysis-free days than those with low lactate and a fast response. A slow response with low lactate carried no excess risk. Results held after adjusting for pre-randomization norepinephrine dose, but the analysis is hypothesis-generating.",
-     "why": "A patient who stays below MAP target despite climbing norepinephrine and has a high lactate is the one to escalate early. ED pharmacists can prompt timely vasopressin, hydrocortisone and a reassessment of source and fluids instead of waiting at the same norepinephrine dose."
-    },
-    {
-     "topic": "Anaphylaxis / Pediatrics",
-     "study_type": "Retrospective cross-sectional",
-     "takeaway": "IM epinephrine was given first-line in 79% of pediatric anaphylaxis cases, with no adverse reactions in 171 children",
-     "title": "Clinical characteristics and adrenaline use in anaphylaxis in children: a cross-sectional study.",
-     "journal": "BMC Pediatr",
-     "pub_date": "Sep 2026",
-     "population": "115 children with anaphylaxis plus 70 given IM epinephrine for non-anaphylaxis reasons, 1 children's hospital in Hangzhou, China, 2021–2024",
-     "pmid": "43099485",
-     "summary": "Foods (45%) and drugs (30%) were the main triggers, and nearly all children had skin and respiratory involvement. IM epinephrine was given to 88% of anaphylaxis patients and as first-line treatment in 79%, so about 1 in 5 got something else first. No adverse reactions were recorded after IM epinephrine in either the anaphylaxis group or the 70 children who received it without anaphylaxis. The authors highlight both delayed use in true anaphylaxis and overuse as prophylaxis.",
-     "why": "Supports giving IM epinephrine (0.01 mg/kg of 1 mg/mL, max 0.3 mg in children, into the thigh) without hesitation when anaphylaxis is suspected; antihistamines and steroids shouldn't come first. Pharmacists can keep weight-based dosing visible and prescribe two auto-injectors at discharge."
-    },
-    {
-     "topic": "Toxicology / Envenomation",
-     "study_type": "Multicenter retrospective cohort",
-     "takeaway": "Each hour of delay after a hemotoxic snakebite raised the odds of consumptive coagulopathy by about 5%",
-     "title": "Risk factors for venom-induced consumption coagulopathy after snakebite in Yunnan, China: a multicenter retrospective study.",
-     "journal": "Front Toxicol",
-     "pub_date": "2026",
-     "population": "801 patients bitten by predominantly hemotoxic snakes and seen within 24 hours, 21 hospitals in Yunnan, China (Yunnan Snakebite Injury Database)",
-     "pmid": "43101564",
-     "summary": "VICC on admission (INR over 1.2 plus low fibrinogen or very high D-dimer, before treatment) was present in 14%. Ovophis bites carried much higher odds than Trimeresurus bites (aOR 7.65), and each extra hour from bite to hospital raised the odds by 5% (aOR 1.05). Some first-aid practices also showed associations, but the authors warn these may be confounded.",
-     "why": "The species are Asian, but the lesson carries over to US pit viper bites: coagulopathy develops with time, so get patients in fast, check INR, fibrinogen and platelets on arrival and repeat them, and have antivenom (CroFab or Anavip) dosing worked out early. Avoid tourniquets and other unproven first aid."
-    },
-    {
-     "topic": "Medication safety / Antitussives",
-     "study_type": "Clinical review (Things We Do for No Reason)",
-     "takeaway": "Benzonatate has little evidence for acute cough and real risks, including fatal overdose",
-     "title": "Things We Do for No Reason™: Routine use of benzonatate for acute cough suppression.",
-     "journal": "J Hosp Med",
-     "pub_date": "Nov 2026",
-     "population": "Review of efficacy and safety evidence for benzonatate in hospitalized and acute-care adults",
-     "pmid": "43100119",
-     "summary": "The authors find no modern RCTs showing that benzonatate meaningfully improves patient-centered cough outcomes. In contrast, published reports describe hypersensitivity reactions, neuropsychiatric effects and rare but potentially fatal overdoses. They argue that its low cost and non-opioid image don't justify routine use.",
-     "why": "Benzonatate is a common ED cough discharge, yet overdose can cause seizures, dysrhythmias and cardiac arrest within an hour, and young children are especially at risk from swallowing or chewing capsules. Pharmacists can steer toward honey (over age 1), time and treating the cause, and counsel on child-safe storage when it's prescribed."
-    },
-    {
-     "topic": "Anticoagulation / AF plus antiplatelets",
-     "study_type": "Individual-patient meta-analysis (4 RCTs)",
-     "takeaway": "DOACs beat warfarin with or without aspirin in AF, but adding aspirin raised both stroke and bleeding",
-     "title": "Direct Oral Anticoagulants Versus Warfarin According to Antiplatelet Therapy Use in Atrial Fibrillation: A Patient-Level Meta-Analysis of 4 Randomized Trials From COMBINE-AF.",
-     "journal": "J Am Heart Assoc",
-     "pub_date": "Nov 2026",
-     "population": "57,598 patients with AF from the 4 pivotal DOAC vs warfarin trials; 34% on baseline antiplatelet therapy (over 90% aspirin alone)",
-     "pmid": "43102007",
-     "summary": "Patients on antiplatelet therapy had higher adjusted hazards of stroke or systemic embolism (HR 1.17) and major bleeding (HR 1.38) regardless of treatment arm. DOACs reduced stroke or embolism (HR 0.85 without and 0.77 with antiplatelets) and major bleeding (HR 0.85 and 0.88) to a similar degree in both groups, along with consistent cuts in fatal and intracranial bleeding. GI bleeding was higher with DOACs, especially in older patients also on antiplatelets.",
-     "why": "Supports a DOAC over warfarin for AF whether or not the patient needs an antiplatelet. When an anticoagulated patient comes to the ED with a GI bleed, check for aspirin with no clear indication (such as remote stable CAD) and flag it for deprescribing at discharge."
-    },
-    {
-     "topic": "Stroke prevention / Factor XIa inhibitors",
-     "study_type": "Systematic review & meta-analysis (5 RCTs)",
-     "takeaway": "Factor XIa inhibitors cut strokes by about 23% without a significant rise in major bleeding",
-     "title": "Factor XIa Inhibitors and Stroke Prevention: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Including the Phase 3 OCEANIC-STROKE Trial.",
-     "journal": "Brain Behav",
-     "pub_date": "Dec 2026",
-     "population": "5 RCTs, 18,857 participants, including the phase 3 OCEANIC-STROKE trial of asundexian",
-     "pmid": "43102870",
-     "summary": "Pooled across trials, factor XIa inhibitors reduced any stroke (RR 0.77, 95% CI 0.68–0.87). Major bleeding wasn't significantly higher (RR 1.10, 95% CI 0.89–1.37), and major cardiovascular events and mortality trended lower. The abstract gives few details on the comparators or which agents and indications were pooled.",
-     "why": "Asundexian and milvexian are heading toward use for secondary stroke prevention on top of antiplatelets. Note that asundexian was less effective than apixaban in AF (OCEANIC-AF), so these aren't a DOAC swap, and ED pharmacists should prepare for reversal questions since no specific antidote exists yet."
-    },
-    {
-     "topic": "Medication safety / Psychotropics",
-     "study_type": "Prospective cohort",
-     "takeaway": "Over a third of psychiatric inpatient transfers to a general hospital were drug reactions, and most were preventable",
-     "title": "Adverse Drug Reaction Requiring Transfer of Psychiatric Inpatients to a General Hospital: The IATROPSY Study.",
-     "journal": "Drug Saf",
-     "pub_date": "Nov 2026",
-     "population": "114 transfers from 2,782 psychiatric hospital stays to a general hospital, France, Feb–Jul 2024",
-     "pmid": "43102539",
-     "summary": "A drug safety specialist reviewed every transfer, and 43 (38%) were linked to adverse drug reactions. Neurological effects (confusion, altered consciousness, sedation, seizures) and falls were the most common, and antipsychotics (63%) and anxiolytics or hypnotics (35%) were the main culprits. Two independent reviewers judged 58% preventable or potentially preventable, mostly due to doses above the approved label.",
-     "why": "Psychiatric patients sent to the ED for confusion, oversedation, falls or seizures often have a drug cause. Review recent antipsychotic and benzodiazepine dose escalations, check for anticholinergic burden, QTc and sodium, and consider NMS or serotonin toxicity before attributing symptoms to the psychiatric illness."
     }
    ]
   }
