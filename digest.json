@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-11",
+   "window": "Dec 10, 2026",
+   "note": "A thin Thursday window with no ED drug RCTs and only one item from the core EM journals (an AJEM scoping review of IV buprenorphine for acute pain). The lead is a 38-trial meta-analysis favoring lower blood pressure targets in critically ill patients; the other EM items are a German cohort on sedation and analgesia after ROSC, a 26,000-patient international ICH care bundle registry, an antibiotic-exposure study in sterile necrotizing pancreatitis and a phenytoin liver injury series from status epilepticus. A phenobarbital–antiretroviral interaction review and an early dapagliflozin RCT in acute heart failure round out 8 picks.",
+   "bottom_line": [
+    "Across 38 RCTs and about 23,000 patients, lower blood pressure targets cut mortality in critically ill patients (10.6% vs 11.6%; OR 0.88) with no heterogeneity. For boarding shock patients, titrate norepinephrine to a MAP of about 65 and resist creeping higher without a specific reason such as chronic hypertension with AKI.",
+    "Delivering at least 4 of 7 basic ICH care steps (IV antihypertensive, SBP under 140 within 6 hours, anticoagulant reversal when indicated, and others) was linked to about 40% lower in-hospital mortality, yet only a quarter of 26,357 patients got it. Have nicardipine or clevidipine and 4F-PCC or andexanet ready before the CT read.",
+    "In 14,826 matched patients with sterile necrotizing pancreatitis, early antibiotics went with double the 30-day mortality (5.4% vs 2.5%), likely partly from sicker patients getting them. Prophylactic antibiotics still aren't indicated; reserve them for documented infection or suspected infected necrosis."
+   ],
+   "articles": [
+    {
+     "topic": "Shock / Blood pressure targets",
+     "study_type": "Systematic review & meta-analysis (38 RCTs)",
+     "takeaway": "Lower blood pressure targets cut mortality in critically ill patients, with no effect in surgical patients",
+     "title": "Low versus high blood pressure targets in critically ill and surgical patients: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Anaesth Crit Care Pain Med",
+     "pub_date": "Dec 2026",
+     "population": "38 RCTs, 23,172 critically ill or perioperative adults (33 trials and 22,882 patients in the mortality analysis), searched through Jun 2026",
+     "pmid": "43166676",
+     "summary": "This update pooled trials that randomized patients to lower vs higher arterial pressure targets. All-cause mortality was 10.6% with lower targets vs 11.6% with higher (OR 0.88, 95% CI 0.80–0.97; I² = 0%), and the benefit came from critically ill patients, while perioperative mortality didn't change. A Bayesian analysis gave a 98% probability of benefit, and trial sequential analysis judged the evidence sufficient. The abstract doesn't break out secondary outcomes such as AKI or MI.",
+     "why": "Supports a MAP target of about 65 mm Hg for most septic and vasodilatory shock patients boarding in the ED, rather than titrating norepinephrine to 75–80 'to be safe'. Lower pressor exposure also means fewer arrhythmias and less digital or gut ischemia, and pharmacists can write the target into vasopressor order sets so it doesn't drift."
+    },
+    {
+     "topic": "Resuscitation / Post-arrest sedation",
+     "study_type": "Retrospective multicenter cohort (propensity-weighted)",
+     "takeaway": "Giving sedation, analgesia or paralysis after ROSC was linked to more patients reaching hospital alive and fewer re-arrests",
+     "title": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
+     "journal": "Anaesth Crit Care Pain Med",
+     "pub_date": "Dec 2026",
+     "population": "750 unconscious adults with ROSC after nontraumatic OHCA (655 in complete-case analysis), EMS area covering about 1.08 million people plus German Resuscitation Registry, 2022–2024",
+     "pmid": "43166672",
+     "summary": "Post-arrest anesthesia, meaning any analgesic, hypnotic or neuromuscular blocker after ROSC, was given to 69% of patients. After overlap-weighted propensity adjustment, it was associated with higher odds of arriving at hospital with a pulse (OR 4.30, 95% CI 2.34–7.90) and lower odds of re-arrest (OR 0.35, 95% CI 0.21–0.59). Clinicians likely chose to sedate patients who already looked more stable, so the design can't show cause and effect, only that sedation didn't appear to cause early harm.",
+     "why": "Fear of hypotension often leaves post-ROSC patients under-sedated while they buck the ventilator or shiver. In the ED, it's reasonable to start analgesia-first sedation (fentanyl, then low-dose propofol or ketamine) once a pressor is running, and keep a paralytic available for shivering or dyssynchrony, while titrating to MAP 65 or more."
+    },
+    {
+     "topic": "Neuro emergencies / ICH care bundle",
+     "study_type": "International registry cohort (RES-Q)",
+     "takeaway": "Getting at least 4 of 7 basic ICH care steps was linked to about 40% lower in-hospital mortality, but only a quarter of patients got it",
+     "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis.",
+     "journal": "Stroke",
+     "pub_date": "Dec 2026",
+     "population": "26,357 patients with spontaneous ICH admitted to hospitals in 65 countries (16% high-income, 48% upper-middle, 37% low or lower-middle income), Sep 2024–Jul 2025",
+     "pmid": "43164085",
+     "summary": "The bundle counted 7 steps: day-1 stroke unit or ICU admission, IV antihypertensives, SBP under 140 within 6 hours, CT within 30 minutes, dysphagia screening, neurosurgery when indicated and anticoagulant reversal when indicated. Only 25.4% received at least 4. Bundle receipt was associated with lower in-hospital death (OR 0.61, 95% CI 0.46–0.80) but not with better function at discharge (mRS 0–2, OR 1.01), and the link held across income groups. Adjustment for stroke severity and hematoma features can't remove all confounding.",
+     "why": "Three of the seven steps are drug tasks the ED owns. Pharmacists can have nicardipine (5 mg/h, up 2.5 mg/h every 5–15 minutes) or clevidipine ready to reach SBP under 140 without overshooting, and prepare 4F-PCC with IV vitamin K for warfarin or 4F-PCC or andexanet for factor Xa inhibitors as soon as the bleed is confirmed."
+    },
+    {
+     "topic": "Acute pain / IV buprenorphine",
+     "study_type": "Scoping review (19 studies)",
+     "takeaway": "IV or IM buprenorphine relieved acute pain about as well as other analgesics, but ED data and standard dosing are scarce",
+     "title": "Parenteral buprenorphine for acute pain: A scoping review.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "19 studies (12 RCTs, 7 observational) of adults given parenteral buprenorphine for acute pain, mostly perioperative (13), with 2 ED and 1 ICU study",
+     "pmid": "43166009",
+     "summary": "Pain relief with parenteral buprenorphine was similar to opioid and non-opioid comparators, while regional or neuraxial techniques often beat it in the early postoperative period. Nausea was common but no worse than with comparators. One ICU cohort found less respiratory depression and oversedation than with full agonists. Doses varied widely across studies, and the review didn't pool results.",
+     "why": "Buprenorphine's ceiling on respiratory depression makes it attractive for older or opioid-sensitive ED patients and for patients already on buprenorphine for OUD, where it can treat pain without stopping maintenance. Until ED dose-finding trials exist, protocols usually use small IV doses (about 0.15–0.3 mg) and keep higher-dose naloxone available, since buprenorphine binds tightly and reverses less easily."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Necrotizing pancreatitis",
+     "study_type": "Propensity-matched cohort (TriNetX)",
+     "takeaway": "Early antibiotics in sterile necrotizing pancreatitis were linked to double the 30-day mortality and more complications",
+     "title": "Early Antibiotic Exposure in Necrotizing Pancreatitis Is Associated With Higher Mortality and Complication Rates.",
+     "journal": "Crit Care Explor",
+     "pub_date": "Dec 2026",
+     "population": "14,826 adults (7,413 matched pairs) with a first diagnosis of sterile necrotizing pancreatitis, 162 US healthcare organizations in the TriNetX network",
+     "pmid": "43163999",
+     "summary": "Patients were grouped by whether they got antibiotics from 2 days before to 2 days after diagnosis, excluding recent prior antibiotic use. Thirty-day mortality was 5.4% with antibiotics vs 2.5% without (risk difference 2.9 points, 95% CI 2.3–3.6), and bacteremia, sepsis, vasopressor need, new dialysis, debridement and pseudocysts were all more common. Matching used demographics and comorbidities only, so sicker patients probably got antibiotics more often; the authors call for further study rather than claiming harm.",
+     "why": "Guidelines already advise against prophylactic antibiotics in acute pancreatitis, but ED patients with SIRS, fever and a high WBC often get piperacillin-tazobactam or a carbapenem anyway. Fluids, analgesia and early feeding come first; antibiotics belong to documented infection (cholangitis, bacteremia) or suspected infected necrosis, ideally after cultures."
+    },
+    {
+     "topic": "Neuro emergencies / Status epilepticus",
+     "study_type": "Retrospective cohort (neuro-ICU)",
+     "takeaway": "Phenytoin was stopped for liver injury in most neuro-ICU status patients, and switching to levetiracetam or lacosamide was safe",
+     "title": "Phenytoin Related Hepatotoxicity in Neurocritical Care: Comparative RUCAM-DILIN Assessment and Replacement Strategies.",
+     "journal": "Clin Neuropharmacol",
+     "pub_date": "Sep 2026",
+     "population": "37 adults given IV phenytoin for status epilepticus (of 60 reviewed), 1 neurocritical care unit",
+     "pmid": "43166495",
+     "summary": "Phenytoin was stopped in 31 of 37 patients (84%), 30 for liver injury, which was mostly cholestatic or mixed. Formal criteria confirmed drug-induced liver injury in 24% (DILIN) to 65% (RUCAM), and RUCAM matched clinicians' decisions moderately well (κ 0.47). Concurrent propofol (OR about 8–10) and other drugs with known liver risk (OR about 3) were linked to liver injury. Seizure control didn't worsen after switching to lacosamide or levetiracetam. The sample is small and single-center.",
+     "why": "Adds to the reasons to prefer levetiracetam (60 mg/kg IV, max 4,500 mg) or valproate over fosphenytoin as second-line therapy in status, especially in patients likely to need a propofol infusion. If phenytoin or fosphenytoin is used, check baseline LFTs and a free or albumin-corrected level, and watch for hypotension and arrhythmias during the load."
+    },
+    {
+     "topic": "Drug interactions / Phenobarbital and HIV therapy",
+     "study_type": "Retrospective case series",
+     "takeaway": "Short phenobarbital courses for alcohol withdrawal didn't undo HIV viral suppression in most patients on oral or injectable ART",
+     "title": "Clinical implications of inpatient phenobarbital administration in people with HIV on ART.",
+     "journal": "Br J Clin Pharmacol",
+     "pub_date": "Dec 2026",
+     "population": "23 hospitalized people with HIV treated with phenobarbital for alcohol withdrawal (18 on oral ART, 5 on long-acting cabotegravir/rilpivirine), 1 US center, Jul 2022–Jul 2024",
+     "pmid": "43166921",
+     "summary": "Phenobarbital was given over hours to a day, and viral loads were rechecked a median of 4.5 weeks later. Of 11 patients suppressed at baseline, 9 stayed suppressed and 2 had brief blips under 50 copies/mL before resuppressing. Of 5 with low-level viremia, 2 became suppressed, and 5 of 7 unsuppressed patients dropped 1–2 logs after restarting ART. A third of patients had uncontrolled HIV on admission, and the series is too small to rule out an effect with long-acting injectables.",
+     "why": "Phenobarbital induces CYP3A4 and UGT1A1, which clear rilpivirine, cabotegravir, bictegravir, dolutegravir and boosted regimens, so the interaction is real on paper. These data suggest a single-day ED loading regimen (often about 10 mg/kg IV over 30 minutes) is acceptable, but avoid multi-day courses where possible, confirm the patient's ART and timing of their next injection, and flag them for a follow-up viral load."
+    },
+    {
+     "topic": "Cardiology / Acute heart failure",
+     "study_type": "RCT (open-label, blinded imaging)",
+     "takeaway": "Starting dapagliflozin within a day of an acute heart failure admission cleared more lung congestion by discharge",
+     "title": "Lung ultrasound-defined pulmonary decongestion with early dapagliflozin in acute heart failure: A randomized trial.",
+     "journal": "Eur J Pharmacol",
+     "pub_date": "Dec 2026",
+     "population": "100 adults admitted with acute heart failure on IV loop diuretics (86 with discharge ultrasound), 1 center",
+     "pmid": "43166580",
+     "summary": "Patients got dapagliflozin 10 mg daily plus standard care or standard care alone, started within 24 hours. Median discharge B-line count on 8-zone lung ultrasound was 4 vs 9 (shift −3, 95% CI −5 to −1), and complete decongestion (under 5 B-lines) was reached in 51% vs 17% (RR 2.99). Results held after adjusting for baseline B-lines, ejection fraction, kidney disease and NT-proBNP, though weight loss wasn't greater. Discharge timing varied and 14% lacked discharge scans.",
+     "why": "SGLT2 inhibitors are being started earlier in heart failure admissions, sometimes while patients are still boarding. Starting dapagliflozin or empagliflozin 10 mg daily alongside IV loop diuretics is reasonable once the patient is eating and euvolemia isn't threatened; check ketones in anyone vomiting or fasting, and avoid it with an eGFR under about 20–25."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "window": "Dec 9, 2026",
    "note": "A stronger Wednesday window with one major ED drug RCT: a double-blind trial of empiric 4F-PCC in bleeding trauma patients that showed harm. The other EM items are an Annals of Pharmacotherapy hydrocortisone vs methylprednisolone septic shock cohort, a large Australian GHB concentration-response study, a registry study of restraint and sedation in drug-related agitation, an ANGEL-TNK subgroup analysis of intra-arterial tenecteplase and a CDC analysis of overdose deaths in adults 65 and older. An NEJM cholera prophylaxis RCT and the 30-year WOSCOPS statin follow-up in JAMA round out 8 picks.",
@@ -1137,114 +1245,6 @@
      "pmid": "43107702",
      "summary": "Core bundle elements are early therapy after yeast is detected, drug choice based on susceptibility and tissue penetration, documenting bloodstream clearance, screening for endophthalmitis and endocarditis, source control (including line removal), appropriate duration and TDM-guided dosing. Pharmacists review charts after the lab flags yeast and coordinate with physicians. Their particular value is catching azole drug interactions, dosing voriconazole by levels and prompting early treatment, especially where ID specialists aren't available.",
      "why": "A ready checklist for candidemia: echinocandin first for most patients, then step down to fluconazole once susceptible and clinically stable, with repeat cultures, an eye exam and 14 days of therapy after the first negative culture. Azole interactions with tacrolimus, warfarin and QT-prolonging drugs are where pharmacist review pays off."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "window": "Nov 28, 2026",
-   "note": "Another thin holiday-weekend window with no ED drug RCTs, so this issue runs 8 picks led by observational work. The EM items are a HEMS cohort on fentanyl during RSI for TBI, a two-center study of reversal in small parafalcine subdural bleeds, a 19-trial network meta-analysis of stroke thrombolytics, an AJEM audit of ED nerve block complications and an AJEM review of sepsis response teams. A vancomycin-during-TTM cohort, a Spanish ICU pharmacist registry and a nimodipine suspension stability study round it out.",
-   "bottom_line": [
-    "In 423 prehospital RSIs for TBI, fentanyl as an induction adjunct was linked to lower in-hospital mortality and fewer post-laryngoscopy BP spikes, but more BP drops. Use it, at reduced doses with a pressor ready, rather than skip it out of hypotension fear.",
-    "Continuous-infusion vancomycin levels ran higher during targeted temperature management (aOR 2.6 for a higher level category; 46% above range vs 31%). Check a level early and adjust down in cooled post-arrest patients.",
-    "Of 603 ED physician-performed nerve blocks, there was one possible LAST case and no infections, bleeds or nerve injuries. Block programs look safe, provided max mg/kg limits and lipid emulsion are in place."
-   ],
-   "articles": [
-    {
-     "topic": "RSI / Traumatic brain injury",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Fentanyl during prehospital RSI for TBI was linked to lower mortality, with fewer BP spikes but more BP drops",
-     "title": "Association between fentanyl use and mortality during prehospital emergency anaesthesia in traumatic brain injury - a retrospective cohort study.",
-     "journal": "Scand J Trauma Resusc Emerg Med",
-     "pub_date": "Sep 2026",
-     "population": "423 TBI patients intubated by 1 helicopter EMS unit (353 given fentanyl, 70 not), 2014–2022",
-     "pmid": "43104539",
-     "summary": "After logistic regression adjustment, fentanyl as an anesthetic adjuvant was associated with lower death before discharge (OR 0.38, 95% CI 0.17–0.82). The share of patients leaving the 130–180 mm Hg SBP zone didn't differ, but fentanyl patients had fewer post-intubation BP rises of 10% or 20% (18% and 9% vs 41% and 27%) and more falls (48% and 33% vs 30% and 19%). The authors note large baseline differences, so treatment selection likely explains part of the effect.",
-     "why": "Blunting the laryngoscopy pressor surge protects against ICP spikes in TBI, but hypotension is just as harmful. ED pharmacists can suggest fentanyl about 1–3 mcg/kg given 3 minutes before induction, reduced induction-agent doses and push-dose phenylephrine or norepinephrine drawn up before the tube goes in."
-    },
-    {
-     "topic": "Anticoagulant reversal / Traumatic SDH",
-     "study_type": "Retrospective cohort (2 trauma centers)",
-     "takeaway": "Reversing anticoagulation didn't change hemostasis in small, isolated parafalcine subdural bleeds in alert patients",
-     "title": "Effect of anticoagulation reversal on hemostasis in traumatic isolated parafalcine subdural hematoma.",
-     "journal": "J Clin Neurosci",
-     "pub_date": "Nov 2026",
-     "population": "53 anticoagulated adults (median age 78, median GCS 15, mean SDH thickness 4.1 mm) with an isolated traumatic parafalcine SDH, 2 US trauma centers, 2016–2024",
-     "pmid": "43103248",
-     "summary": "Thirty-five patients got reversal and 18 didn't. The first repeat head CT showed hemostasis in 91.4% with reversal vs 88.9% without, and no patient needed neurosurgery. Hematoma growth over 35%, rescue reversal and death or hospice each occurred in at most one patient. The sample was far too small to prove that skipping reversal is safe.",
-     "why": "Parafalcine SDHs rarely expand, so this adds to the case for a more selective approach than reflexive 4F-PCC or andexanet in neurologically intact patients with tiny bleeds. Until larger data arrive, ED pharmacists can help the team weigh bleed location, size, GCS and last DOAC dose, and avoid the thrombotic risk and cost of reversal when it adds little."
-    },
-    {
-     "topic": "Stroke / Thrombolytic choice",
-     "study_type": "Network meta-analysis (19 RCTs)",
-     "takeaway": "Tenecteplase and reteplase gave slightly better 90-day recovery than alteplase, without more brain bleeding",
-     "title": "Comparison of intravenous thrombolysis agents for acute ischemic stroke: a systematic review and network meta-analysis.",
-     "journal": "Front Pharmacol",
-     "pub_date": "2026",
-     "population": "19 RCTs, 14,464 patients with acute ischemic stroke treated within 4.5 hours, comparing alteplase, tenecteplase, reteplase, prourokinase, staphylokinase and placebo",
-     "pmid": "43105420",
-     "summary": "Compared with alteplase, reteplase raised the chance of an excellent 90-day outcome (mRS 0–1; RR 1.13, 95% CI 1.06–1.19), and tenecteplase did so modestly (RR 1.04, 95% CI 1.00–1.08). Symptomatic ICH didn't differ among reteplase, tenecteplase and alteplase, while prourokinase had less sICH than tenecteplase (RR 0.23). Mortality and any ICH didn't differ. The network was star-shaped around alteplase with no head-to-head trials among newer agents, and several agents were studied mostly in China.",
-     "why": "Supports the US shift to tenecteplase (0.25 mg/kg single bolus, max 25 mg), which is also simpler and faster to give than an alteplase bolus plus 1-hour infusion. Reteplase and prourokinase aren't used for stroke in the US. Pharmacists should guard against confusing the 0.25 mg/kg stroke dose with the higher weight-tiered MI dose."
-    },
-    {
-     "topic": "Acute pain / Regional anesthesia",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Emergency physician nerve blocks had one possible LAST case in 603 and no infections, bleeds or nerve injuries",
-     "title": "Complication rates of emergency physician-performed regional anesthesia in emergency department and inpatient settings: a retrospective cohort study.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "603 ultrasound-guided nerve blocks by emergency physicians (438 in ED patients, 165 in inpatients), 1 US tertiary center, Aug 2022–Apr 2026",
-     "pmid": "43103895",
-     "summary": "Digital, hematoma, dental, facial and similar minor blocks were excluded. One possible case of local anesthetic systemic toxicity occurred (0.17%), with cardiovascular deterioration about 6 hours after the block and several competing explanations. No infections, clinically significant bleeding or nerve injuries were documented, with an upper 95% confidence limit of 0.61% for each. Follow-up was whatever the chart captured, so delayed problems could be missed.",
-     "why": "Adds safety data for opioid-sparing ED blocks such as fascia iliaca and serratus anterior, including when EPs block admitted patients. Pharmacists can own the guardrails: a max-dose calculator (e.g., bupivacaine 2.5 mg/kg, ropivacaine 3 mg/kg), a LAST kit with 20% lipid emulsion, and alerts for duplicate local anesthetic orders."
-    },
-    {
-     "topic": "Sepsis / Response teams",
-     "study_type": "Systematic review (19 studies)",
-     "takeaway": "ED sepsis response teams sped antibiotics and improved bundle compliance, but mortality effects were inconsistent",
-     "title": "Sepsis response team architecture in the emergency department: A systematic review of process reliability and patient outcomes.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "19 studies of team-based sepsis interventions in adult EDs, 2010–2025",
-     "pmid": "43103198",
-     "summary": "Interventions were grouped into sepsis identification, team activation, task delegation and treatment delivery. Sepsis response teams and nurse-driven protocols were linked to better adherence to lactate, blood culture, antibiotic and fluid bundle items and shorter time to antibiotics, especially where baseline compliance was low. Effects on mortality, ICU admission and length of stay were inconsistent, likely because team makeup, activation criteria and authority varied widely. The synthesis was narrative, with no pooled estimates.",
-     "why": "Faster antibiotics is where a pharmacist on the response team pays off: real-time drug selection based on allergy and culture history, IV push beta-lactams and full loading doses. When building or refreshing a sepsis alert, pharmacists can make medication tasks an explicit delegated role."
-    },
-    {
-     "topic": "Resuscitation / Post-arrest PK",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Continuous-infusion vancomycin levels ran higher during targeted temperature management, with more supratherapeutic levels",
-     "title": "Vancomycin Exposure During Continuous Infusion in Critically Ill Patients Receiving Targeted Temperature Management.",
-     "journal": "Drug Des Devel Ther",
-     "pub_date": "2026",
-     "population": "310 emergency ICU patients on continuous-infusion vancomycin (536 levels, 97 during TTM), 1 Beijing hospital, Jan 2022–Apr 2026",
-     "pmid": "43104851",
-     "summary": "Levels drawn at least 48 hours into therapy were classed as below (under 16.7 mg/L), within or above (over 25 mg/L) a range matching an AUC of 400–600. During TTM, 46% of levels were above range vs 31% outside TTM, and 24% vs 34% were below. TTM was associated with a higher level category (adjusted OR 2.60, 95% CI 1.38–4.88), with similar odds at 33–34 °C and 34–35 °C. The mean difference in concentration (about 1.9 mg/L) wasn't significant, and only about a third of levels were in range in either group.",
-     "why": "Hypothermia slows renal clearance, so the usual vancomycin dose can overshoot in cooled post-arrest patients, many of whom get it for aspiration pneumonia. ED and ICU pharmacists can give the full loading dose, then check a level early (within 24 hours) and reduce the infusion rate, especially as AKI often follows arrest."
-    },
-    {
-     "topic": "Pharmacist-led care / Critical care",
-     "study_type": "Prospective multicenter registry",
-     "takeaway": "ICU pharmacists in 37 Spanish units made 3,256 interventions in 8 weeks, and 94% were accepted",
-     "title": "Pharmaceutical interventions in Spanish intensive care units: Results from the National Multicenter FARMACRITIC registry.",
-     "journal": "Farm Hosp",
-     "pub_date": "Nov 2026",
-     "population": "1,810 critically ill adults in 37 Spanish ICUs, 8-week prospective recording period",
-     "pmid": "43103853",
-     "summary": "Sepsis or septic shock was the leading admission reason (29%). Anti-infectives were involved in 39% of interventions and high-risk medications in 21%, and 58% of interventions were proactive. The most common types were overdosing from the wrong dose or interval (12.8%), therapeutic drug monitoring (10.6%), continuing home therapy at reconciliation (9.3%) and underdosing (8.4%). Physicians accepted 94.2% of recommendations; the study didn't measure patient outcomes.",
-     "why": "Gives a standardized taxonomy and benchmark numbers for documenting pharmacist work, useful for justifying ED or critical care pharmacist positions. The same mix, dose adjustment for organ dysfunction, TDM and reconciliation, describes what ED pharmacists do for boarding ICU patients."
-    },
-    {
-     "topic": "Neuro emergencies / Nimodipine",
-     "study_type": "Compounding stability study",
-     "takeaway": "A compounded nimodipine suspension stayed stable for 3–4 weeks and passed through feeding tubes without clogging",
-     "title": "Development and stability evaluation of extemporaneously compounded nimodipine oral suspension.",
-     "journal": "J Pharm Pharm Sci",
-     "pub_date": "2026",
-     "population": "Laboratory study of nimodipine suspension in 1:1 ORA-Plus/ORA-Sweet stored refrigerated or at room temperature for 28 days",
-     "pmid": "43105016",
-     "summary": "HPLC showed the suspension kept 90–110% of its labeled strength for 3 weeks refrigerated and 4 weeks at room temperature. Compared with tablets crushed in water, it had better physical stability (zeta potential −21 vs −8 mV; sedimentation volume 0.99 vs 0.26), a shear-thinning flow suited to tube delivery, and more than 98% drug recovery through standard feeding tubes with no occlusion. Bioavailability in patients wasn't tested.",
-     "why": "Nimodipine 60 mg every 4 hours for 21 days is standard after aneurysmal SAH, and intubated or dysphagic patients often can't take capsules. Never draw capsule contents into an IV syringe (IV injection has caused deaths); an oral suspension like this, or the commercial oral solution, gives a safer enteral option."
     }
    ]
   }
