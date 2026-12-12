@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-12",
+   "window": "Dec 11, 2026",
+   "note": "A solid Friday window for RSI and sedation. The lead is a 2,535-patient secondary analysis of the RSI trial showing ketamine caused more hypotension than etomidate at every dose. The other EM items are a meta-analysis of peripheral norepinephrine extravasation, an AJEM cohort on post-intubation midazolam, an AEM dose-finding RCT of nebulized fentanyl in older adults, a double-blind RCT of thiamine in DKA and an ED machine-learning model for withholding empiric MRSA coverage. A landiolol tolerance study in the ICU and a JAMA Network Open C. difficile cost analysis round out 8 picks.",
+   "bottom_line": [
+    "In the RSI trial, ketamine caused more SBP drops below 80 (14.6% vs 10.1%) and more cardiovascular collapse (24.1% vs 17.5%) than etomidate, at every induction dose and most in the sickest patients. For shocked or high-shock-index patients, etomidate is the safer default, and a smaller ketamine dose doesn't erase the gap.",
+    "Across 23 studies and nearly 9,000 patients, peripheral norepinephrine caused extravasation in about 3%, all minor, with no necrosis or surgery. Start norepinephrine through a good peripheral IV rather than waiting on a central line, with site checks built into the order.",
+    "Nebulized fentanyl at 2, 3 or 4 mcg/kg all gave clinically meaningful relief within 30 minutes in adults 65 and older with musculoskeletal injuries, with few side effects. For older patients without IV access, 2 mcg/kg nebulized is a reasonable needle-free starting dose."
+   ],
+   "articles": [
+    {
+     "topic": "RSI / Induction agent",
+     "study_type": "RCT secondary analysis (RSI trial)",
+     "takeaway": "Ketamine caused more hypotension and cardiovascular collapse than etomidate at every dose, most in the sickest patients",
+     "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.",
+     "journal": "Am J Respir Crit Care Med",
+     "pub_date": "Dec 2026",
+     "population": "2,535 emergency intubations of critically ill adults (1,268 ketamine, 1,267 etomidate) in the randomized RSI trial, US EDs and ICUs",
+     "pmid": "43167986",
+     "summary": "The parent trial found more cardiovascular collapse (hypotension, new vasopressor or arrest) with ketamine; this analysis asked whether that was real hypotension or just more pressor use. Ketamine led to more SBP below 80 mm Hg (14.6% vs 10.1%), more SBP drops over 30 mm Hg (23.9% vs 14.7%) and more collapse (24.1% vs 17.5%), and the difference held after adjusting for vasopressor use. The gap was similar across induction doses and numerically larger with higher illness severity, heart rate and shock index, and every subgroup favored etomidate.",
+     "why": "Ketamine has long been taught as the 'hemodynamically stable' choice for shocked patients, but catecholamine-depleted patients feel its direct myocardial depression. Etomidate (about 0.3 mg/kg, or 0.15–0.2 mg/kg in the frail) is the better default for hypotensive or high-shock-index RSI, with norepinephrine or push-dose pressors drawn up before induction either way."
+    },
+    {
+     "topic": "Vasopressors / Peripheral norepinephrine",
+     "study_type": "Systematic review & meta-analysis (23 studies)",
+     "takeaway": "Peripheral norepinephrine caused extravasation in about 3% of patients, all minor, with no tissue necrosis",
+     "title": "Peripheral noradrenaline infusions in adult resuscitation: Incidence and severity of extravasation events - A systematic review and meta-analysis.",
+     "journal": "Crit Care Resusc",
+     "pub_date": "Mar 2027",
+     "population": "23 studies, 8,926 adults given norepinephrine through a peripheral IV in resuscitation settings, searched through Feb 2026",
+     "pmid": "43169552",
+     "summary": "The pooled extravasation rate was 3.04% (95% CI 1.89–4.41%), and every event was minor, such as redness, swelling or phlebitis. No study reported norepinephrine-related tissue necrosis, surgery, limb loss or lasting harm. Rates didn't differ by study design, cannula size, average or maximum dose or concentration, though heterogeneity was high (I² 87%).",
+     "why": "Supports starting norepinephrine peripherally in the ED instead of delaying pressors for a central line. Pharmacists can write a peripheral protocol: an 18–20 gauge IV in the forearm or upper arm (not the hand or antecubital fossa), ultrasound confirmation where possible, hourly site checks and phentolamine (5–10 mg diluted, injected subcutaneously around the site) stocked for extravasation."
+    },
+    {
+     "topic": "Sedation / Post-intubation midazolam",
+     "study_type": "Retrospective cohort (single center)",
+     "takeaway": "A third of ED-intubated patients got midazolam after intubation, mostly small boluses, without more early ICU delirium or coma",
+     "title": "Midazolam for post-intubation sedation in the emergency department: A single-center retrospective cohort study.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "3,087 ED encounters with intubation and post-intubation sedation (of 5,785 screened), Barnes-Jewish Hospital ED, St. Louis, Jul 2018–Dec 2024",
+     "pmid": "43171875",
+     "summary": "Midazolam was given after intubation in 32.4% of encounters, usually as IV boluses, at a median total ED dose of 5 mg (IQR 2.5–8.5), and its use fell over the study period. After adjustment, midazolam wasn't linked to delirium or coma in the first 24 hours of ICU care. Seizures and epinephrine given before intubation were associated with choosing midazolam. Doses were low, and longer-term outcomes weren't studied.",
+     "why": "Small rescue boluses don't look like the benzodiazepine infusions tied to delirium in ICU trials, but the PADIS approach still applies: analgesia first (fentanyl), then propofol or ketamine for most patients. Keep midazolam for seizures or when propofol isn't tolerated, and avoid starting a midazolam drip in boarding patients."
+    },
+    {
+     "topic": "Acute pain / Nebulized fentanyl",
+     "study_type": "RCT (triple-blind, 3-dose comparison)",
+     "takeaway": "Nebulized fentanyl at 2, 3 and 4 mcg/kg all cut pain by about 3–4 points in older ED patients, with no dose clearly better",
+     "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
+     "journal": "Acad Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "102 adults aged 65–99 with moderate-to-severe traumatic musculoskeletal pain within 72 hours (34 per group), 1 university hospital ED in Thailand",
+     "pmid": "43170458",
+     "summary": "Pain scores fell by 3.1, 3.3 and 4.2 points at 30 minutes with 2, 3 and 4 mcg/kg (P = 0.08), and every group passed the 3-point threshold for a meaningful change. Only 2 patients (2%) had adverse events and 8 (8%) needed rescue analgesia, with no differences between doses, and everyone was ready for disposition by 2 hours. There was no placebo or IV comparator, and the trial wasn't powered to show differences between doses.",
+     "why": "Older adults are often under-treated for pain, partly because IV access is hard. Nebulized fentanyl starting at 2 mcg/kg (using the IV solution in a standard nebulizer) offers a needle-free option; still monitor sedation and breathing, and pair it with scheduled acetaminophen rather than relying on NSAIDs in this age group."
+    },
+    {
+     "topic": "Endocrine emergencies / DKA",
+     "study_type": "RCT (double-blind, placebo-controlled)",
+     "takeaway": "IV thiamine didn't speed bicarbonate recovery in DKA but was linked to a slightly shorter ICU stay",
+     "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+     "journal": "Crit Care",
+     "pub_date": "Dec 2026",
+     "population": "100 adults admitted with DKA (52 thiamine, 48 placebo), Beth Israel Deaconess Medical Center, Boston",
+     "pmid": "43167898",
+     "summary": "Patients got thiamine 200 mg IV or placebo every 12 hours for 2 days, on the theory that thiamine deficiency slows pyruvate metabolism and acidosis clearance. Bicarbonate trajectories over 24 hours didn't differ (P = 0.34), nor did duration of insulin infusion. ICU stay was shorter with thiamine (median 1.2 vs 1.5 days; adjusted geometric mean ratio 0.7, 95% CI 0.5–0.9), a secondary outcome in a small single-center trial.",
+     "why": "Thiamine isn't a DKA treatment, so the priorities stay fluids, potassium above 3.5 before insulin, and a fixed-rate insulin infusion (about 0.1 unit/kg/h) with dextrose once glucose falls. But it's cheap and safe, and many DKA patients are malnourished or drink heavily, so giving it alongside is reasonable; this trial doesn't make it mandatory."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Empiric MRSA coverage",
+     "study_type": "Machine learning model development (EHR cohort)",
+     "takeaway": "An ED model flagged low MRSA risk well enough to cut unneeded MRSA coverage by three-quarters in simulation",
+     "title": "Evaluating Machine Learning Algorithms to Support Reductions in Inappropriate Antibiotic Prescribing for Methicillin-resistant Staphylococcus aureus in the Emergency Department.",
+     "journal": "Open Forum Infect Dis",
+     "pub_date": "Dec 2026",
+     "population": "176,800 adult ED visits with a culture and IV anti-MRSA therapy or an MRSA-positive culture, Jul 2016–Sep 2025",
+     "pmid": "43169773",
+     "summary": "Only 4.9% of visits had a positive MRSA culture. A gradient-boosting model performed best (AUC 0.80), and an active MRSA flag on arrival and an MRSA-positive culture in the prior 90 days were the strongest predictors. In a simulation of 35,360 visits, a threshold set for 98% negative predictive value avoided MRSA coverage in 76% of MRSA-negative patients while delaying therapy in 523 MRSA-positive patients, about 49 avoided exposures per delay. It hasn't been tested prospectively.",
+     "why": "Vancomycin is reflexively added for many ED infections despite low MRSA rates, which brings AKI risk (especially with piperacillin-tazobactam). Until such tools are validated, pharmacists can use the same top predictors (prior MRSA, MRSA nasal PCR) to skip or quickly stop vancomycin, and order an MRSA nares swab early in pneumonia."
+    },
+    {
+     "topic": "Critical care / Landiolol for arrhythmias",
+     "study_type": "Retrospective cohort (ICU)",
+     "takeaway": "One in five ICU patients didn't tolerate landiolol, mostly with early hypotension, and low diastolic pressure or pressors predicted it",
+     "title": "Early hemodynamic tolerance of landiolol in critically ill patients with supraventricular arrhythmia: a retrospective cohort study.",
+     "journal": "Crit Care",
+     "pub_date": "Sep 2026",
+     "population": "133 ICU patients given landiolol for supraventricular arrhythmia (55% septic, 50% on vasopressors), 1 center, Jan 2021–Feb 2023",
+     "pmid": "43167786",
+     "summary": "A hemodynamic adverse event (MAP below 64, heart rate below 50 or a vasopressor increase over 50%) occurred in 20.3%, mostly within 6 hours, and took the form of hypotension or rising pressor needs; no patient became bradycardic. Lower diastolic pressure (aOR 1.05 per mm Hg lower) and vasopressor use at the start (aOR 3.00, 95% CI 1.14–7.91) predicted poor tolerance. Rate control was achieved without worsening perfusion overall, and new-onset AF converted to sinus more often than pre-existing AF (54% vs 28%).",
+     "why": "Landiolol is now FDA-approved in the US, and its ultra-short half-life makes it attractive for AF with RVR in septic or post-op patients. Start low and titrate slowly in anyone with a low diastolic pressure or already on norepinephrine, watch closely for the first 6 hours, and remember amiodarone is often still the better choice in pressor-dependent shock."
+    },
+    {
+     "topic": "Infectious disease / C. difficile",
+     "study_type": "Cost-effectiveness analysis (Markov model)",
+     "takeaway": "Vancomycin pulse-and-taper for a first C. difficile episode was cheaper and more effective than a standard 10-day course",
+     "title": "Cost-Effectiveness of Treatment Regimens for First Episodes of Clostridioides difficile Infection.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "Modeled cohort of US patients with a first episode of nonfulminant C. difficile infection, US payer perspective, about 1-year horizon",
+     "pmid": "43171091",
+     "summary": "Per-patient costs were $9,320 for standard-course vancomycin, $8,140 for vancomycin pulse-and-taper and $10,622 for fidaxomicin, with QALYs of 0.755, 0.762 and 0.767. Pulse-and-taper dominated standard vancomycin, being both cheaper and more effective, while fidaxomicin's small extra benefit cost about $539,000 per QALY gained. Results rest on recent trials suggesting pulse-and-taper lowers recurrence and held up in sensitivity analyses.",
+     "why": "ED-diagnosed C. difficile is usually sent home on oral vancomycin 125 mg four times daily for 10 days. A pulse-and-taper prescription is longer and more complex to fill, so pharmacists can help with clear written schedules and coverage checks; fidaxomicin stays preferred when affordable or recurrence risk is high, per IDSA."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "window": "Dec 10, 2026",
    "note": "A thin Thursday window with no ED drug RCTs and only one item from the core EM journals (an AJEM scoping review of IV buprenorphine for acute pain). The lead is a 38-trial meta-analysis favoring lower blood pressure targets in critically ill patients; the other EM items are a German cohort on sedation and analgesia after ROSC, a 26,000-patient international ICH care bundle registry, an antibiotic-exposure study in sterile necrotizing pancreatitis and a phenytoin liver injury series from status epilepticus. A phenobarbital–antiretroviral interaction review and an early dapagliflozin RCT in acute heart failure round out 8 picks.",
@@ -1149,102 +1257,6 @@
      "pmid": "43113397",
      "summary": "Most shortages involved oral drugs (87%), generics (70%) and sole-manufacturer products (51%), with nervous system drugs the largest class. Compared with the pre-shortage trend, fills dropped 26% within a month of the reported supply disruption, 62% at 6 months and 80% at 12 months. The study can't tell whether patients switched to alternatives or went without.",
      "why": "A discharge prescription for a drug in shortage may never get filled. ED pharmacists can check the ASHP or FDA shortage lists before discharge, suggest an available alternative up front, and ask about gaps at med reconciliation when patients return with uncontrolled chronic conditions."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "window": "Nov 29, 2026",
-   "note": "A very thin Sunday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are a Tunisian ED audit of activated charcoal, a 23-year Iowa review of pediatric cannabis edible exposures, a 799-patient hornet envenomation cohort and a review of the furosemide stress test for de-resuscitation. A midodrine vs atomoxetine pilot RCT, a review of adjunctive beta-lactams for enterococcal bacteremia and a review of pharmacist roles in candidemia stewardship round it out.",
-   "bottom_line": [
-    "Half of the young children with symptomatic cannabis exposure at an Iowa academic center went to the PICU, and gummies were the top source. Think THC in a toddler with sudden lethargy, ataxia or seizure-like activity, and counsel adult cannabis users on locked storage.",
-    "After mass hornet stings, sting count predicted death (0% with 1–5 stings, 52% with more than 50) and presenting 12 or more hours later raised AKI odds about 7-fold. Anaphylaxis was a separate, dose-independent risk, so treat both tracks: epinephrine for allergy, and fluids plus renal and muscle monitoring for venom load.",
-    "In a small pilot RCT after noncardiac surgery, oral midodrine didn't prevent postoperative hypotension (38% vs 19% with placebo), so it isn't a proven way to wean pressors or treat boarding hypotension."
-   ],
-   "articles": [
-    {
-     "topic": "Toxicology / Decontamination",
-     "study_type": "Retrospective cohort",
-     "takeaway": "A single 50 g dose of activated charcoal was well tolerated in 89% of ED poisonings, mostly acetaminophen and SSRIs",
-     "title": "Activated Charcoal administration in the emergency department: Indications and tolerance.",
-     "journal": "Tunis Med",
-     "pub_date": "Jun 2026",
-     "population": "88 conscious patients aged 15 and older given one 50 g dose of activated charcoal, 1 ED in Tunisia, 2023–2024",
-     "pmid": "43106437",
-     "summary": "Patients presented a median of 1 hour after ingestion (median age 28, 66% female), and 57% had co-ingestions. The most common agents were acetaminophen (22%), SSRIs (14%), metformin (13%), valproate (13%) and carbamazepine (9%). Charcoal was well tolerated in 89%, and 11% had vomiting or abdominal discomfort; co-ingestion was oddly linked to better tolerance (OR 6.4). There was no comparison group and no outcome data on absorption or toxicity.",
-     "why": "Shows charcoal is easy to give when patients arrive early and are awake with a protected airway. Several of these agents (acetaminophen, carbamazepine, valproate) are the ones where charcoal within 1–2 hours matters; skip it for alcohols, metals, lithium and caustics, and never give it to a drowsy patient without airway protection."
-    },
-    {
-     "topic": "Toxicology / Pediatric cannabis",
-     "study_type": "Retrospective case series (23 years)",
-     "takeaway": "All symptomatic pediatric THC exposures at an Iowa center occurred since 2018, mostly from gummies, and half needed the PICU",
-     "title": "Pediatric cannabis exposures at an academic medical center: A 23-year retrospective review.",
-     "journal": "Toxicol Rep",
-     "pub_date": "Dec 2026",
-     "population": "31 children under 12 with THC exposure as the primary problem, University of Iowa Health Care, 2002–2025, plus Iowa Poison Control Center data",
-     "pmid": "43107042",
-     "summary": "Every case occurred between 2018 and 2025, even though Iowa allows only limited medical cannabis. Most children were 1–3 years old (58%), edible gummies were the leading source (45%), and 52% were admitted to the PICU. Common findings were altered consciousness, irritability, ataxia, seizure-like activity, respiratory depression, mydriasis and vomiting, usually resolving within 48 hours. State poison center data showed the same rise in edible exposures.",
-     "why": "Edibles deliver large THC doses relative to a toddler's weight, and kids can present with coma or respiratory depression. Care is supportive (airway, glucose, observation), and a urine THC screen can spare an extensive workup; ED pharmacists can add storage counseling when discharging adult cannabis users with children at home."
-    },
-    {
-     "topic": "Toxicology / Envenomation",
-     "study_type": "Retrospective cohort (19 years)",
-     "takeaway": "Hornet sting count and late arrival independently predicted organ failure and death; anaphylaxis didn't depend on dose",
-     "title": "Sting burden and time to presentation as independent determinants of organ injury after multiple Vespa stings: A 19-year retrospective cohort study.",
-     "journal": "World Allergy Organ J",
-     "pub_date": "Dec 2026",
-     "population": "799 adults admitted after Vespa (hornet) envenomation, 1 tertiary hospital in central China, 2006–2024",
-     "pmid": "43106918",
-     "summary": "Median sting count was 15; 37% developed multiple organ dysfunction and 11% died. Mortality climbed from 0% with 1–5 stings to 52% with more than 50, and each doubling of sting count raised the odds of death about 4-fold (aOR 4.05), with 31 or more stings best predicting death (AUC 0.89). Arriving 12 hours or more after the stings independently raised the odds of AKI (aOR 7.4) and death (aOR 4.8). Head or neck stings weren't riskier after adjustment, and anaphylactic shock (4.6%) was unrelated to sting count.",
-     "why": "Count the stings at triage. Many stings mean a toxic syndrome (rhabdomyolysis, hemolysis, AKI, coagulopathy) that needs aggressive IV fluids, serial CK, creatinine and urine checks and early dialysis planning; a single sting can still cause anaphylaxis needing IM epinephrine 0.5 mg. US wasp and hornet species are less venomous, but the same two-track approach applies."
-    },
-    {
-     "topic": "Shock / De-resuscitation",
-     "study_type": "Narrative review",
-     "takeaway": "The furosemide stress test may help decide when a fluid-overloaded ICU patient is ready for diuresis, but it's unvalidated for that",
-     "title": "Furosemide stress test and de-resuscitation.",
-     "journal": "Ann Intensive Care",
-     "pub_date": "2026",
-     "population": "Review of physiology and evidence for the furosemide stress test in critically ill adults with fluid accumulation",
-     "pmid": "43107187",
-     "summary": "The test was built to predict AKI progression and need for dialysis by measuring urine output after a standardized furosemide dose. The authors argue that the same response could gauge renal natriuretic capacity and readiness for active fluid removal, combined with hemodynamic assessment and venous congestion markers. They propose a four-step protocol but stress it is hypothesis-generating and needs prospective validation.",
-     "why": "In the original test, furosemide-naive patients get 1 mg/kg IV (1.5 mg/kg if previously exposed), and under 200 mL of urine in 2 hours predicts AKI progression. For long-boarding shock patients who are now overloaded, pharmacists can use this framework to help time diuretics, while watching potassium and magnesium."
-    },
-    {
-     "topic": "Hypotension / Oral vasopressors",
-     "study_type": "RCT (pilot, blinded, 3-arm)",
-     "takeaway": "Oral midodrine didn't prevent hypotension after surgery in a pilot RCT; atomoxetine looked more promising",
-     "title": "Oral midodrine or atomoxetine to prevent hypotension after major noncardiac surgery: a randomised pilot feasibility study.",
-     "journal": "BJA Open",
-     "pub_date": "Dec 2026",
-     "population": "89 adults with SBP under 90 mm Hg for 10 minutes or more in the recovery unit after noncardiac surgery, 1 Australian center",
-     "pmid": "43107337",
-     "summary": "Patients got placebo three times daily, midodrine 10 mg three times daily or atomoxetine 18 mg daily. Recruitment fell short of target (2.8 vs 4 per week), but most patients completed treatment (84%, 83% and 100%) and acceptability was similar. Hypotension within 24 hours after leaving recovery occurred in 19% with placebo, 38% with midodrine and 21% with atomoxetine. Clinical outcomes weren't powered, and the authors recommend studying atomoxetine rather than midodrine.",
-     "why": "Midodrine is often added to wean IV pressors in ICU and boarding patients, but this pilot and the earlier MIDAS trial don't support it. Atomoxetine, a norepinephrine reuptake inhibitor, is an interesting option for future trials but not ready for practice."
-    },
-    {
-     "topic": "Infectious disease / Enterococcal bacteremia",
-     "study_type": "Narrative review",
-     "takeaway": "Adding a beta-lactam helps most in complicated enterococcal infections; ampicillin plus ceftriaxone has the best evidence",
-     "title": "Adjunctive β-lactams in combination therapy for enterococcal bacteremia and endovascular infections: A narrative review.",
-     "journal": "Ther Adv Infect Dis",
-     "pub_date": "2026",
-     "population": "Review of mechanistic, preclinical and clinical data on beta-lactam combinations for enterococcal bacteremia and endovascular infection",
-     "pmid": "43107009",
-     "summary": "Beta-lactams alone kill enterococci poorly, but some boost companion drugs, mainly daptomycin. The strongest clinical data support ampicillin plus ceftriaxone for E. faecalis endocarditis, while mostly retrospective data suggest beta-lactams (such as ampicillin or ceftaroline) can enhance high-dose daptomycin against VRE faecium. The authors favor combination therapy for persistent bacteremia, endovascular or high-inoculum infection, prosthetic material or high daptomycin MICs, and say uncomplicated bacteremia likely gains little.",
-     "why": "E. faecalis endocarditis regimens (ampicillin 2 g every 4 hours plus ceftriaxone 2 g every 12 hours) avoid gentamicin nephrotoxicity. For VRE, daptomycin should be dosed high (8–12 mg/kg), and pharmacists can suggest adding a beta-lactam when cultures stay positive."
-    },
-    {
-     "topic": "Pharmacist-led care / Antifungal stewardship",
-     "study_type": "Narrative review",
-     "takeaway": "Pharmacists improve candidemia care bundles by catching azole interactions, guiding TDM and prompting early treatment",
-     "title": "Role of Pharmacists in Antifungal Stewardship for Invasive Candidemia.",
-     "journal": "Med Mycol J",
-     "pub_date": "2026",
-     "population": "Review of antifungal stewardship and care bundles for candidemia in hospitals, including sites without on-site ID specialists",
-     "pmid": "43107702",
-     "summary": "Core bundle elements are early therapy after yeast is detected, drug choice based on susceptibility and tissue penetration, documenting bloodstream clearance, screening for endophthalmitis and endocarditis, source control (including line removal), appropriate duration and TDM-guided dosing. Pharmacists review charts after the lab flags yeast and coordinate with physicians. Their particular value is catching azole drug interactions, dosing voriconazole by levels and prompting early treatment, especially where ID specialists aren't available.",
-     "why": "A ready checklist for candidemia: echinocandin first for most patients, then step down to fluconazole once susceptible and clinically stable, with repeat cultures, an eye exam and 14 days of therapy after the first negative culture. Azole interactions with tacrolimus, warfarin and QT-prolonging drugs are where pharmacist review pays off."
     }
    ]
   }
