@@ -1,6 +1,78 @@
 {
  "issues": [
   {
+   "date": "2026-12-13",
+   "window": "Dec 12, 2026",
+   "note": "A very thin Saturday window with no ED drug RCTs and nothing from the core EM journals with an abstract (an AEM review of capillary refill-guided resuscitation posted without one, so it's held for now), so this issue runs short at 5 picks rather than padding. The EM items are a pharmacist-authored review of drug therapy for smoke inhalation, including when hydroxocobalamin is worth giving, a review of antibiotic dosing in augmented renal clearance and an FDA adverse event study of hyperglycemic emergencies with the PI3K/AKT inhibitors. A Pharmacotherapy analysis tying vancomycin AKI to MRSA bacteremia deaths and an SGLT2 inhibitor meta-analysis on ICD shocks round it out.",
+   "bottom_line": [
+    "The smoke inhalation review argues for targeted rather than routine hydroxocobalamin, since recent observational data show no mortality benefit and signals of kidney harm. Give the 5 g dose to fire victims with suspected cyanide toxicity (coma, shock, arrest or very high lactate), draw labs first, and skip systemic steroids and prophylactic antibiotics.",
+    "Young trauma, burn, brain-injury and febrile neutropenia patients can clear beta-lactams and vancomycin so fast that a normal creatinine hides underdosing. Give full loading doses, run beta-lactams as extended infusions and don't renally reduce ED doses on the basis of a low creatinine.",
+    "Hyperglycemic emergencies on alpelisib, capivasertib and inavolisib clustered in the first 2 weeks of therapy, and co-reported SGLT2 inhibitors went with about 4 times the odds of ketoacidosis reports. In a breast cancer patient on one of these with vomiting or malaise, check ketones and a gap even if glucose isn't dramatic."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology / Smoke inhalation and cyanide",
+     "study_type": "Narrative review (structured search)",
+     "takeaway": "Hydroxocobalamin should be targeted, not routine, in smoke inhalation, and steroids and prophylactic antibiotics have no role",
+     "title": "Smoke Inhalation Injury: Pathophysiology, Diagnosis, and Management, with a Focus on Pharmacological Therapy-A Critical Narrative Review.",
+     "journal": "J Clin Med",
+     "pub_date": "Nov 2026",
+     "population": "Review of animal and human studies of drug therapy for smoke inhalation injury, carbon monoxide and cyanide toxicity, 4 databases searched through Nov 2026; written by critical care pharmacists",
+     "pmid": "43175200",
+     "summary": "The authors linked each mechanism of injury to its drug target and graded the evidence by study type. Nebulized heparin is strongly supported in animals, but human trials show benefits mostly in ventilation-related outcomes without a consistent survival gain (low certainty); bronchodilators, nebulized epinephrine and inhaled nitric oxide rest on small or preclinical studies, and systemic corticosteroids and prophylactic antibiotics have no proven role. High-flow oxygen remains standard for CO, with hyperbaric oxygen still uncertain. Hydroxocobalamin is the preferred cyanide antidote, but newer observational data showing no mortality benefit and possible kidney harm favor giving it selectively.",
+     "why": "Hydroxocobalamin 5 g IV over 15 minutes (a second 5 g if needed) is still the antidote to reach for in a fire victim with coma, shock, arrest or a markedly high lactate. Draw labs and co-oximetry first, since it turns blood and urine red and interferes with colorimetric assays and dialysis blood-leak alarms, and watch creatinine afterward for oxalate-related AKI."
+    },
+    {
+     "topic": "Sepsis / Augmented renal clearance",
+     "study_type": "Narrative review",
+     "takeaway": "Augmented renal clearance can leave critically ill patients underdosed on antibiotics despite a normal creatinine",
+     "title": "The impact of augmented renal clearance on antibiotic dosing in critical care medicine: a narrative review.",
+     "journal": "Expert Rev Anti Infect Ther",
+     "pub_date": "Dec 2026",
+     "population": "Review of adult critically ill patients with augmented renal clearance, especially younger men and patients with neurotrauma, burns or febrile neutropenia",
+     "pmid": "43177859",
+     "summary": "Augmented renal clearance comes from higher glomerular filtration and tubular secretion and speeds elimination of renally cleared drugs, which raises the risk of subtherapeutic levels, treatment failure and resistance. The authors argue it is a continuum rather than a yes-or-no state and that serum creatinine alone misses it; measured creatinine clearance or prediction scores do better. They recommend a loading dose followed by extended or continuous infusion of beta-lactams and other hydrophilic antibiotics, with therapeutic drug monitoring where available. It's an expert review without new data.",
+     "why": "In the ED, a young septic trauma, burn or head-injury patient with a creatinine of 0.6 is the one most likely to be underdosed. Give the full loading dose (e.g., cefepime 2 g, meropenem 1–2 g, vancomycin 20–35 mg/kg), switch maintenance to extended infusion, and don't apply renal dose cuts from an estimated CrCl that may be falsely reassuring."
+    },
+    {
+     "topic": "Medication safety / PI3K-AKT inhibitor hyperglycemia",
+     "study_type": "Pharmacovigilance study (FAERS, preregistered)",
+     "takeaway": "Capivasertib and inavolisib caused hyperglycemic emergencies about as often as alpelisib, usually within the first 2 weeks",
+     "title": "Hyperglycaemic Emergencies with Alpelisib, Capivasertib and Inavolisib: A Preregistered Active-Comparator Pharmacovigilance Study.",
+     "journal": "Cancers (Basel)",
+     "pub_date": "Nov 2026",
+     "population": "FDA Adverse Event Reporting System reports for alpelisib, capivasertib or inavolisib vs CDK4/6 inhibitors, May 2019–Jun 2026 (4,041 reports from Nov 2023 in the main comparison)",
+     "pmid": "43173876",
+     "summary": "Compared with alpelisib, emergency reporting wasn't significantly different for capivasertib (adjusted ROR 1.24, 95% CI 0.77–2.06) or inavolisib (1.71, 0.94–3.10), and among hyperglycemia reports, capivasertib's were more often emergencies (aROR 1.83). Death was recorded in 33% of capivasertib and 10% of alpelisib emergency reports, which are reporting shares rather than true fatality rates. Listing an SGLT2 inhibitor went with more ketoacidosis reports (aROR 3.97, 95% CI 2.06–7.51), and emergencies began a median of 9.5–13 days after starting. FAERS data can only generate signals.",
+     "why": "These oral breast cancer drugs block insulin signaling, so patients can arrive with DKA or HHS within weeks of starting. Check glucose, ketones and anion gap in any patient on one of them who is vomiting or unwell, hold the drug and call oncology, and remember that metformin is the usual first-line treatment for this hyperglycemia; an SGLT2 inhibitor added on top raises euglycemic DKA risk."
+    },
+    {
+     "topic": "Infectious disease / Vancomycin and AKI",
+     "study_type": "Prospective multicenter cohort secondary analysis (PROVIDE)",
+     "takeaway": "Vancomycin-associated AKI in MRSA bacteremia was linked to about 16 points higher 60-day mortality",
+     "title": "Acute Kidney Injury and 60-Day Mortality Outcomes in Patients Treated With Vancomycin for Methicillin-Resistant Staphylococcus aureus Bloodstream Infections.",
+     "journal": "Pharmacotherapy",
+     "pub_date": "Jan 2027",
+     "population": "230 hospitalized adults with MRSA bacteremia on vancomycin with baseline CrCl of 30 mL/min or more, PROVIDE prospective multicenter US cohort",
+     "pmid": "43177763",
+     "summary": "AKI developed in 31.7% by KDIGO criteria and 23.9% by RIFLE criteria. After adjustment, KDIGO-defined AKI was linked to a 16.1-percentage-point higher 60-day mortality (95% CI 6.0–27.0), or one extra death for about every 6 patients with AKI; RIFLE-defined AKI showed a similar 11.8-point increase. As an observational analysis, it can't prove that the kidney injury caused the deaths rather than marking sicker patients.",
+     "why": "Strengthens the case for AUC-guided vancomycin dosing (target AUC 400–600) over trough-driven dosing and for avoiding avoidable nephrotoxins alongside it, such as piperacillin-tazobactam, IV contrast where it can wait and NSAIDs. The ED loading dose (20–35 mg/kg) is still right; the harm builds with days of exposure, so flag high-risk patients for early pharmacy follow-up or daptomycin."
+    },
+    {
+     "topic": "Cardiology / SGLT2 inhibitors and ICD shocks",
+     "study_type": "Systematic review & meta-analysis (8 studies)",
+     "takeaway": "SGLT2 inhibitors were linked to about half as many ICD therapies in heart failure, though the evidence is low certainty",
+     "title": "Effect of SGLT2 inhibitors on arrhythmic and device-therapy outcomes in heart failure patients with ICD/CRT-D: a systematic review and meta-analysis.",
+     "journal": "BMC Cardiovasc Disord",
+     "pub_date": "Sep 2026",
+     "population": "8 studies of adults with heart failure and an ICD or CRT-D (or device rhythm monitoring) on an SGLT2 inhibitor vs placebo or no SGLT2 inhibitor, searched through Mar 2026",
+     "pmid": "43173391",
+     "summary": "In 4 studies, SGLT2 inhibitors were associated with fewer ICD therapies (RR 0.53, 95% CI 0.38–0.74; I² 0%), and the result held when limited to randomized trials (RR 0.59, 95% CI 0.37–0.94). The broader outcome of any arrhythmia was lower but not significantly (RR 0.82, 95% CI 0.53–1.25). The authors rate the evidence low certainty because of few studies, a before-after design and inconsistent definitions of ICD therapy.",
+     "why": "Patients often come to the ED after an ICD shock, and SGLT2 inhibitors are easy to drop at discharge. Hold them during acute illness, vomiting or poor intake because of euglycemic DKA risk, but make sure they're restarted, since they may reduce arrhythmic events on top of their heart failure benefit."
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "window": "Dec 11, 2026",
    "note": "A solid Friday window for RSI and sedation. The lead is a 2,535-patient secondary analysis of the RSI trial showing ketamine caused more hypotension than etomidate at every dose. The other EM items are a meta-analysis of peripheral norepinephrine extravasation, an AJEM cohort on post-intubation midazolam, an AEM dose-finding RCT of nebulized fentanyl in older adults, a double-blind RCT of thiamine in DKA and an ED machine-learning model for withholding empiric MRSA coverage. A landiolol tolerance study in the ICU and a JAMA Network Open C. difficile cost analysis round out 8 picks.",
@@ -1149,114 +1221,6 @@
      "pmid": "43117133",
      "summary": "Treatment is recommended for everyone with HIV. Initial therapy remains an integrase inhibitor (bictegravir or dolutegravir) plus tenofovir (TAF or TDF) and emtricitabine or lamivudine, with more data supporting dolutegravir-lamivudine as a 2-drug start. New combinations and long-acting injectables widen the options for tailoring regimens. The guideline also covers switching, lab monitoring, pregnancy, TB, transplant, cancer, substance use and cardiometabolic risk.",
      "why": "ED patients with HIV often get drugs that interact with their regimen: integrase inhibitors bind to calcium, magnesium, iron and antacids, and cobicistat- or ritonavir-boosted regimens raise levels of midazolam, fentanyl, DOACs and some steroids. Check the full regimen at med reconciliation before ordering, and don't let an ED visit interrupt ART doses."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "window": "Nov 30, 2026",
-   "note": "A thin Monday window with no ED drug RCTs and little from the core EM journals (the AEM amikacin-for-cystitis study and an EMJ boarding-and-sepsis paper posted without abstracts, so they're held for now). The EM items are a febrile neutropenia antibiotic-timing audit, the TETHYS hydroxyethyl starch trauma RCT, a review of 253 Datura poisonings, xylazine co-exposure in pregnant fentanyl users and a benzodiazepine premedication meta-analysis. A Pharmacotherapy cefepime neurotoxicity study, a DOAC–azole interaction review and a US drug shortage analysis round out 8 picks.",
-   "bottom_line": [
-    "Only about 1 in 10 ED febrile neutropenia patients got antibiotics within 60 minutes (median nearly 3 hours), and children were least likely to get protocol cefepime. Stock cefepime in the ED, build it into a triage order set and give it by IV push.",
-    "Standard empiric cefepime left half of ICU patients with total levels above 20 µg/mL, a range tied to neurotoxicity, while almost every isolate was already well covered. Suspect cefepime when a boarder turns confused or myoclonic, especially with AKI, and adjust the renal dose promptly.",
-    "Xylazine was found in 63% of fentanyl-positive pregnant patients, spread across the same ZIP codes as xylazine-negative ones. Test every fentanyl-positive patient rather than assuming xylazine is a local hot-spot problem, and expect sedation that naloxone won't reverse."
-   ],
-   "articles": [
-    {
-     "topic": "Sepsis / Febrile neutropenia",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Only 10% of ED febrile neutropenia patients got antibiotics within an hour, and children got protocol cefepime least often",
-     "title": "Emergency department management of febrile neutropenia: Adherence, timeliness, and exploratory analysis of protocol deviation in a tertiary care centre.",
-     "journal": "PLoS One",
-     "pub_date": "2026",
-     "population": "179 patients with febrile neutropenia (median age 28, 66 under 18), 1 tertiary cancer center ED in Riyadh, Saudi Arabia, Sep 2022–Sep 2023",
-     "pmid": "43112248",
-     "summary": "Adherence meant cefepime as the first antibiotic, or a documented alternative for cephalosporin allergy. Overall, 69% of patients got protocol-concordant therapy, but median time from registration to antibiotics was 176 minutes and only 10.5% met the 60-minute target. Adherence was lowest in leukemia (53%) and much lower in children than adults (56% vs 80%). It's a single-center audit without outcome data.",
-     "why": "Febrile neutropenia is one of the few ED infections where every hour of delay is clearly linked to worse outcomes. ED pharmacists can keep cefepime (2 g IV every 8 hours in adults, 50 mg/kg in children) in the automated cabinet, give it by IV push over about 5 minutes, and build weight-based pediatric dosing into the order set so kids aren't left waiting."
-    },
-    {
-     "topic": "Resuscitation / Trauma fluids",
-     "study_type": "RCT (multicenter, non-inferiority)",
-     "takeaway": "Hydroxyethyl starch met a wide non-inferiority margin vs crystalloid in trauma surgery, but the trial was far too small to call it safe",
-     "title": "Safety and efficacy of 6% hydroxyethyl starch in trauma patients: The randomized TETHYS non-inferiority study.",
-     "journal": "J Clin Anesth",
-     "pub_date": "Nov 2026",
-     "population": "159 adults with blunt or penetrating trauma, blood loss of 500 mL or more and surgery expected within 24 hours (median ISS 16), international multicenter",
-     "pmid": "43110471",
-     "summary": "Patients were randomized to 6% HES 130/0.4 or crystalloid to replace blood loss, guided by a MAP and hemodynamic algorithm. The 90-day composite of renal failure or death occurred in 4% with HES vs 8% with crystalloid (OR 0.38, 95% CI 0.09–1.64), which met a deliberately wide non-inferiority margin. Deaths (4% vs 5%), complications and renal function didn't differ. With only 9 primary events, the authors say the results can't establish safety.",
-     "why": "HES carries an FDA boxed warning for mortality, AKI and bleeding in critically ill and septic patients, and FDA says to use it only when adequate alternatives aren't available. This small trial doesn't change that: for bleeding trauma patients, stick with limited crystalloid and early blood products."
-    },
-    {
-     "topic": "Toxicology / Anticholinergic plants",
-     "study_type": "Systematic review of case reports",
-     "takeaway": "Across 253 Datura poisonings, most were recreational seeds or tea, 2% were fatal and standard drug screens missed the cause",
-     "title": "When the devil's trumpet starts to play: a comprehensive review of case reports on Datura stramonium intoxication.",
-     "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-     "pub_date": "Nov 2026",
-     "population": "116 published reports covering 253 human Datura stramonium (jimson weed) poisonings, ages 9 months to over 65, mostly from the US and Europe",
-     "pmid": "43108188",
-     "summary": "Exposures were mostly from eating seeds (30%) or drinking tea (21%), and the motive was usually recreational (46%) or accidental (23%). Cognitive and psychiatric symptoms and the classic anticholinergic toxidrome dominated, and 2% of cases were fatal. Care was mostly supportive (76%), with sedation in 64% and GI decontamination in 45%. Because tropane alkaloids aren't on standard drug screens, misdiagnosis is a real risk.",
-     "why": "Think anticholinergic poisoning in a young patient with delirium, dilated pupils, dry flushed skin, tachycardia and urinary retention plus a negative screen. Benzodiazepines handle agitation, and physostigmine (commonly 0.5–2 mg IV given slowly in adults, with ECG monitoring and toxicology input) can reverse the delirium and help confirm the diagnosis."
-    },
-    {
-     "topic": "Toxicology / Xylazine in pregnancy",
-     "study_type": "Cross-sectional geospatial analysis",
-     "takeaway": "Most fentanyl-positive pregnant patients also had xylazine, and they lived in the same areas as those without it",
-     "title": "Not Just a Hot Spot Problem: Geographic Overlap of Fentanyl and Xylazine in Pregnancy.",
-     "journal": "Am J Perinatol",
-     "pub_date": "Nov 2026",
-     "population": "110 pregnant patients with fentanyl-positive urine screens on the obstetric unit of a St. Louis tertiary center, Dec 2022–Jun 2025",
-     "pmid": "43113146",
-     "summary": "Xylazine was co-detected in 69 of 110 patients (63%), who came from 41 ZIP codes. ZIP code distribution didn't differ statistically between xylazine-positive and xylazine-negative patients (p = 0.59), and distance to the urban core was similar. ZIP codes with both groups sat closer to downtown. The authors argue for universal xylazine testing in fentanyl-positive pregnant patients.",
-     "why": "Xylazine adds deep sedation, bradycardia and hypotension that naloxone doesn't reverse, plus necrotic wounds, and its effects in pregnancy are largely unknown. In fentanyl-positive ED patients, give naloxone titrated to breathing, ask for xylazine testing, examine for wounds and loop in obstetrics for pregnant patients."
-    },
-    {
-     "topic": "Procedural sedation / Benzodiazepines",
-     "study_type": "Systematic review & meta-analysis (40 RCTs)",
-     "takeaway": "Benzodiazepine premedication didn't reliably improve patient satisfaction, but it did add amnesia and slightly slower recovery",
-     "title": "Benzodiazepine Premedication Before General Anesthesia or Deep Sedation: A Systematic Review and Meta-analysis of Randomized Trials.",
-     "journal": "Anesth Analg",
-     "pub_date": "Nov 2026",
-     "population": "40 RCTs of adults having elective procedures under general anesthesia or deep sedation, benzodiazepine premedication vs placebo, none or an active comparator",
-     "pmid": "43112164",
-     "summary": "Binary satisfaction outcomes favored benzodiazepines vs placebo or no premedication (15 trials; RR 1.25, 95% CI 1.09–1.43), but heterogeneity was very high, small-study effects were present and certainty was very low. Continuous satisfaction scores didn't differ (SMD −0.10), and there was no advantage over active comparators. Benzodiazepines tripled postoperative amnesia (RR 2.99) and lengthened recovery by about 2 minutes. Only 2 trials used a validated satisfaction tool.",
-     "why": "Reflexive midazolam before ED procedural sedation adds respiratory depression risk, especially with opioids or propofol, for little proven gain. Use it selectively: for very anxious patients, or as a small dose to blunt ketamine emergence reactions in adults."
-    },
-    {
-     "topic": "Critical care / Cefepime neurotoxicity",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Standard cefepime dosing in the ICU left half of patients with levels in the neurotoxic range while almost all bugs were well covered",
-     "title": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness.",
-     "journal": "Pharmacotherapy",
-     "pub_date": "Dec 2026",
-     "population": "72 adult ICU patients on label- or guideline-recommended empiric cefepime with a measured serum level (72 isolates), 1 US academic center (Maine), 2020–2025",
-     "pmid": "43107877",
-     "summary": "Median total cefepime concentration was 20 µg/mL (IQR 12–46). Estimated free levels were below the MIC for just 4% of isolates, 1–4× the MIC for 29% and more than 4× the MIC for 67%. Meanwhile, 17% of patients had levels of 16–20 µg/mL (moderate neurotoxicity risk) and 51% had levels above 20 µg/mL (high risk). It's a small single-center sample of patients who happened to have levels drawn.",
-     "why": "Cefepime is the go-to anti-pseudomonal in many ED sepsis order sets, and its neurotoxicity (encephalopathy, myoclonus, nonconvulsive status) is most common with AKI. Reassess renal dosing at 24–48 hours in boarders, think of cefepime when mental status worsens on therapy, and use TDM where available."
-    },
-    {
-     "topic": "Drug interactions / DOACs and azoles",
-     "study_type": "Focused systematic review",
-     "takeaway": "Azole antifungals raised DOAC exposure anywhere from 0% to 160%, with ketoconazole consistently the worst",
-     "title": "Focused Review: Clinically Relevant Interactions Between Direct Oral Anticoagulants (DOACs) and Systemically Administered Azole Antifungals.",
-     "journal": "Basic Clin Pharmacol Toxicol",
-     "pub_date": "Jan 2027",
-     "population": "11 published human interaction studies plus product labeling data covering 28 DOAC–azole pairs",
-     "pmid": "43108912",
-     "summary": "DOACs depend on CYP3A4 and P-glycoprotein, which azoles inhibit to varying degrees. Quantified exposure data existed for 20 of 28 DOAC–azole pairs, and AUC increases ranged from none to 160% depending on the pair. Ketoconazole was the best studied and had the largest effect. The review doesn't link exposure changes to bleeding outcomes.",
-     "why": "When an ED patient on apixaban or rivaroxaban is started on an azole (or arrives bleeding while on one), check the pair. Labeling says to avoid rivaroxaban with combined strong CYP3A4 and P-gp inhibitors such as ketoconazole or itraconazole, and to halve apixaban (or avoid it if already on 2.5 mg twice daily); fluconazole interactions are milder but still matter at high doses."
-    },
-    {
-     "topic": "Drug shortages / Outpatient access",
-     "study_type": "Repeated cross-sectional analysis (IQVIA)",
-     "takeaway": "After a reported drug shortage, US outpatient fills fell by a quarter within a month and by 80% at a year",
-     "title": "Population-Level Impact of Drug Shortages on Outpatient Prescription Fills in the United States, 2017-2021.",
-     "journal": "Clin Pharmacol Ther",
-     "pub_date": "Nov 2026",
-     "population": "53 outpatient drug shortages in US prescription fill data (IQVIA Longitudinal Prescription dataset), 2017–2021",
-     "pmid": "43113397",
-     "summary": "Most shortages involved oral drugs (87%), generics (70%) and sole-manufacturer products (51%), with nervous system drugs the largest class. Compared with the pre-shortage trend, fills dropped 26% within a month of the reported supply disruption, 62% at 6 months and 80% at 12 months. The study can't tell whether patients switched to alternatives or went without.",
-     "why": "A discharge prescription for a drug in shortage may never get filled. ED pharmacists can check the ASHP or FDA shortage lists before discharge, suggest an available alternative up front, and ask about gaps at med reconciliation when patients return with uncontrolled chronic conditions."
     }
    ]
   }
