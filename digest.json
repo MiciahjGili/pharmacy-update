@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-15",
+   "window": "Dec 14, 2026",
+   "note": "A better Monday window with two ED drug RCTs: PEITHO-3 in the Lancet, testing reduced-dose alteplase in intermediate-risk PE, and a three-arm French trial of insulin-dextrose, nebulized salbutamol or both for ED hyperkalemia. The other EM items are a 4,500-patient cohort on head CT in older anticoagulated fall patients, a JAMA Network Open study of early discharge for PE in pregnancy and a San Francisco series on 3-day methadone bridging. A review of precision beta-lactam dosing, a JAMA Network Open study of prescriber beliefs and prolonged opioid use, and a community pharmacist MOUD maintenance model round out 8 picks.",
+   "bottom_line": [
+    "In PEITHO-3, half-dose alteplase (0.6 mg/kg, max 50 mg) plus anticoagulation didn't reduce death, decompensation or recurrent PE in intermediate-risk PE (4% vs 5%), and caused 6 severe bleeds, including 2 intracranial, vs none with placebo. For normotensive PE with RV strain, anticoagulate, monitor closely and keep lytics for patients who decompensate.",
+    "In 398 ED patients with a median potassium of 6.2, insulin-dextrose plus 10 mg nebulized salbutamol (albuterol) lowered potassium more at 60 minutes (1.3 mEq/L) than insulin-dextrose (1.1) or salbutamol alone (0.8). For significant hyperkalemia, give both after IV calcium for ECG changes, and watch glucose for hours after the insulin.",
+    "Among 77 pregnant patients with PE, about a quarter got a UFH drip, mostly without a guideline reason, while all 24 sent home within 24 hours were on LMWH and none had a serious adverse event. Default pregnant PE patients to weight-based LMWH (DOACs and warfarin are avoided in pregnancy) and keep UFH for those who may need lytics or a procedure."
+   ],
+   "articles": [
+    {
+     "topic": "Pulmonary embolism / Reduced-dose thrombolysis",
+     "study_type": "RCT (double-blind, placebo-controlled, PEITHO-3)",
+     "takeaway": "Half-dose alteplase didn't improve outcomes in intermediate-risk PE and caused more severe bleeding",
+     "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+     "journal": "Lancet",
+     "pub_date": "Dec 2026",
+     "population": "798 adults (median age 70) with PE, RV:LV ratio over 1.0, elevated troponin and at least one severity sign (SBP under 110, tachypnea or hypoxemia, or heart failure), 58 hospitals in 10 countries, 2021–2026",
+     "pmid": "43186684",
+     "summary": "Patients were randomized within 6 hours to alteplase 0.6 mg/kg (max 50 mg) over 15 minutes or placebo, with therapeutic anticoagulation in both arms. Death, hemodynamic decompensation or symptomatic recurrent PE within 30 days occurred in 4% (14) with alteplase vs 5% (20) with placebo (adjusted risk difference −1.5 points, 95.1% CI −4.3 to 1.3; P = 0.29). Severe or life-threatening bleeding occurred in 6 of 395 alteplase patients vs none of 400 on placebo, including 2 intracranial hemorrhages and none fatal. Events were fewer than the trial expected, which limited its power.",
+     "why": "Even a reduced dose didn't earn its bleeding risk in normotensive patients with RV strain, matching PEITHO's full-dose result. ED pharmacists can steer these patients toward prompt anticoagulation (LMWH or UFH if a procedure may follow) with close monitoring and a PE response team, and keep alteplase (100 mg over 2 hours, or a 50 mg bolus in arrest) for decompensation or high-risk PE."
+    },
+    {
+     "topic": "Electrolyte emergencies / Hyperkalemia",
+     "study_type": "RCT (multicenter, open-label, 3-arm)",
+     "takeaway": "Insulin-dextrose plus nebulized salbutamol lowered potassium more at an hour than either drug alone",
+     "title": "Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial.",
+     "journal": "JAMA Intern Med",
+     "pub_date": "Dec 2026",
+     "population": "398 adults (median age 76, median potassium 6.2 mEq/L) with potassium of 5.5 or higher, 13 French EDs, Dec 2019–Dec 2025",
+     "pmid": "43185201",
+     "summary": "Patients were randomized to nebulized salbutamol 10 mg over 30 minutes, IV regular insulin 10 units with 500 mL of 10% dextrose over 30 minutes, or both. Mean potassium fell by 0.8, 1.1 and 1.3 mEq/L at 60 minutes, and the combination beat salbutamol by 0.44 mEq/L (95% CI 0.28–0.59) and insulin-dextrose by 0.22 mEq/L (95% CI 0.06–0.39). Adverse events were similar except for less hyperglycemia with salbutamol alone. The trial was unblinded, its entry threshold was lowered from 6.0 to 5.5 mid-trial, and clinical outcomes weren't powered.",
+     "why": "Supports routinely pairing the two shifting agents rather than choosing one. In order sets, give IV calcium first for ECG changes, then insulin 10 units (or 5 units or 0.1 unit/kg in kidney failure or low body weight) with at least 50 g of dextrose, plus albuterol 10–20 mg nebulized; check glucose hourly for about 4–6 hours and remember these only buy time until potassium is removed."
+    },
+    {
+     "topic": "Anticoagulation / Head trauma in older adults",
+     "study_type": "Retrospective cohort (level 1 trauma center)",
+     "takeaway": "Only 6% of anticoagulated older adults had a brain bleed after a low-energy fall, and under 1% needed surgery",
+     "title": "Is a mandatory cranial computed tomography in elderly patients on anticoagulation without any neurological symptoms after a low-energy trauma necessary?",
+     "journal": "Injury",
+     "pub_date": "Dec 2026",
+     "population": "4,523 adults aged 65 or older on oral antithrombotic therapy who had head CT after a low-energy fall with head injury, 1 level 1 trauma center, 2013–2022",
+     "pmid": "43186522",
+     "summary": "Intracranial hemorrhage was found in 5.8% (264), but only 0.6% (29) needed surgery, and overall mortality was 0.8%. Clopidogrel monotherapy, taking more than one antithrombotic and a GCS below 15 were linked to bleeding. Over the decade, antithrombotic use among these patients rose 115% and CT use 46%. The authors estimate that limiting CT to higher-risk groups would cut scans by about 23.5%, but they stress the rule needs prospective testing before CT is withheld.",
+     "why": "Current guidelines still call for CT in these patients, so this doesn't change ED practice yet. It does show that most bleeds are small and few need surgery, which matters for reversal: give 4F-PCC or andexanet for a confirmed, significant bleed rather than empirically, and note that clopidogrel and dual therapy carried the most risk."
+    },
+    {
+     "topic": "Pulmonary embolism / PE in pregnancy",
+     "study_type": "Retrospective cohort (21 hospitals)",
+     "takeaway": "A third of pregnant patients with PE went home within 24 hours on LMWH, with no serious adverse events",
+     "title": "Pregnant Adults With Acute Pulmonary Embolism Selected for Early Discharge.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "77 pregnant adults (median age 31.5, a third in the third trimester) with acute PE, 21 Kaiser Permanente Northern California community hospitals, 2011–2024",
+     "pmid": "43185228",
+     "summary": "Early discharge within 24 hours happened in 24 patients (31%), who had similar vital signs and symptoms to those who stayed longer but more often had segmental or subsegmental PE (88% vs 60%); distal PE was the only independent predictor (adjusted RR 3.94). All early-discharge patients started on LMWH, compared with 62% of those who stayed. Twenty patients (26%) got an IV UFH drip, only 3 with a guideline-based reason. No early-discharge patient had a serious adverse event or a 90-day major outcome, though 2 returned within a week for less serious PE-related admissions.",
+     "why": "Pregnant patients were left out of the trials behind outpatient PE care, so data like these help. LMWH is the anticoagulant of choice in pregnancy (for example, enoxaparin 1 mg/kg every 12 hours by actual weight); avoid DOACs and warfarin, reserve UFH for patients who may need thrombolysis, delivery or a procedure soon, and arrange close obstetric and anticoagulation follow-up before discharge."
+    },
+    {
+     "topic": "Toxicology / Methadone bridging",
+     "study_type": "Retrospective case series",
+     "takeaway": "Two-thirds of patients started on 3-day bridge methadone reached an opioid treatment program within a week, with no safety events",
+     "title": "Implementing three-day methadone in a low-threshold Bridge Clinic: impact of OTP referral pathways on treatment retention.",
+     "journal": "Addict Sci Clin Pract",
+     "pub_date": "Sep 2026",
+     "population": "166 adults with opioid use disorder given methadone under the 3-day rule, San Francisco General Hospital Bridge Clinic, Jun 2024–Jul 2025",
+     "pmid": "43181902",
+     "summary": "Federal rules let practitioners outside an opioid treatment program (OTP) give up to 3 days of methadone to bridge patients to enrollment. Of 166 patients, 63% linked to an OTP within 7 days, and 62% of those were still in treatment at 30 days. Patients referred over from the OTP when they couldn't finish intake had about 3 times the odds of 30-day retention. No methadone-related ED visits, hospitalizations or deaths occurred within 30 days, though the design has no comparison group.",
+     "why": "The same 3-day rule applies in the ED, and it can turn an overdose or withdrawal visit into a methadone start for patients who prefer it to buprenorphine. ED pharmacists can build a protocol with conservative first doses (commonly 20–30 mg, max 40 mg on day 1), PDMP and QT checks, a warm handoff to an OTP and naloxone at discharge."
+    },
+    {
+     "topic": "Antimicrobial dosing / Beta-lactams in critical illness",
+     "study_type": "Narrative review",
+     "takeaway": "Standard beta-lactam doses often miss exposures needed to suppress resistance, and precision dosing may help",
+     "title": "Can optimized beta-lactam dosing prevent gram-negative antimicrobial resistance in critically ill patients?",
+     "journal": "Expert Opin Drug Metab Toxicol",
+     "pub_date": "Dec 2026",
+     "population": "Review of PK/PD and model-informed precision dosing studies of beta-lactams in critically ill adults, 1980–2025",
+     "pmid": "43182136",
+     "summary": "Laboratory PK/PD studies consistently show that preventing resistance from emerging takes higher beta-lactam exposures than curing the infection does. Fixed dosing in critically ill patients often lands too low, or sometimes toxic. Model-informed precision dosing, which combines population PK models, patient factors and drug levels, can hit those targets more reliably and may improve cure, but clinical evidence that it prevents resistance is limited by small studies and a lack of patient- and pathogen-specific targets.",
+     "why": "Adds to Saturday's augmented renal clearance review: underdosing in the first days of sepsis risks both failure and resistance. In the ED, give full loading doses without renal adjustment, start extended infusions for piperacillin-tazobactam, cefepime and meropenem, and flag patients at high risk for underdosing (young, trauma, burns) for early level-guided dosing where available."
+    },
+    {
+     "topic": "Opioid stewardship / Prescriber beliefs",
+     "study_type": "Survey linked to case-control study",
+     "takeaway": "Clinicians who believed opioids work for chronic pain were more likely to have patients slide into prolonged use",
+     "title": "Unintended Prolonged Opioid Use and Clinician Factors.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "235 clinicians (60% physicians) who wrote first opioid prescriptions to opioid-naive patients, Olmsted County, Minnesota, 2019–2023",
+     "pmid": "43185230",
+     "summary": "Clinicians completed a validated attitudes survey, and their index prescriptions were linked to whether patients were still using opioids episodically or long term at 3 months. Stronger belief that opioids work for chronic noncancer pain (OR 1.21 per point) or nociceptive pain (OR 1.17) was associated with unintended prolonged use. Clinicians who spent more of their week managing chronic pain (OR 0.40) and female clinicians (OR 0.49) had lower odds. Only a third of eligible clinicians responded, which may bias the results.",
+     "why": "ED discharges are a common first opioid exposure, so prescriber habits matter. ED pharmacists can support opioid-sparing defaults in discharge order sets (scheduled acetaminophen plus an NSAID where safe, small opioid quantities of about 3 days or less) and use stewardship feedback that targets beliefs, not just prescribing counts."
+    },
+    {
+     "topic": "Pharmacist-led care / Opioid use disorder",
+     "study_type": "Practice description (implementation study)",
+     "takeaway": "Three Washington community pharmacies set up pharmacist prescribing for MOUD maintenance, linked to ED-started patients",
+     "title": "A community pharmacist-delivered model of care for maintenance management of medications for opioid use disorder.",
+     "journal": "J Am Pharm Assoc (2003)",
+     "pub_date": "Dec 2026",
+     "population": "3 independent community pharmacies in different regions of Washington State, Sep 2025–Mar 2026",
+     "pmid": "43186763",
+     "summary": "The pharmacies already dispensed oral MOUD and naloxone and could bill for medical services, and the new model added pharmacist prescribing, medication management, education and care coordination. A state linkage service routed patients who started MOUD in EDs or other acute settings to these pharmacies for ongoing care. The authors mapped 10 implementation strategies used over 5 months before launch, grouped into champions, role changes, training and referral pathways. Patient outcomes aren't reported yet.",
+     "why": "The weak link in ED-started buprenorphine is the first follow-up visit. Where pharmacist prescribing is allowed, ED pharmacists can partner with community pharmacies like these as a bridge destination, sending a clear handoff with the dose, last dose time and a prescription that covers the gap."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "window": "Dec 13, 2026",
    "note": "A thin Sunday window with no ED drug RCTs and only one pharmacotherapy paper from the core EM and pharmacy journals, so this issue runs short at 7 picks and flags two weaker designs: a rat study of xylazine-fentanyl reversal and a single case report. The EM items are an Annals of Pharmacotherapy comparison of hydrocortisone 200 vs 300 mg/day in septic shock, the xylazine study, a DOAC vs conventional anticoagulation cohort in cerebral venous thrombosis, an FDA adverse event analysis of dalbavancin and a fatal Wernicke's encephalopathy case after tirzepatide-related vomiting. A multicenter study of ICU pharmacist pain interventions and a review of pharmacist-prescribed HIV PEP and PrEP protocols round it out.",
@@ -1101,114 +1209,6 @@
      "pmid": "43132143",
      "summary": "PEN-FAST classified 69% as low risk (score 2 or below), though two added PEN-FAST+ criteria reclassified a quarter of those to higher risk. Penicillin challenge was done in 62 low-risk patients, mostly at full dose and often IV. Two mild delayed reactions (3.2%) occurred and no anaphylaxis; 97% of challenged low-risk patients and 40% of the whole cohort were delabeled.",
      "why": "Penicillin labels push septic patients toward vancomycin, aztreonam or fluoroquinolones. ED pharmacists can take a specific reaction history and score PEN-FAST at the first antibiotic order, give cefazolin or a dissimilar-side-chain cephalosporin regardless of a low-risk label, and refer for a direct oral amoxicillin challenge once the patient is stable."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "window": "Dec 2, 2026",
-   "note": "One ED drug RCT this window, a small open-label levetiracetam vs fosphenytoin trial in status epilepticus. The other EM items are a poison center series on ranolazine overdose, an AJEM summary of the first AHA/ACC acute PE guideline, a JAMA Surgery review of procedural sedation and a GRADE-appraised review of prolonged beta-lactam infusion in sepsis. A 4F-PCC dose comparison in cardiac surgery, an NEJM cancer pain review and an AJHP pharmacist-led CGM program round out 8 picks.",
-   "bottom_line": [
-    "In benzodiazepine-refractory convulsive status, levetiracetam 60 mg/kg stopped seizures about as often as fosphenytoin 20 mg PE/kg (65% vs 52%, not significant) with roughly half the adverse events. It fits ESETT: pick the second-line agent you can get in fastest, and levetiracetam is the easiest to give and continue.",
-    "The 2026 AHA/ACC PE guideline favors LMWH over UFH for most patients needing parenteral anticoagulation, DOACs for discharge, norepinephrine for hypotension and avoiding intubation and sedation in RV dysfunction when possible. Update ED PE order sets to match.",
-    "Prolonged infusion of meropenem or piperacillin-tazobactam probably gives a small mortality benefit and better clinical cure in sepsis, with no harm shown. Give the loading dose fast, then default to extended infusion for maintenance."
-   ],
-   "articles": [
-    {
-     "topic": "Neuro emergencies / Status epilepticus",
-     "study_type": "RCT (open-label, single-center)",
-     "takeaway": "Levetiracetam stopped refractory status about as well as fosphenytoin, with far fewer side effects",
-     "title": "Efficacy and Safety of Levetiracetam Versus Fosphenytoin in Adult Convulsive Status Epilepticus: An Open-Label Randomized Controlled Trial.",
-     "journal": "Cureus",
-     "pub_date": "Oct 2026",
-     "population": "62 adults still seizing 15 minutes after IV diazepam 10 mg, 1 neurology department in Dhaka, Bangladesh, 2023–2024",
-     "pmid": "43122113",
-     "summary": "Patients were randomized to levetiracetam 60 mg/kg or fosphenytoin 20 mg PE/kg. Seizures stopped within 30 minutes without another drug in 65% vs 52% (difference 13 points, 95% CI −12 to 37), and control held to 24 hours in 48% vs 39%, neither significant. Among responders, levetiracetam worked slightly faster (median 11 vs 13.5 minutes). Adverse events at 24 hours were much less common with levetiracetam (39% vs 71%), while ICU admission, intubation and mortality didn't differ. The trial was small and unblinded, so it can't show equivalence.",
-     "why": "Supports levetiracetam 60 mg/kg IV (max 4,500 mg) over about 10 minutes as a practical second-line choice: no cardiac monitoring for infusion-related arrhythmia or hypotension, few interactions and an easy switch to oral maintenance. Make sure benzodiazepines were dosed adequately first, since underdosed lorazepam or midazolam is the most common gap."
-    },
-    {
-     "topic": "Toxicology / Cardiac drugs",
-     "study_type": "Retrospective case series (poison center)",
-     "takeaway": "Most ranolazine overdoses were mild, with hypotension and QT prolongation the main concerns",
-     "title": "Clinical effects of ranolazine overdose: a retrospective poison center case series.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "34 ranolazine exposures monitored in a healthcare facility, Upstate New York Poison Control Center, 2006–2024",
-     "pmid": "43122581",
-     "summary": "The most common findings were hypotension (21%), mild CNS depression (21%) and QT prolongation (15%). No patient developed a dysrhythmia, only one needed vasopressors, and hypotension usually responded to fluids. The 12 isolated ranolazine ingestions were mostly asymptomatic, and double doses were uniformly benign. One death followed an intentional overdose that involved ranolazine among other agents.",
-     "why": "Earlier case reports described seizures and marked QT and QRS widening, so large intentional ingestions still deserve ECG monitoring and electrolyte correction. Ranolazine is also a CYP3A4 and P-gp substrate and inhibitor, so check co-ingestants such as digoxin and statins; optimal observation time isn't established."
-    },
-    {
-     "topic": "Anticoagulation / Pulmonary embolism",
-     "study_type": "Guideline review (AHA/ACC 2026)",
-     "takeaway": "First AHA/ACC PE guideline adds A–E severity categories and favors LMWH, DOACs and norepinephrine",
-     "title": "2026 guideline updates for acute pulmonary embolism.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Nov 2026",
-     "population": "Emergency medicine summary of the 2026 AHA/ACC acute pulmonary embolism guideline",
-     "pmid": "43125917",
-     "summary": "The guideline endorses age-adjusted D-dimer and YEARS, and replaces older risk labels with five categories from subclinical (A) to cardiopulmonary failure (E). Higher-severity patients (C/D) should get troponin, BNP and lactate and a PE response team. LMWH is preferred over UFH for most patients needing parenteral anticoagulation, DOACs for those safe for discharge, and norepinephrine for hemodynamic support; systemic thrombolysis is reasonable when catheter or surgical options are unavailable or contraindicated. Follow-up within a week of discharge is recommended.",
-     "why": "Many ED PE order sets still default to a UFH drip. Pharmacists can switch the default to weight-based enoxaparin (1 mg/kg every 12 hours, adjusted for renal function), keep alteplase 100 mg over 2 hours (or 50 mg bolus in arrest) ready for category E, and cushion RSI in RV failure with pressor support."
-    },
-    {
-     "topic": "Procedural sedation / Safety systems",
-     "study_type": "Narrative review",
-     "takeaway": "Sedation safety depends more on capnography and rescue readiness than on drug choice, with new agents and GLP-1 RA aspiration risk",
-     "title": "Modern Practice, Pharmacology, and Safety Systems of Procedural Sedation: A Review.",
-     "journal": "JAMA Surg",
-     "pub_date": "Dec 2026",
-     "population": "Review of procedural sedation and analgesia across operating rooms, endoscopy, interventional radiology, EDs and office settings",
-     "pmid": "43123576",
-     "summary": "The authors frame sedation as a continuum rather than fixed levels, so clinicians must be ready to rescue a patient who slips deeper than intended. They highlight dexmedetomidine and remimazolam as newer agents, argue for universal capnography and note that GLP-1 receptor agonists slow gastric emptying and raise aspiration concerns. Structured resuscitation frameworks for procedural settings are recommended.",
-     "why": "For ED sedation, the drug matters less than the setup: capnography on every patient, reversal agents (naloxone, flumazenil) and airway equipment at the bedside, and a full-stomach plan for patients on semaglutide or tirzepatide. Pharmacists can build these checks into the sedation order set."
-    },
-    {
-     "topic": "Sepsis / Beta-lactam infusion",
-     "study_type": "Systematic review (GRADE-appraised, 19 RCTs)",
-     "takeaway": "Extended or continuous beta-lactam infusion probably slightly lowers sepsis mortality and improves cure",
-     "title": "Intermittent versus continuous infusion: the role of infusion rate of beta-lactam antibiotics in sepsis and septic shock - a narrative review with GRADE-informed appraisal.",
-     "journal": "Eur J Clin Pharmacol",
-     "pub_date": "Dec 2026",
-     "population": "19 RCTs, 10 systematic reviews and 1 guideline on prolonged beta-lactam infusion in adults with sepsis, 2005–May 2026",
-     "pmid": "43120126",
-     "summary": "No single trial, including the 7,202-patient BLING III (90-day mortality 24.9% vs 26.8%), was significant on its primary analysis. A Bayesian meta-analysis of 18 trials estimated a mortality RR of 0.86 (95% credible interval 0.72–0.98), while a frequentist pooling of 11 trials was borderline (RR 0.94, 95% CI 0.88–1.01). Clinical cure improved consistently (RR 1.16–1.42). Certainty was moderate for mortality and cure, and the evidence covers almost only meropenem and piperacillin-tazobactam.",
-     "why": "Give the first dose as a full-dose bolus (IV push or 30-minute infusion) in the ED, then start extended infusion (e.g., piperacillin-tazobactam 4.5 g over 4 hours every 8 hours) for maintenance. Watch Y-site compatibility and dedicated line needs when patients board."
-    },
-    {
-     "topic": "Hemostasis / 4F-PCC dosing",
-     "study_type": "Retrospective pre-post cohort",
-     "takeaway": "A 1,000-unit fixed 4F-PCC dose controlled cardiac surgery bleeding as well as 1,500 units and saved about $900",
-     "title": "Four-Factor Prothrombin Complex Concentrate Dosing for Perioperative Bleeding in Cardiac Surgery Using Cardiopulmonary Bypass.",
-     "journal": "J Cardiothorac Vasc Anesth",
-     "pub_date": "Oct 2026",
-     "population": "341 adults given intraoperative 4F-PCC during cardiac surgery on bypass (154 at 1,000 IU, 187 at 1,500 IU), 1 US center, 2024–2025",
-     "pmid": "43126789",
-     "summary": "Successful hemostasis (no re-exploration, repeat 4F-PCC or non-RBC transfusion 1–24 hours later) occurred in 74.7% with 1,000 IU and 74.9% with 1,500 IU (adjusted difference −0.2%, 95% CI −9.0 to 8.5), meeting the 10% noninferiority margin. Chest tube output at 6 and 24 hours didn't differ, and total hemostatic cost was $885 lower per patient with the smaller dose. Anticoagulation reversal cases were excluded.",
-     "why": "Adds to the fixed-dose 4F-PCC literature used for warfarin reversal in the ED (commonly 1,000–1,500 units, with 2,000 units for ICH in some protocols). Lower fixed doses may suffice in some settings, but this cohort didn't study reversal, so keep INR- or protocol-based dosing for warfarin bleeds."
-    },
-    {
-     "topic": "Acute pain / Cancer pain",
-     "study_type": "Clinical review (NEJM)",
-     "takeaway": "NEJM review lays out a syndrome-based framework for cancer pain with practical opioid and adjuvant guidance",
-     "title": "Comprehensive Cancer Pain Management.",
-     "journal": "N Engl J Med",
-     "pub_date": "Dec 2026",
-     "population": "Review of assessment, pain syndromes and pharmacologic, integrative and interventional treatment of cancer pain",
-     "pmid": "43125612",
-     "summary": "The authors present an updated taxonomy of cancer pain syndromes from tumor involvement, cancer treatment and procedures. Management starts with assessing the mechanism, function, psychosocial factors and barriers to care. The review gives practical guidance on opioid prescribing and risk mitigation, adjuvant analgesics, integrative therapies and interventional procedures for refractory pain.",
-     "why": "Cancer pain crises are common ED visits. Pharmacists can calculate rescue doses from the patient's home regimen (often 10–20% of total daily opioid), avoid naive starting doses in tolerant patients, add steroids for bone or nerve compression pain, and coordinate a bowel regimen and naloxone at discharge."
-    },
-    {
-     "topic": "Pharmacist-led care / Diabetes",
-     "study_type": "Prospective controlled study",
-     "takeaway": "Pharmacist-led care with continuous glucose monitors cut HbA1c 2.4 points more than usual care in uninsured patients",
-     "title": "Addressing Disparities in Diabetes Care: Integrating Continuous Glucose Monitors and Pharmacist Medication Management for Uninsured Racial Minority Patients.",
-     "journal": "Am J Health Syst Pharm",
-     "pub_date": "Dec 2026",
-     "population": "Uninsured adults from racial minority groups with uncontrolled insulin-treated type 2 diabetes (HbA1c 8% or higher), 1 internal medicine clinic in Charlotte, NC, vs EHR-matched usual-care controls",
-     "pmid": "43121142",
-     "summary": "Clinical pharmacists used CGM data to run comprehensive medication management. At 6 months, mean HbA1c fell from 11.7% to 8.3% in the intervention group vs 10.4% to 9.5% in controls (adjusted difference −2.4 points, 95% CI −3.5 to −1.3). Medication adherence rose 23% and quality of life and satisfaction trended better. Controls were identified retrospectively, so the comparison isn't randomized.",
-     "why": "Uninsured patients with very high HbA1c often use the ED for hyperglycemia and DKA. ED pharmacists can link them to pharmacist-run clinics or assistance programs at discharge, since this model shows large gains when access barriers are removed."
     }
    ]
   }
