@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2026-12-16",
+   "window": "Dec 15, 2026",
+   "note": "A thin Tuesday window with no ED drug RCTs and nothing pharmacotherapy-focused in the big general journals, so this issue runs short at 7 picks rather than padding. The EM items are a 16-year UK poison center review of high-dose insulin therapy, an AEM study of who gets bystander naloxone, a TTM2 analysis of the pathogens behind infections after cardiac arrest and a pediatric ED review of UTI antibiotic choices. A Lancet Microbe ICU study of antifungals driving Candida resistance, a comparison of vancomycin AUC calculators and a health-system HIT treatment pathway round it out.",
+   "bottom_line": [
+    "UK poison center data show high-dose insulin doses for beta-blocker and calcium channel blocker poisoning tripled over 16 years (median 6.3 units/kg/h by 2024, up to 30), with hypoglycemia in 12% and hypokalemia in 7%. Escalate insulin for refractory shock but run dextrose and potassium protocols alongside it, with glucose checks every 15–30 minutes early on.",
+    "Black patients with opioid overdose were less likely than White patients to get naloxone from a bystander (25% vs 38%) and more often waited for EMS. Hand naloxone kits directly to patients and families at ED discharge rather than only writing a prescription.",
+    "After out-of-hospital cardiac arrest, 35% of TTM2 patients developed pneumonia and 10% sepsis; S. aureus was the single most common pathogen and Gram-negatives dominated overall. Empiric regimens for post-arrest pneumonia should cover both, then narrow quickly on cultures."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology / High-dose insulin",
+     "study_type": "Retrospective poison center review (16 years)",
+     "takeaway": "Use of high-dose insulin for cardiotoxic poisoning rose 10-fold in the UK, with doses climbing to a median 6.3 units/kg/h",
+     "title": "A sixteen-year retrospective review of enquiries to the National Poisons Information Service involving high-dose insulin euglycaemic therapy.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "787 patients given high-dose insulin euglycemic therapy reported by UK hospitals to the National Poisons Information Service, 2009–2024 (median age 48, 29 children)",
+     "pmid": "43191095",
+     "summary": "Yearly cases grew from 10 in 2009 to 102 in 2023, most involving several drugs, chiefly beta-blockers (51%), dihydropyridine calcium channel blockers (40%) and non-dihydropyridines (17%). The median insulin rate rose from 2 to 6.3 units/kg/h over the period, 5% of patients got more than 10 units/kg/h, and dihydropyridine poisonings got far higher doses (median 10) than beta-blocker or non-dihydropyridine cases (2). Hypoglycemia occurred in 12%, hypokalemia in 7% and rebound hyperkalemia after stopping in 1%. Poison center data can't link dose to outcome.",
+     "why": "Most ED order sets start at a 1 unit/kg bolus and 1 unit/kg/h, titrating up to about 10 units/kg/h for persistent shock; pharmacists should prepare concentrated insulin (for example, 1 or 10 units/mL) to limit fluid volume, run dextrose at about 0.5 g/kg/h with hourly or more frequent glucose checks, and replace potassium below about 3.0–3.5. The authors note the higher doses in amlodipine-type poisoning may be chasing vasodilatory shock, where vasopressors matter as much as insulin."
+    },
+    {
+     "topic": "Toxicology / Naloxone access",
+     "study_type": "Retrospective cohort (4 urban EDs)",
+     "takeaway": "Black overdose patients were less likely than White patients to get naloxone from bystanders and more often relied on EMS",
+     "title": "Racial Disparities in Naloxone Administration: A Retrospective Cohort Study.",
+     "journal": "Acad Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "511 ED encounters for suspected opioid overdose treated with naloxone (48% Black, 71% male, median age 43.5), 4 urban EDs in 1 US health system, Jul 2023–Jan 2025",
+     "pmid": "43188364",
+     "summary": "Bystanders gave naloxone in 31% of encounters, EMS in 64% and ED clinicians in 23%, with some patients getting it from more than one source. Black patients got bystander naloxone less often than White patients (24.5% vs 38.3%) and EMS naloxone more often (55.1% vs 38.2%). The study used chart and available EMS records and couldn't measure naloxone ownership or why bystanders didn't act.",
+     "why": "Every minute waiting for EMS matters in an opioid overdose. ED pharmacists can push for leave-behind naloxone kits handed to patients and companions at discharge (not just a prescription that may go unfilled), teach the family how to use the nasal spray and link to community distribution programs in the neighborhoods these patients come from."
+    },
+    {
+     "topic": "Resuscitation / Post-arrest infections",
+     "study_type": "RCT post hoc analysis (TTM2)",
+     "takeaway": "A third of cardiac arrest survivors got pneumonia, with S. aureus the top single pathogen and Gram-negatives most common overall",
+     "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
+     "journal": "Resuscitation",
+     "pub_date": "Dec 2026",
+     "population": "1,861 comatose adults after out-of-hospital cardiac arrest randomized to 33°C hypothermia or normothermia in the international TTM2 trial",
+     "pmid": "43192622",
+     "summary": "Sepsis or septic shock was diagnosed in 10% (182) and pneumonia in 35% (652) using criteria defined before the trial. A clinically relevant blood culture pathogen was found in 42% of the sepsis cases and a relevant respiratory pathogen in 63% of the pneumonia cases. S. aureus was the most frequent single organism, while Gram-negative bacteria made up the largest share of positive cultures. Sampling was at each site's discretion, so the true infection rate and spectrum may differ.",
+     "why": "Aspiration around the arrest and intubation makes early pneumonia common in post-arrest patients boarding in the ED. Prophylactic antibiotics aren't standard (in ANTHARTIC, 2 days of amoxicillin-clavulanate cut early ventilator pneumonia without changing survival), but when infection is suspected, send respiratory and blood cultures first and choose empiric coverage that handles S. aureus and Gram-negatives, adding MRSA coverage based on nasal PCR and local rates."
+    },
+    {
+     "topic": "Antimicrobial stewardship / Pediatric UTI",
+     "study_type": "Retrospective cohort (pediatric ED)",
+     "takeaway": "One in five pediatric ED UTI prescriptions broke local guidelines, mostly the wrong drug for simple cystitis",
+     "title": "Guideline adherence of antibiotic prescriptions for urinary tract infections in a pediatric emergency department: a retrospective cohort study.",
+     "journal": "BMC Pediatr",
+     "pub_date": "Sep 2026",
+     "population": "358 children (median age 34 months, 71% female) with a clinical UTI diagnosis and urine culture, randomly sampled from 1,029 visits, 1 tertiary pediatric ED in Montreal, 2022",
+     "pmid": "43188122",
+     "summary": "Overall, 20.9% of empiric prescriptions didn't follow the hospital guideline for drug or dose. The problem was concentrated in cystitis, where 61.5% were inappropriate, compared with 6.1% for pyelonephritis. In 83% of inappropriate prescriptions the issue was the antibiotic chosen rather than the dose. Being single-center, the specific drug errors reflect that hospital's guideline and antibiogram.",
+     "why": "Simple cystitis is where prescribers most often reach for a broader agent than needed. ED pharmacists can build UTI order sets that default to the narrowest agent the local antibiogram supports (often cephalexin) with weight-based dosing and a short course, and use culture callbacks to change or stop therapy."
+    },
+    {
+     "topic": "Infectious disease / Antifungal resistance",
+     "study_type": "Prospective multicenter cohort (CandiRes)",
+     "takeaway": "Even short antifungal courses in ICU patients shifted Candida species and raised fluconazole and echinocandin MICs",
+     "title": "Effect of antifungal exposure on Candida species distribution and antifungal susceptibility in critically ill patients in UK intensive care units (CandiRes): a prospective, multicentre cohort study.",
+     "journal": "Lancet Microbe",
+     "pub_date": "Dec 2026",
+     "population": "306 adults on IV antibiotics with at least one invasive candidiasis risk factor, 11 ICUs in 4 English hospitals, Jan 2022–Mar 2023",
+     "pmid": "43192599",
+     "summary": "Forty percent got systemic antifungals, mostly echinocandins, for a median of 8 days, and 84% were colonized with Candida during follow-up. Azole exposure reduced colonization overall, but echinocandin-exposed patients kept carrying N. glabratus and C. parapsilosis. A 4-fold or greater fluconazole MIC rise occurred in 18% of azole-exposed isolate series vs none unexposed, and anidulafungin MICs rose in 7% of echinocandin-exposed series vs none; 3 of 60 echinocandin-exposed series became intermediate or resistant. Sequencing showed these were the patient's own strains evolving, not new arrivals.",
+     "why": "Empiric antifungals are often started for septic ICU or boarding patients with lines, TPN or broad antibiotics, then left running. Antifungal stewardship matters as much as antibacterial: reserve empiric echinocandins for patients at real risk who are getting sicker, use beta-D-glucan and cultures to stop them early, and pick the narrowest agent once species and susceptibilities return."
+    },
+    {
+     "topic": "Antimicrobial dosing / Vancomycin AUC",
+     "study_type": "Prospective PK comparison",
+     "takeaway": "Free online calculators estimated vancomycin AUC from a single trough as well as or better than paid Bayesian software",
+     "title": "Predictive Performance of Free Calculators and Licensed Bayesian Software for Trough-Only Vancomycin Area Under the Curve Estimation.",
+     "journal": "Ther Drug Monit",
+     "pub_date": "Dec 2026",
+     "population": "22 non-critically ill adults (median age 72.5, median dose 2,000 mg/day) with 5 vancomycin levels each, 1 center",
+     "pmid": "43191214",
+     "summary": "A reference AUC from 5 levels (trapezoidal method) was compared with trough-only estimates from three free web calculators (VancoPK, ClinCalc, VancoCalc) and two licensed Bayesian programs (DoseMeRx, PrecisePK). VancoPK and ClinCalc had the smallest errors (mean absolute error about 34–37 mg·h/L) and put 82–91% of patients in the right therapeutic category, vs 68–76% for the licensed programs, which showed biases of about 50 mg·h/L in opposite directions. The sample was small and excluded critically ill patients.",
+     "why": "Hospitals without Bayesian software can still move from trough targets to AUC-guided dosing (goal AUC 400–600) using a free calculator and one trough, as long as a second level is drawn when the estimate lands near a cutoff. The ED's job is unchanged: a weight-based loading dose (about 20–25 mg/kg) so the maintenance calculations start from therapeutic levels."
+    },
+    {
+     "topic": "Anticoagulation / Heparin-induced thrombocytopenia",
+     "study_type": "Pre-post multicenter cohort (9 hospitals)",
+     "takeaway": "A system HIT pathway cut IV direct thrombin inhibitor costs by about half and nudged more patients onto DOACs",
+     "title": "Evaluation of the implementation of a heparin-induced thrombocytopenia (HIT) pathway on medication use and patient outcomes.",
+     "journal": "J Pharm Technol",
+     "pub_date": "Dec 2026",
+     "population": "69 adults with suspected or confirmed HIT on non-heparin anticoagulants (33 before, 36 after the pathway), 9 UPMC hospitals, Aug 2020–Sep 2021",
+     "pmid": "43189370",
+     "summary": "After the pathway launched, median direct thrombin inhibitor duration fell from 9 to 7 days and initial DOAC use rose from 12% to 25%, but neither change was statistically significant. Median IV DTI cost per patient dropped from about $1,567 to $829, which was significant. Thrombosis remained common (58% vs 39%) and major bleeding was the same (3 patients in each group). Discharge on warfarin and VTE predicted longer DTI use. The study is small and underpowered for clinical outcomes.",
+     "why": "When HIT is suspected in the ED (a 4T score of 4 or more), stop all heparin including flushes and heparin-coated lines, send an anti-PF4 test and start a non-heparin anticoagulant rather than nothing. Argatroban (reduced starting doses in hepatic dysfunction or critical illness) suits unstable patients, while ASH guidelines support a DOAC such as rivaroxaban for stable patients, which avoids days of drip titration."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "window": "Dec 14, 2026",
    "note": "A better Monday window with two ED drug RCTs: PEITHO-3 in the Lancet, testing reduced-dose alteplase in intermediate-risk PE, and a three-arm French trial of insulin-dextrose, nebulized salbutamol or both for ED hyperkalemia. The other EM items are a 4,500-patient cohort on head CT in older anticoagulated fall patients, a JAMA Network Open study of early discharge for PE in pregnancy and a San Francisco series on 3-day methadone bridging. A review of precision beta-lactam dosing, a JAMA Network Open study of prescriber beliefs and prolonged opioid use, and a community pharmacist MOUD maintenance model round out 8 picks.",
@@ -1101,114 +1197,6 @@
      "pmid": "43138018",
      "summary": "Six events (nausea, vomiting, diarrhea, pancreatitis, thyroid and gallbladder) were compared across the class. Eight of 30 drug–event pairs were signals at first, but only 4 survived after collapsing clusters of near-identical reports. Semaglutide and gallbladder events was the most stable (reporting OR 3.64, falling to 2.54 after de-duplication), and liraglutide's thyroid signal shrank from 16.7 to 6.3. Tirzepatide nausea and vomiting and semaglutide diarrhea and pancreatitis signals didn't hold.",
      "why": "In a patient on semaglutide with right upper quadrant pain, think biliary colic or cholecystitis, not just GI side effects, especially after rapid weight loss. The broader lesson for appraising safety claims: FAERS signals are hypothesis-generating, and duplicate or templated reports can inflate them."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "window": "Dec 3, 2026",
-   "note": "No ED drug RCTs this window. The headliner is the Lancet ROCKet trial of perioperative ketamine, joined on the EM side by an Australian series of retatrutide toxicity from online purchases, a post-arrest oxygen meta-analysis, a review of abrupt vs tapered steroid stops in septic shock, nitrous oxide sedation for ED abscess drainage and a pediatric poisoning series dominated by ADHD medication errors. The CEFMEC cefmetazole vs meropenem RCT and a French PEN-FAST delabeling study round out 8 picks.",
-   "bottom_line": [
-    "In 4,831 surgical patients, a 72-hour low-dose ketamine infusion didn't prevent chronic post-surgical pain (22.6% vs 24.6%) but doubled psychotomimetic effects (28% vs 13%). Keep ketamine for acute opioid-sparing analgesia, and expect about 1 in 4 patients to have dysphoria or hallucinations even at low infusion rates.",
-    "Retatrutide isn't approved anywhere, yet 16 young adults who bought it online presented with protracted vomiting, ketoacidosis, hepatotoxicity or anaphylaxis, mostly after 10-fold dosing errors. Ask about online 'research peptides' and GLP-1 products in any young patient with unexplained prolonged vomiting.",
-    "Low-risk penicillin allergy labels (PEN-FAST 2 or below) were removed after a direct challenge in 97% of challenged inpatients, with only 2 mild delayed reactions. Scoring the label in the ED can get septic patients a first-line beta-lactam instead of vancomycin or aztreonam."
-   ],
-   "articles": [
-    {
-     "topic": "Toxicology / Unapproved peptides",
-     "study_type": "Case series (2 toxicology services)",
-     "takeaway": "Online-bought retatrutide caused prolonged vomiting, ketoacidosis, liver injury and anaphylaxis, often after 10-fold dosing errors",
-     "title": "Retatrutide toxicity from online purchases prior to approval for human use: a case series.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "16 patients (median age 31, 11 female) with retatrutide toxicity, 2 tertiary toxicology services in Australia, Feb–Oct 2026",
-     "pmid": "43130599",
-     "summary": "Every patient had bought the product online, and 11 cases were overdoses, most commonly about 10 times the intended dose from an administration error. Vomiting (12), abdominal pain (11) and diarrhea (7) dominated, and 3 patients arrived with ketoacidosis. Most needed antiemetics and IV fluids, with a median stay of 24 hours (range 2–125). One patient went to the ICU with severe anaphylaxis, one developed hepatotoxicity (peak ALT 1,444 U/L) and one had an acute inflammatory reaction, which the authors partly attribute to impurities.",
-     "why": "Retatrutide (a GIP/GLP-1/glucagon triple agonist) is still investigational, and 'research peptide' vials come with unclear concentrations and unit confusion. In the ED, ask about online weight-loss products, check glucose, ketones, electrolytes and LFTs, treat with antiemetics and fluids, and plan for prolonged symptoms given its long half-life; report cases to poison control and FDA MedWatch."
-    },
-    {
-     "topic": "Acute pain / Ketamine",
-     "study_type": "RCT (multicenter, placebo-controlled)",
-     "takeaway": "A 72-hour low-dose ketamine infusion didn't prevent chronic post-surgical pain and doubled psychotomimetic side effects",
-     "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
-     "journal": "Lancet",
-     "pub_date": "Dec 2026",
-     "population": "4,831 adults at risk of chronic pain having major noncardiac surgery (abdominal, thoracic, joint replacement, spine), 36 hospitals in Australia, New Zealand and Hong Kong, 2017–2025",
-     "pmid": "43132082",
-     "summary": "Patients got ketamine 0.5 mg/kg before incision and then 0.125 mg/kg per hour for up to 72 hours, or matching saline. Chronic post-surgical pain or death at 3 months occurred in 22.6% vs 24.6% (RR 0.91, 95.1% CI 0.83–1.01), and moderate or severe chronic pain in 14.9% vs 16.4%, both short of the 25% relative reduction the trial aimed for. Psychotomimetic effects occurred in 28.0% vs 13.0% (RR 2.15), and clinicians stopped the infusion early in 17% vs 7.6%. Major complications, readmission and reoperation didn't differ.",
-     "why": "Removes chronic-pain prevention as a reason to run long ketamine infusions in admitted or boarding patients. Ketamine's ED role is unchanged: subdissociative doses (about 0.1–0.3 mg/kg IV given over 10–15 minutes) for opioid-sparing acute analgesia. Warn patients about dysphoria and hallucinations, which affected more than 1 in 4 even at this low infusion rate."
-    },
-    {
-     "topic": "Resuscitation / Post-arrest oxygen",
-     "study_type": "Systematic review & meta-analysis (11 RCTs)",
-     "takeaway": "Conservative oxygen targets after cardiac arrest didn't lower mortality or improve neurologic recovery",
-     "title": "Conservative versus liberal oxygen therapy after cardiac arrest: an updated systematic review and meta-analysis of randomized controlled trials.",
-     "journal": "Front Med (Lausanne)",
-     "pub_date": "Nov 2026",
-     "population": "11 RCTs (12 reports), 4,102 patients resuscitated from cardiac arrest, searched through July 2026",
-     "pmid": "43128829",
-     "summary": "Conservative oxygen therapy didn't reduce all-cause mortality (RR 0.96, 95% CI 0.84–1.11; low certainty) or improve favorable neurologic outcome (RR 1.01). Results were similar in the 3 trials dedicated to cardiac arrest (mortality RR 1.05). ICU stay was about 4.5 hours shorter with conservative targets, but hypoxemic episodes trended more frequent (RR 1.75, 95% CI 0.93–3.30). An apparent benefit in smaller, less direct trials wasn't seen in the large arrest trials.",
-     "why": "After ROSC, aim for a normal saturation range (about 92–98%) and avoid both hypoxemia and prolonged 100% FiO2, rather than chasing very low targets. For post-arrest patients boarding in the ED, the bigger drug priorities are still avoiding hypotension (MAP of 65 or more with norepinephrine) and adequate sedation and analgesia on the ventilator."
-    },
-    {
-     "topic": "Shock / Steroid discontinuation",
-     "study_type": "Systematic review & meta-analysis (4 cohorts)",
-     "takeaway": "Stopping hydrocortisone abruptly after septic shock resolved was linked to fewer pressor restarts than tapering",
-     "title": "Abrupt vs gradual discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis.",
-     "journal": "J Clin Anesth",
-     "pub_date": "Dec 2026",
-     "population": "4 retrospective cohort studies, 925 adults with septic shock (460 abrupt stop, 465 gradual taper)",
-     "pmid": "43131978",
-     "summary": "Abrupt discontinuation was associated with lower odds of restarting vasopressors (OR 0.41, 95% CI 0.28–0.59) and a shorter ICU stay (about 2.7 days), with no significant difference in hospital mortality (OR 1.30, 95% CI 0.75–2.26). Hyperglycemia results were too heterogeneous to interpret. All studies were retrospective with serious risk of bias, so certainty was low to very low and the authors call the findings hypothesis-generating.",
-     "why": "Hydrocortisone (50 mg IV every 6 hours) is often tapered over days out of habit, which isn't supported by comparative data. Either approach is reasonable until RCTs report, but patients on chronic steroids before admission are different: return them to at least their home dose rather than stopping."
-    },
-    {
-     "topic": "Procedural sedation / Nitrous oxide",
-     "study_type": "Before–after cohort",
-     "takeaway": "Nitrous oxide let the ED drain most pilonidal abscesses, cutting length of stay from 22 hours to 3",
-     "title": "Nitrous oxide sedation for pilonidal abscess drainage in the emergency department.",
-     "journal": "Dan Med J",
-     "pub_date": "Nov 2026",
-     "population": "230 adults having pilonidal abscess incision and drainage (112 before, 118 after implementation), Copenhagen University Hospital, Denmark",
-     "pmid": "43129971",
-     "summary": "Before May 2023, drainage was done under general anesthesia; afterward, nitrous oxide sedation in the ED was offered. ED drainage rose from 0.9% to 55% of procedures, and 98% of intended nitrous oxide procedures were completed. Successful drainage without re-incision at 30 days was similar (95.5% vs 94.9%), readmissions didn't change, and median length of stay fell from 22 hours to 3. There was no randomization or safety outcome reporting beyond completion.",
-     "why": "Inhaled nitrous oxide (typically a 50% mix with oxygen, patient-controlled) needs no IV, wears off within minutes and pairs well with local anesthetic infiltration. Screen for contraindications (pneumothorax, bowel obstruction, recent eye or ear surgery, B12 deficiency, early pregnancy) and use scavenging; it's a useful option for EDs looking to cut OR time for minor procedures."
-    },
-    {
-     "topic": "Toxicology / Pediatric medication errors",
-     "study_type": "Retrospective case series (10 years)",
-     "takeaway": "In school-age children, most drug poisonings were dosing errors, mainly with ADHD medications",
-     "title": "Poisoning exposures in primary/elementary aged school children reported to a regional toxicology service.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "195 ED toxicology consultations for children aged 7–11, Hunter Area Toxicology Service, Australia, over 10 years",
-     "pmid": "43130607",
-     "summary": "Pharmaceuticals were involved in 110 consultations (56%), and 58% of those were therapeutic administration errors. ADHD medications accounted for 70% and psychotropics 15% of the drugs involved in errors. Four children needed benztropine for antipsychotic-related dystonia. Overall, 30% were admitted, 6% transferred and 3% went to the ICU, though most effects were minor.",
-     "why": "Double doses of stimulants (dexamfetamine, lisdexamfetamine) mostly cause agitation, tachycardia and hypertension, managed with observation and benzodiazepines if needed. Acute dystonia from risperidone or similar drugs responds to diphenhydramine (about 1 mg/kg IV, max 50 mg) or benztropine. At discharge, suggest one designated person gives doses and a pill organizer or dosing log."
-    },
-    {
-     "topic": "Infectious disease / ESBL bacteremia",
-     "study_type": "RCT (open-label, noninferiority)",
-     "takeaway": "Cefmetazole was noninferior to meropenem for 30-day mortality in ESBL E. coli bloodstream infection",
-     "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial.",
-     "journal": "Lancet Infect Dis",
-     "pub_date": "Dec 2026",
-     "population": "199 adults (median age 82) with cefmetazole-susceptible ESBL-producing E. coli bacteremia, 27 hospitals in Japan, 2022–2025",
-     "pmid": "43132089",
-     "summary": "Patients were randomized within 72 hours of blood culture to cefmetazole or meropenem, each 1 g IV every 8 hours for 5–14 days. Thirty-day mortality was 2% with cefmetazole vs 5% with meropenem (risk difference −3.2 points, upper 97.5% bound 2.4), meeting both the 10-point and the stricter 5-point noninferiority margins. Only one possibly drug-related adverse event (liver injury) occurred. Few patients were critically ill, and most infections were likely urinary.",
-     "why": "Unlike piperacillin-tazobactam in MERINO, a cephamycin held up against a carbapenem, supporting carbapenem-sparing definitive therapy for stable patients. Cefmetazole isn't available in the US and cefoxitin data are limited, so for ED septic shock with ESBL risk, a carbapenem stays the empiric choice; the stewardship win comes with de-escalation once susceptibilities return."
-    },
-    {
-     "topic": "Antimicrobial stewardship / Penicillin allergy",
-     "study_type": "Retrospective multicenter cohort",
-     "takeaway": "PEN-FAST-guided challenges removed 97% of low-risk penicillin allergy labels in inpatients, with no anaphylaxis",
-     "title": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study.",
-     "journal": "Int J Antimicrob Agents",
-     "pub_date": "Dec 2026",
-     "population": "163 hospitalized adults (median age 71, 84% with active infection) with a penicillin allergy label, 8 French infectious diseases teams, Mar 2024–Oct 2025",
-     "pmid": "43132143",
-     "summary": "PEN-FAST classified 69% as low risk (score 2 or below), though two added PEN-FAST+ criteria reclassified a quarter of those to higher risk. Penicillin challenge was done in 62 low-risk patients, mostly at full dose and often IV. Two mild delayed reactions (3.2%) occurred and no anaphylaxis; 97% of challenged low-risk patients and 40% of the whole cohort were delabeled.",
-     "why": "Penicillin labels push septic patients toward vancomycin, aztreonam or fluoroquinolones. ED pharmacists can take a specific reaction history and score PEN-FAST at the first antibiotic order, give cefazolin or a dissimilar-side-chain cephalosporin regardless of a low-risk label, and refer for a direct oral amoxicillin challenge once the patient is stable."
     }
    ]
   }
