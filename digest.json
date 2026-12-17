@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-17",
+   "window": "Dec 16, 2026",
+   "note": "A stronger Wednesday window led by REMAP-CAP in the Lancet, the first RCT of oseltamivir in critically ill influenza, which found no benefit and a signal of harm. The other EM items are a JAMA Network Open head-to-head of the two US 4F-PCC products for factor Xa inhibitor bleeding (now that andexanet is off the US market), a ToxIC registry look at rivastigmine for antimuscarinic delirium, a 10,500-patient prehospital RSI vs sedation-only intubation cohort, a meta-analysis of antipsychotics for acute agitation and a tenecteplase vs alteplase cohort before thrombectomy. A fentanyl test strip RCT and an AmpC carbapenem-sparing stewardship study round out 8 picks.",
+   "bottom_line": [
+    "In REMAP-CAP, 5 or 10 days of oseltamivir in critically ill flu patients on organ support didn't help and trended toward more deaths at 90 days (about 20% vs 14%, 98% probability of harm). It's open-label and small, and guidelines haven't changed yet, so keep giving it to ICU-bound flu patients for now, but expect this to be debated and watch for updated IDSA guidance.",
+    "Kcentra and Balfaxar gave the same 69% good-or-excellent hemostasis in 398 factor Xa inhibitor bleeds, with no significant difference in clots (5% vs 2%). With andexanet withdrawn from the US market, either 4F-PCC on formulary is a reasonable choice; the priority is getting it in fast.",
+    "Rivastigmine, used for antimuscarinic delirium during physostigmine shortages, wasn't linked to less intubation or rhabdomyolysis, while physostigmine-treated patients had lower observed intubation rates. Keep physostigmine as the antidote of choice when available and use benzodiazepines for agitation otherwise."
+   ],
+   "articles": [
+    {
+     "topic": "Anticoagulant reversal / Factor Xa inhibitors",
+     "study_type": "Retrospective multicenter cohort",
+     "takeaway": "Kcentra and Balfaxar worked equally well for factor Xa inhibitor bleeding, with similar clot rates",
+     "title": "Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor-Associated Coagulopathy.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "398 adults (median age 77) given 4F-PCC (194) or 4F-PCC-lans (204) for factor Xa inhibitor major bleeding or before urgent procedures, 3 US academic medical centers, Jan 2024–Aug 2025",
+     "pmid": "43197441",
+     "summary": "Good or excellent hemostasis within 24 hours (modified Sarode criteria for brain bleeds, hemoglobin and transfusion criteria otherwise) was reached in 69% with both products (OR 0.97, 95% CI 0.62–1.50), and the result held after adjusting for site (aOR 0.79, 95% CI 0.30–2.07) and in the one hospital that used both. Thromboembolic events within 7 days occurred in 5% with 4F-PCC vs 2% with 4F-PCC-lans (OR 2.43, 95% CI 0.74–8.03). Product choice was largely set by hospital and confidence intervals were wide, so the study can't prove equivalence.",
+     "why": "With andexanet withdrawn in the US, 4F-PCC is the reversal agent for apixaban and rivaroxaban bleeds, and many hospitals now stock Balfaxar instead of Kcentra. ED pharmacists can keep one ready-to-mix protocol (commonly 50 units/kg, or a fixed 2,000 units in many institutions) regardless of brand, and focus on speed: the drug in within minutes of a confirmed bleed, with last dose time and renal function documented."
+    },
+    {
+     "topic": "Critical care / Influenza antivirals",
+     "study_type": "RCT (open-label, Bayesian adaptive platform, REMAP-CAP)",
+     "takeaway": "Oseltamivir didn't help critically ill flu patients and showed a signal of higher 90-day mortality",
+     "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+     "journal": "Lancet",
+     "pub_date": "Dec 2026",
+     "population": "442 patients aged 12 or older with confirmed severe influenza on respiratory or cardiovascular organ support, 139 sites in 18 countries, Mar 2020–Mar 2026",
+     "pmid": "43198583",
+     "summary": "Patients were randomized to 5 days of oseltamivir, 10 days or no antiviral, and recruitment stopped when both oseltamivir arms crossed a prespecified inferiority threshold. Ninety-day mortality was 14% with no antiviral vs 20% with 5 days and 19% with 10 days (adjusted OR about 2.1 for each, 95% credible intervals roughly 1.0–4.6), giving a 98% posterior probability of harm. Reported drug-related adverse events didn't differ. The trial was unblinded, enrolled patients at varying times after symptom onset, and had fewer than 450 patients.",
+     "why": "Oseltamivir 75 mg twice daily is reflexively ordered for every flu patient bound for the ICU, and this is the first randomized test of that habit. One trial with a surprising harm signal isn't enough to stop it, and early outpatient and ward data still support use, but ED pharmacists should expect guidance to be revisited and should avoid extended 10-day courses, which added nothing."
+    },
+    {
+     "topic": "Toxicology / Antimuscarinic delirium",
+     "study_type": "Multicenter registry cohort (ToxIC)",
+     "takeaway": "Rivastigmine for anticholinergic delirium wasn't linked to less intubation or rhabdomyolysis",
+     "title": "Rivastigmine for antimuscarinic toxicity: patterns of use and outcomes from the ToxIC Core Registry.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "1,462 patients with an antimuscarinic toxidrome seen by medical toxicologists (88 given rivastigmine; median age 20 in that group), ToxIC Core Registry, 2021–2025",
+     "pmid": "43196724",
+     "summary": "Rivastigmine was given to 6% of patients, more often after antihistamine or anticholinergic drug exposures (7.8% vs 3.9%). Intubation occurred in 10.2% with rivastigmine vs 11.6% without (OR 0.9, 95% CI 0.4–1.8), and rhabdomyolysis in 5.7% vs 5.2%. Patients given physostigmine had lower observed intubation rates. The registry lacked severity, dose, formulation and timing data, so the comparison can't establish cause.",
+     "why": "Rivastigmine (oral capsules or a transdermal patch) crosses the blood-brain barrier and became a workaround during physostigmine shortages, but this doesn't show it prevents the bad outcomes. Physostigmine (commonly 0.5–1 mg slow IV in adults, repeated as needed, with ECG monitoring and atropine at the bedside) remains first-line for pure antimuscarinic delirium; ED pharmacists can track stock and keep benzodiazepines as the fallback."
+    },
+    {
+     "topic": "RSI / Prehospital airway",
+     "study_type": "Retrospective cohort (national EMS registry)",
+     "takeaway": "Prehospital RSI had higher first-pass success than sedation-only intubation without more hypoxemia or hypotension",
+     "title": "The association between out-of-hospital drug-assisted airway management approach and peri-intubation hypoxemia or hypotension.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "10,571 non-arrest adults intubated with medications during 911 responses (80.5% RSI, 19.5% sedation-assisted), 410 US EMS agencies, 2025 ESO Data Collaborative",
+     "pmid": "43199300",
+     "summary": "First-pass success was 85.8% with RSI vs 70.5% with sedation-only intubation. New or worsening hypoxemia (15.8% vs 18.2%; adjusted RR 0.93, 95% CI 0.79–1.09) and hypotension (12.5% vs 14.1%; aRR 1.01, 95% CI 0.86–1.20) didn't differ, and Bayesian analyses agreed across priors, placing about half the probability within a zone of practical equivalence. Drug choices and doses weren't the focus, and the design is observational.",
+     "why": "Adding a paralytic improves first-pass success without worsening peri-intubation physiology, which echoes ED data. For RSI order sets and EMS protocols, pair a reduced, weight-based induction dose in unstable patients with a full paralytic dose (rocuronium 1.2–1.6 mg/kg or succinylcholine 1.5 mg/kg) rather than relying on sedation alone, and have a pressor ready."
+    },
+    {
+     "topic": "Agitation / Antipsychotics",
+     "study_type": "Systematic review & meta-analysis (placebo-controlled RCTs)",
+     "takeaway": "IM olanzapine, haloperidol and aripiprazole and inhaled loxapine all calmed acute agitation in schizophrenia better than placebo",
+     "title": "A meta-analysis of the comparative efficacy of dopamine blockers versus placebo for agitation in schizophrenia.",
+     "journal": "J Psychopharmacol",
+     "pub_date": "Dec 2026",
+     "population": "Randomized placebo-controlled trials of dopamine blockers for acute agitation in schizophrenia, 5 databases searched",
+     "pmid": "43194447",
+     "summary": "Effect sizes vs placebo were moderate: inhaled loxapine 10 mg (d 0.60), IM olanzapine 10 mg (0.59), IM haloperidol 7.5 mg (0.57), inhaled loxapine 5 mg (0.44) and IM aripiprazole 9.75 mg (0.36). Sublingual asenapine and IV droperidol 10 mg also helped, though few of those patients had schizophrenia. Loxapine, olanzapine and haloperidol reduced rescue benzodiazepine use, and agitation benefit wasn't clearly tied to sedation. The authors note a single dose often doesn't remove the need for more medication.",
+     "why": "For the agitated patient with known psychosis, an IM antipsychotic is a sound first choice, and olanzapine 10 mg or haloperidol 5–10 mg perform similarly. ED pharmacists can build agitation order sets around an adequate first dose, warn against giving IM olanzapine together with a parenteral benzodiazepine, and check QTc and anticholinergic burden when choosing among agents."
+    },
+    {
+     "topic": "Stroke / Thrombolytic choice",
+     "study_type": "Retrospective registry cohort",
+     "takeaway": "Tenecteplase before thrombectomy was linked to better reperfusion than alteplase, with a non-significant rise in brain bleeds",
+     "title": "Tenecteplase versus alteplase before mechanical thrombectomy: associations with reperfusion quality, procedural efficiency, and hemorrhagic outcomes.",
+     "journal": "Neurol Res",
+     "pub_date": "Dec 2026",
+     "population": "356 consecutive patients with large-vessel occlusion stroke given IV lytics then thrombectomy (149 tenecteplase, 207 alteplase), 1 prospectively maintained registry",
+     "pmid": "43198927",
+     "summary": "Stroke severity and workflow times were similar, though tenecteplase patients had more atrial fibrillation and hypertension. Tenecteplase went with shorter puncture-to-reperfusion time (28 vs 35.5 minutes) and more TICI 2C or better reperfusion (86% vs 72%; adjusted OR 1.93, 95% CI 1.05–3.56). Symptomatic ICH was 9.4% vs 5.3% (aOR 1.98, 95% CI 0.77–5.06) and 90-day function was similar. The groups likely span a practice change over time, which confounds the comparison.",
+     "why": "Adds to real-world support for the tenecteplase switch in LVO patients heading to thrombectomy. ED pharmacists should keep the stroke dose (0.25 mg/kg, max 25 mg, single bolus) separate from STEMI dosing and hold BP under 185/110 before and 180/105 after; the bleeding signal here is worth watching but isn't significant."
+    },
+    {
+     "topic": "Toxicology / Harm reduction",
+     "study_type": "RCT (2 syringe service programs)",
+     "takeaway": "Handing out fentanyl test strips didn't reduce nonfatal overdoses, though overdose deaths trended lower",
+     "title": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "pub_date": "Dec 2026",
+     "population": "491 adults aged 18–65 who use unregulated drugs, recruited from 2 syringe service programs in Rhode Island, Sep 2020–Feb 2023, followed 15 months",
+     "pmid": "43197445",
+     "summary": "Participants got about 30 minutes of fentanyl overdose education plus test strip training and supplies, or brief standard overdose education. Nonfatal overdose over 15 months, from self-report plus linked EMS and ED records, was 19.5% with test strips vs 13.7% with control (risk difference 5.9 points, 95% CI −0.6 to 12.4; adjusted HR 1.23, 95% CI 0.75–2.03). Overdose deaths were 68% lower with test strips, but not significantly (aHR 0.32, 95% CI 0.10–1.05). In a supply where fentanyl is already expected, knowing it's present may change little.",
+     "why": "Test strips are cheap and acceptable, but this trial suggests they aren't a substitute for the interventions with stronger evidence. ED discharge kits for people who use drugs should lead with naloxone, advice not to use alone and a buprenorphine offer, with test strips as an add-on rather than the centerpiece."
+    },
+    {
+     "topic": "Antimicrobial stewardship / AmpC organisms",
+     "study_type": "Pre-post quality improvement study",
+     "takeaway": "A microbiology report comment shifted low-risk AmpC bacteremia from carbapenems to ceftriaxone or pip-tazo without treatment failures",
+     "title": "Reducing carbapenem use for low-risk AmpC-producing Enterobacterales: impact of a microbiology comment-based stewardship initiative.",
+     "journal": "Antimicrob Steward Healthc Epidemiol",
+     "pub_date": "2026",
+     "population": "56 adults with bloodstream infection from low-risk AmpC-producing Enterobacterales (25 before, 31 after), Island Health, British Columbia, 2021–2024",
+     "pmid": "43195291",
+     "summary": "The lab changed its culture report comment on inducible AmpC resistance in February 2023. Definitive ceftriaxone or piperacillin-tazobactam use rose from 5.0% to 45.8% (adjusted OR 17.7, 95% CI 1.9–162.6). No patient needed retreatment for the same organism, and no ceftriaxone or piperacillin-tazobactam resistance appeared within 30 days. The study is small and single-region, with too few events to judge safety precisely.",
+     "why": "IDSA guidance already says organisms with low inducible AmpC risk (such as Serratia marcescens, Morganella morganii and Providencia) can be treated by their susceptibilities, while Enterobacter cloacae, Klebsiella aerogenes and Citrobacter freundii favor cefepime. Pharmacists doing ED culture callbacks can use that split to avoid reflexive carbapenems, and lobby their lab for clear report comments."
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "window": "Dec 15, 2026",
    "note": "A thin Tuesday window with no ED drug RCTs and nothing pharmacotherapy-focused in the big general journals, so this issue runs short at 7 picks rather than padding. The EM items are a 16-year UK poison center review of high-dose insulin therapy, an AEM study of who gets bystander naloxone, a TTM2 analysis of the pathogens behind infections after cardiac arrest and a pediatric ED review of UTI antibiotic choices. A Lancet Microbe ICU study of antifungals driving Candida resistance, a comparison of vancomycin AUC calculators and a health-system HIT treatment pathway round it out.",
@@ -1113,90 +1221,6 @@
      "pmid": "43140309",
      "summary": "In obesity-related HFpEF, GLP-1-based drugs improved KCCQ symptom scores by about 7 points, 6-minute walk distance by about 18 m and body weight by about 10 percentage points. Worsening heart failure events favored treatment but were too differently defined to pool. In HFrEF, mostly liraglutide and albiglutide data, results were limited and inconsistent. The authors caution against extending the findings to all GLP-1 agents.",
      "why": "More HFpEF patients will arrive on semaglutide or tirzepatide. In the ED, think about volume depletion and AKI from GI side effects, delayed gastric emptying before sedation or RSI, and whether to hold doses during acute illness; don't stop them reflexively for a heart failure admission."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "window": "Dec 4, 2026",
-   "note": "A very thin Friday window with no ED drug RCTs and almost nothing pharmacotherapy-related from the core EM journals, so this issue runs short at 6 picks rather than padding. The EM-side items are a Madrid sepsis-code cohort on early ID input and de-escalation, an RCT of analgesia-heavy light sedation vs propofol deep sedation in older endoscopy patients and a Swedish GI bleeding cohort. A JAMA Network Open opioid taper vs buprenorphine switch study, an Annals of Pharmacotherapy vancomycin SCr-rounding analysis and a GLP-1 FAERS study round it out.",
-   "bottom_line": [
-    "In septic patients, an ID specialist assessment within 12 hours of a sepsis code was linked to about 2.7 times the odds of de-escalating antibiotics by day 5, even when cultures were negative. ED pharmacists can build a 48–72 hour antibiotic review into sepsis order sets so the broad empiric regimen doesn't run on autopilot through boarding.",
-    "Rounding a low serum creatinine up to 1.0 mg/dL made Bayesian software overestimate vancomycin AUC by about 65% and recommend a third less drug than levels supported. Use the measured creatinine for the first estimate in older adults, then correct with levels.",
-    "In older patients, a remifentanil-based light sedation approach cut desaturation from 10% to 4% vs propofol deep sedation, with a third of the propofol. Leaning on analgesia and titrating sedatives down is a useful principle for frail ED sedation patients too."
-   ],
-   "articles": [
-    {
-     "topic": "Sepsis / Antimicrobial de-escalation",
-     "study_type": "Propensity-matched cohort",
-     "takeaway": "Early ID specialist input after a sepsis code was linked to far more antibiotic de-escalation by day 5",
-     "title": "Early Infectious Diseases Specialist Involvement and Antimicrobial De-escalation in a Sepsis Code Program: A Propensity Score-Matched Cohort Study.",
-     "journal": "Open Forum Infect Dis",
-     "pub_date": "Dec 2026",
-     "population": "1,546 adults with a correctly activated sepsis code (412 matched pairs with vs without ID assessment within 12 hours), 1 tertiary hospital in Madrid, Spain",
-     "pmid": "43135350",
-     "summary": "About a quarter of patients (414) were seen by an infectious diseases specialist within 12 hours of sepsis code activation. After matching, early ID involvement went with a much higher likelihood of de-escalating antimicrobials within 5 days (relative risk ratio 2.66, 95% CI 1.98–3.58). The association held in patients with positive cultures (RRR 2.27) and was even stronger when cultures were negative (RRR 3.95). The design is retrospective and single-center, so it can't prove the specialist caused the change.",
-     "why": "The ED sets the empiric regimen (often vancomycin plus piperacillin-tazobactam or meropenem), and in boarding patients nobody may revisit it for days. ED pharmacists can document culture sources and the indication, add a 48–72 hour review or stop date to sepsis orders, and flag culture-negative patients for de-escalation, which is where this study saw the biggest gap."
-    },
-    {
-     "topic": "Procedural sedation / Older adults",
-     "study_type": "RCT (open-label, single-center)",
-     "takeaway": "Remifentanil-based light sedation cut desaturation by more than half vs propofol deep sedation in older endoscopy patients",
-     "title": "Remifentanil-intensive conscious sedation versus conventional deep sedation for oxygen desaturation in elderly patients undergoing bidirectional endoscopy: a randomized clinical trial.",
-     "journal": "Front Med (Lausanne)",
-     "pub_date": "2026",
-     "population": "458 older adults having same-visit upper and lower endoscopy (449 analyzed), 1 tertiary center in Shanghai, China",
-     "pmid": "43135205",
-     "summary": "Patients were randomized to a remifentanil-heavy conscious sedation protocol or conventional propofol-based deep sedation, all on supplemental oxygen. Desaturation below 90% for 10 seconds or more occurred in 4.0% vs 10.2% (OR 0.37, 95% CI 0.17–0.81; absolute difference −6.2 points). Emergence (median 3 vs 6 minutes) and recovery (8 vs 12 minutes) were faster, and median propofol use fell from 168 to 66 mg, with similar endoscopy quality and satisfaction. The result lost significance in sensitivity analyses for missing data, and the trial was unblinded.",
-     "why": "Remifentanil isn't a typical ED sedation drug (it needs an infusion pump and can cause apnea and chest wall rigidity), but the principle carries over: in frail older patients, treat pain first and titrate small propofol or ketamine doses to the lightest effective level. Keep capnography on and naloxone at the bedside whenever an opioid is part of the plan."
-    },
-    {
-     "topic": "Anticoagulation / GI bleeding",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Older GI bleed patients on antithrombotics needed fewer interventions and died less often, likely reflecting earlier presentation",
-     "title": "Antithrombotic Therapy is Correlated With Lower Mortality in Elderly Patients With Gastrointestinal Bleeding.",
-     "journal": "Clin Appl Thromb Hemost",
-     "pub_date": "2026",
-     "population": "436 consecutive patients aged 65 or older admitted with GI bleeding (65% on antiplatelet or anticoagulant therapy), Skåne University Hospital, Sweden, Jan 2018–Jun 2019",
-     "pmid": "43138216",
-     "summary": "Patients on antithrombotics were older and had more comorbidity, yet their bleeds were similar in initial severity. They needed surgery or interventional radiology less often (2.1% vs 7.9%) and had lower in-hospital mortality (2.5% vs 7.9%; adjusted OR 0.19, 95% CI 0.06–0.56). Antiplatelets, warfarin and DOACs weren't analyzed separately, and the small single-center design leaves room for confounding, such as antithrombotics unmasking smaller lesions that bring patients in earlier.",
-     "why": "This doesn't mean antithrombotics are protective, but it does argue against assuming every anticoagulated GI bleed needs reversal. Save 4F-PCC or andexanet for life-threatening or ongoing bleeding with hemodynamic compromise, hold the agent and document the last dose, and push for a restart plan before discharge since most of these patients have strong indications."
-    },
-    {
-     "topic": "Acute pain / Long-term opioids",
-     "study_type": "Target trial emulation (VA cohort)",
-     "takeaway": "Tapering or switching to buprenorphine didn't worsen pain in at-risk veterans on long-term opioids, and pain improved slightly",
-     "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Dec 2026",
-     "population": "3,746 veterans on long-term opioid therapy with documented risk of opioid harm (median age 65, 91% male), US Veterans Health Administration, 2014–2021",
-     "pmid": "43137948",
-     "summary": "Over 18 months, 60% continued full agonist opioids, 28% tapered and 11.5% switched to buprenorphine. Pain scores (0–10) fell by 0.62 points after a buprenorphine switch, 0.31 after a taper and 0.08 with continuation at 12–18 months. Compared with continuation, buprenorphine (−0.54) and tapering (−0.24) were significantly better at 12–18 months but not at 6–12 months. The effects are small, and the cohort is observational and mostly older men.",
-     "why": "Counters the worry that moving high-risk patients off full agonists means worse pain. ED pharmacists can support buprenorphine continuation or initiation (including low-dose 'micro-induction' for patients still on full agonists), avoid abrupt discontinuation at discharge and pair any opioid change with naloxone and follow-up."
-    },
-    {
-     "topic": "Antimicrobial dosing / Vancomycin",
-     "study_type": "Paired pharmacokinetic comparison",
-     "takeaway": "Rounding low creatinine to 1.0 made vancomycin software overestimate exposure by about 65% and underdose older adults",
-     "title": "Impact of Rounding Low Serum Creatinine on Bayesian Vancomycin AUC Estimation and Dose Recommendations in Older Adults.",
-     "journal": "Ann Pharmacother",
-     "pub_date": "Dec 2026",
-     "population": "42 older adults with serum creatinine under 1.0 mg/dL at vancomycin steady state, Thailand",
-     "pmid": "43136171",
-     "summary": "The same Bayesian software (PrecisePK) and model were run with the actual creatinine, with creatinine rounded up to 1.0 mg/dL and, as the reference, with actual creatinine plus measured levels. Median AUC24 was 525 mg·h/L by levels, 545 with actual creatinine and 868 with rounding. Median recommended doses were 1,500, 2,250 and 1,000 mg/day, and the actual-creatinine and level-based doses didn't differ significantly. Actual creatinine had little average bias but wide patient-to-patient variation, and the sample was small.",
-     "why": "Many vancomycin protocols still round low creatinine up in frail, low-muscle-mass patients, which this suggests leads to underdosing. In the ED, give a weight-based loading dose (about 20–25 mg/kg, up to 35 mg/kg in critical illness) regardless of renal function, then let the pharmacy team set maintenance with the measured creatinine and early levels."
-    },
-    {
-     "topic": "Medication safety / GLP-1 receptor agonists",
-     "study_type": "Pharmacovigilance study (FAERS)",
-     "takeaway": "Semaglutide's gallbladder signal held up after removing duplicate reports, while several other GLP-1 RA signals faded",
-     "title": "Duplicate-Report Clustering and Within-Class Safety Signals for GLP-1 Receptor Agonists: A FAERS Disproportionality Analysis, 2021-2024.",
-     "journal": "J Pharm Pract",
-     "pub_date": "Dec 2026",
-     "population": "6,464 FAERS reports naming semaglutide, tirzepatide, liraglutide, dulaglutide or exenatide as the sole suspect GLP-1 RA, 2021–2024",
-     "pmid": "43138018",
-     "summary": "Six events (nausea, vomiting, diarrhea, pancreatitis, thyroid and gallbladder) were compared across the class. Eight of 30 drug–event pairs were signals at first, but only 4 survived after collapsing clusters of near-identical reports. Semaglutide and gallbladder events was the most stable (reporting OR 3.64, falling to 2.54 after de-duplication), and liraglutide's thyroid signal shrank from 16.7 to 6.3. Tirzepatide nausea and vomiting and semaglutide diarrhea and pancreatitis signals didn't hold.",
-     "why": "In a patient on semaglutide with right upper quadrant pain, think biliary colic or cholecystitis, not just GI side effects, especially after rapid weight loss. The broader lesson for appraising safety claims: FAERS signals are hypothesis-generating, and duplicate or templated reports can inflate them."
     }
    ]
   }
