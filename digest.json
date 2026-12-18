@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-18",
+   "window": "Dec 17, 2026",
+   "note": "A thin Thursday window with no ED drug RCTs, but two big reference documents landed: the 2026 AHA/ASA intracerebral hemorrhage guideline in Stroke (replacing the 2022 version) and the 2025 NPDS annual report from America's Poison Centers. The other EM items are a point-of-care apixaban level test, an Australian poison center series on local anesthetic toxicity, a target trial emulation of empiric anaerobic coverage in sepsis and a scoping review of pharmacists in sepsis care (Cureus, so weigh it lightly). An angiotensin II on ECMO cohort and a dexmedetomidine bradycardia study round out 8 picks. The BMJ news item on REMAP-CAP oseltamivir was covered yesterday.",
+   "bottom_line": [
+    "The 2026 AHA/ASA ICH guideline replaces the 2022 one and builds care around a timed 'Code ICH' bundle of imaging, anticoagulant reversal, neurosurgery consult and BP control. The abstract doesn't give the new drug-level targets, so pull the full text before revising order sets; until then, have nicardipine or clevidipine and 4F-PCC ready before the CT read.",
+    "In poison center calls about injected local anesthetics, half the 92 cases happened in the ED, over half involved a dosing error or procedural lapse, 8% arrested and lipid emulsion was both overused and underused. Calculate the maximum lidocaine dose before the procedure and keep 20% lipid emulsion, with its dosing card, where blocks and lacerations are done.",
+    "In nearly 13,000 ICU sepsis patients without a clear anaerobic source, broader empiric regimens with anaerobic coverage didn't lower 28-day mortality (about 21% in both groups). Save anaerobic-active choices like piperacillin-tazobactam, carbapenems or added metronidazole for abdominal, necrotizing soft tissue or aspiration-with-abscess sources."
+   ],
+   "articles": [
+    {
+     "topic": "Neuro emergencies / ICH guideline",
+     "study_type": "Guideline (AHA/ASA)",
+     "takeaway": "The 2026 AHA/ASA ICH guideline centers acute care on a timed 'Code ICH' bundle including reversal and BP control",
+     "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association.",
+     "journal": "Stroke",
+     "pub_date": "Dec 2026",
+     "population": "Adults with spontaneous intracerebral hemorrhage, from prehospital care through early in-hospital management and secondary prevention; writing group included SAEM and Neurocritical Care Society representatives",
+     "pmid": "43202381",
+     "summary": "This update replaces the 2022 guideline, using literature searched in mid-2025 plus high-impact studies through June 2026. Its main changes are standardized 'Code ICH' bundles that coordinate imaging, anticoagulant reversal, neurosurgical consultation and BP management on a clock; criteria for minimally invasive evacuation of lobar ICH; prophylaxis against medical complications; and secondary prevention that treats ICH survivors as high-risk for MACE, with combination BP therapy. The abstract doesn't list specific BP targets or reversal agents, so the drug-level details need the full text.",
+     "why": "Three of the bundle's steps are drug tasks the ED owns, which makes this a natural ED pharmacist project. For reference, the 2022 version targeted SBP around 140 while avoiding drops below 130, and favored 4F-PCC with IV vitamin K for warfarin and idarucizumab for dabigatran; check what changed for factor Xa inhibitors now that andexanet is off the US market, then update ICH order sets to match."
+    },
+    {
+     "topic": "Anticoagulant reversal / DOAC levels",
+     "study_type": "Diagnostic accuracy study",
+     "takeaway": "A new point-of-care test measured apixaban levels in stroke patients nearly as well as lab anti-Xa assays",
+     "title": "Quantitative point-of-care testing in patients treated with apixaban.",
+     "journal": "Res Pract Thromb Haemost",
+     "pub_date": "Nov 2026",
+     "population": "131 plasma samples from stroke patients taking apixaban, University of Tuebingen, Germany, compared against mass spectrometry and calibrated anti-Xa activity",
+     "pmid": "43202158",
+     "summary": "The MedicQuant platform correlated strongly with liquid chromatography-mass spectrometry (r 0.89) for levels up to 200 ng/mL, slightly below the lab's calibrated anti-Xa assay (r 0.96). At cutoffs of 30, 50 and 100 ng/mL, sensitivity was 94–97% and specificity 79–93%, vs 88–100% specificity for the lab assay. Earlier point-of-care devices correlated poorly with apixaban. It hasn't been tested in real ED workflows, and the device maker co-authored the study.",
+     "why": "Lab apixaban levels usually arrive too late to guide reversal or lytic decisions. A bedside level could help decide when to give 4F-PCC (a level above about 50 ng/mL with serious bleeding is a common consensus threshold) and when a stroke patient whose last dose time is unclear might still be a lytic candidate; until such tests are validated in EDs, those decisions rest on last dose time, renal function and bleed severity."
+    },
+    {
+     "topic": "Toxicology / Poison center surveillance",
+     "study_type": "National surveillance report (NPDS)",
+     "takeaway": "US poison centers logged 2.2 million human exposures in 2025, with serious outcomes still climbing about 4% a year",
+     "title": "2025 Annual Report of the National Poison Data System (NPDS) from America's Poison Centers: 43rd Annual Report.",
+     "journal": "Clin Toxicol (Phila)",
+     "pub_date": "Dec 2026",
+     "population": "2,497,193 encounters (2,181,936 human exposures) reported by all 54 US poison centers in 2025",
+     "pmid": "43202503",
+     "summary": "Total encounters rose 3.3% from 2024 and exposures managed in health care facilities rose 2.5%, while information requests fell. Since 2000, exposures with moderate, major or fatal outcomes have risen about 3.9% a year even as minor ones decline. Analgesics led all substance classes (10.6%), followed by household cleaners, antidepressants, cardiovascular drugs and antihistamines, and stimulants and street drugs had the fastest growth in serious cases. Of 2,071 exposure-related deaths, 78% were judged related to the exposure.",
+     "why": "Analgesics, antidepressants and cardiovascular drugs topping the list is a reminder to keep acetylcysteine, sodium bicarbonate, high-dose insulin, glucagon and lipid emulsion stocked and on protocol. The growing share of serious exposures is also why calling the poison center (1-800-222-1222) early on complex cases is worth building into ED workflows."
+    },
+    {
+     "topic": "Toxicology / Local anesthetic toxicity",
+     "study_type": "Retrospective poison center review (10 years)",
+     "takeaway": "Half of local anesthetic toxicity calls came from the ED, and over half involved a preventable dosing or procedural error",
+     "title": "Parenteral Local Anaesthetic Exposures: A Review of NSW and Queensland Poisons Information Centre Enquiries.",
+     "journal": "Emerg Med Australas",
+     "pub_date": "Dec 2026",
+     "population": "92 patients (median age 52, range 1 day–98 years) with injected local anesthetic exposures reported by clinicians to 2 Australian poison centers, Jan 2014–Sep 2024",
+     "pmid": "43202843",
+     "summary": "Half the exposures happened in the ED, lidocaine was the most common agent and subcutaneous infiltration the most common route. Medication errors or deviations from procedural safety standards were found in 54%, and half of those involved excessive dosing. Neurologic effects occurred in 60%, including seizures or reduced consciousness in 27%; 7 patients (8%) arrested and 1 died. Lipid emulsion was given in 16%, with both overuse and underuse relative to guidelines.",
+     "why": "Nerve blocks, large lacerations and hematoma blocks put ED patients at risk, especially when several clinicians add local anesthetic. Calculate the maximum dose before starting (lidocaine about 4.5 mg/kg plain, 7 mg/kg with epinephrine), and keep 20% lipid emulsion at hand with ASRA dosing (1.5 mL/kg bolus, then 0.25 mL/kg/min) for seizures or arrhythmias, using benzodiazepines for seizures and avoiding propofol in unstable patients."
+    },
+    {
+     "topic": "Sepsis / Empiric anaerobic coverage",
+     "study_type": "Target trial emulation (MIMIC-IV and eICU)",
+     "takeaway": "Broad empiric anaerobic coverage didn't lower 28-day mortality in sepsis without an anaerobic source",
+     "title": "Initial empiric anaerobic coverage and clinical outcomes in sepsis: a target trial emulation.",
+     "journal": "Front Med (Lausanne)",
+     "pub_date": "Dec 2026",
+     "population": "12,916 adult ICU patients with sepsis and no clear indication for anaerobic coverage (11,182 in MIMIC-IV, 1,734 in eICU-CRD as a replication cohort), US databases",
+     "pmid": "43201355",
+     "summary": "Patients were grouped by whether their first-hour antibiotic regimen had extended or limited anaerobic activity, then weighted to balance the groups. Adjusted 28-day mortality was 21.35% vs 21.24% in MIMIC-IV (difference 0.12 points, 95% CI −1.44 to 1.67) and 14.19% vs 13.95% in eICU (95% CI −4.57 to 5.03). Stage 2–3 AKI within 7 days didn't differ significantly either. The regimens differed in more than anaerobic activity, so this compares overall strategies rather than isolating anaerobic coverage.",
+     "why": "Reflexive piperacillin-tazobactam or a carbapenem for every septic ED patient adds C. difficile, microbiome and resistance risk, plus AKI concerns with vancomycin, without clear survival gain when there's no anaerobic source. For pneumonia or urinary sources, ceftriaxone or cefepime is usually enough; keep anaerobic coverage for intra-abdominal, necrotizing soft tissue, aspiration with abscess or empyema, and odontogenic sources."
+    },
+    {
+     "topic": "ED pharmacist / Sepsis care",
+     "study_type": "Scoping review (9 reports)",
+     "takeaway": "Pharmacists on sepsis teams improved antibiotic appropriateness and timeliness, but no study showed lower mortality",
+     "title": "Clinical Pharmacist Interventions in Adults With Sepsis and Septic Shock: A Scoping Review.",
+     "journal": "Cureus",
+     "pub_date": "Nov 2026",
+     "population": "8 primary studies and 1 systematic review of clinical pharmacist roles in hospital care of adults with sepsis or septic shock, published 2016–2025",
+     "pmid": "43202083",
+     "summary": "From 1,482 records, the authors found pharmacist roles in early antimicrobial review, sepsis response teams, protocol-guided treatment, antimicrobial optimization and structured medication review. Studies reported better antibiotic appropriateness and some timeliness measures, with some stewardship and medication-safety gains. None of the comparative studies showed a significant drop in mortality or length of stay. The evidence base is small and the designs and definitions varied; Cureus is a lower-tier journal, so treat this as a map rather than strong evidence.",
+     "why": "Useful for anyone building the case for ED pharmacists: the strongest evidence is for process measures such as time to the right antibiotic, correct loading doses and fewer drug-related problems. Proposals should promise those rather than mortality, and new programs should measure patient outcomes with a proper comparator so the field can move past these small studies."
+    },
+    {
+     "topic": "Vasopressors / Angiotensin II on ECMO",
+     "study_type": "Retrospective descriptive cohort",
+     "takeaway": "Angiotensin II cut catecholamine needs in ECMO patients without an obvious rise in circuit clotting",
+     "title": "Incidence of thrombotic events and blood pressure response in patients treated with angiotensin-II requiring ECMO.",
+     "journal": "JHLT Open",
+     "pub_date": "Feb 2027",
+     "population": "64 adults given angiotensin II while on ECMO (28 VV, 31 VA, 5 hybrid; septic shock the top indication), Baylor University Medical Center, Dallas, Dec 2019–Nov 2024",
+     "pmid": "43202146",
+     "summary": "Angiotensin II ran a median of about 26 hours. From a median baseline of 0.42 mcg/kg/min norepinephrine equivalents, requirements fell by 0.02, 0.08 and 0.13 mcg/kg/min at 1, 3 and 6 hours (all significant). Oxygenator or cannula exchange was needed in 7.8%, below the ELSO benchmark of 12.1%; there was 1 pulmonary embolism and 5 ischemic strokes. With no comparison group, the study can't say whether angiotensin II changed clotting risk.",
+     "why": "Angiotensin II's label carries a thrombosis warning and requires VTE prophylaxis, which has made teams wary of using it on circuits. This small series is reassuring but not definitive. In refractory vasodilatory shock, it's typically started at 20 ng/kg/min and titrated (max 80 ng/kg/min in the first 3 hours), with anticoagulation confirmed and pressor-sparing response checked within a few hours."
+    },
+    {
+     "topic": "Sedation / Dexmedetomidine",
+     "study_type": "Retrospective cohort (2 hospitals)",
+     "takeaway": "Dexmedetomidine bradycardia occurred in about 12% of dose changes and wasn't tied to the dose",
+     "title": "Evaluation of Dose-dependent Bradycardia With Dexmedetomidine in Non-cardiac ICU Patients: A Retrospective Cohort Study.",
+     "journal": "J Pharm Pract",
+     "pub_date": "Dec 2026",
+     "population": "115 adults on dexmedetomidine for at least an hour in non-cardiac ICUs (407 dosing events), 1 academic and 1 community NewYork-Presbyterian hospital",
+     "pmid": "43200771",
+     "summary": "Pharmacist authors looked at heart rate within an hour of starting or changing the infusion, grouping doses as low (0.3 mcg/kg/h or less), moderate or high (0.7 or more). Bradycardia (HR under 60 or a 20% drop) followed 12.3% of dosing events, at similar rates across dose groups. Dose predicted bradycardia no better than chance (AUC 0.47), and no patient factors studied were linked to it. The sample is small, and only the first hour after each change was examined.",
+     "why": "Dropping the infusion rate may not prevent bradycardia, so watch heart rate after any start or titration, not just at high doses. For ventilated patients boarding in the ED, skip the loading dose, which drives most of the bradycardia and hypotension, use it cautiously with beta-blockers or other AV-nodal drugs, and treat analgesia first."
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "window": "Dec 16, 2026",
    "note": "A stronger Wednesday window led by REMAP-CAP in the Lancet, the first RCT of oseltamivir in critically ill influenza, which found no benefit and a signal of harm. The other EM items are a JAMA Network Open head-to-head of the two US 4F-PCC products for factor Xa inhibitor bleeding (now that andexanet is off the US market), a ToxIC registry look at rivastigmine for antimuscarinic delirium, a 10,500-patient prehospital RSI vs sedation-only intubation cohort, a meta-analysis of antipsychotics for acute agitation and a tenecteplase vs alteplase cohort before thrombectomy. A fentanyl test strip RCT and an AmpC carbapenem-sparing stewardship study round out 8 picks.",
@@ -1125,102 +1233,6 @@
      "pmid": "43141762",
      "summary": "Recent opioid exposure was linked to higher odds of pneumonia, lower respiratory tract infection and COPD exacerbation, from aOR 1.29 for LRTI treated in primary care to 1.80 for pneumonia hospitalization. Neuropathic pain drugs showed a similar pattern (aOR 1.30 to 1.83). Risk rose with the number of prescriptions, and opioids accounted for an estimated 6.6–6.8% of LRTIs and pneumonia admissions. As a case-control study, it can't rule out confounding by the illness behind the prescription.",
      "why": "When discharging a COPD patient with pain, lean on acetaminophen, topical NSAIDs and non-drug options, keep opioid courses short and low-dose, and avoid stacking opioids with gabapentinoids or benzodiazepines. When a COPD patient presents with pneumonia or an exacerbation, a recent new opioid or gabapentinoid is worth noting at med reconciliation."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "window": "Dec 5, 2026",
-   "note": "A very thin Saturday window with no ED drug RCTs and nothing from the core EM or pharmacy journals, so this issue runs short at 7 picks rather than padding. The EM items are an ENCHANTED2/MT imaging substudy on intensive BP lowering after thrombectomy, a CDC-data analysis showing stimulant overdose deaths falling more slowly than fentanyl deaths, a qualitative study of how stimulant users end up overdosing on fentanyl and an MxA biomarker study for viral vs bacterial infection in acute care. An EPIC-CAD age analysis, an ACCP opinion on acetaminophen in pregnancy and a GLP-1 heart failure meta-analysis round it out.",
-   "bottom_line": [
-    "After thrombectomy, pushing systolic BP below 120 didn't enlarge infarcts or raise bleeding on follow-up CT, so the functional harm seen in ENCHANTED2/MT isn't explained by bigger strokes. The practical answer is unchanged: don't drive post-thrombectomy SBP that low; titrate nicardipine, clevidipine or labetalol to the conventional target instead.",
-    "Since 2023, US synthetic opioid deaths fell by about half while cocaine and methamphetamine deaths fell by under a third, and interviews show stimulant users get fentanyl through mixed supply, shared storage and contaminated equipment. Offer naloxone and fentanyl test strips to every stimulant-using patient, not just those who use opioids.",
-    "In stable AF with coronary disease, edoxaban alone beat edoxaban plus an antiplatelet on net clinical outcomes, and the advantage grew with age (aHR 0.30 at 75 or older) because of less bleeding. Question aspirin or clopidogrel added to a DOAC in older patients without a recent ACS or stent."
-   ],
-   "articles": [
-    {
-     "topic": "Stroke / Blood pressure after thrombectomy",
-     "study_type": "RCT prespecified imaging substudy (ENCHANTED2/MT)",
-     "takeaway": "Intensive BP lowering after thrombectomy didn't enlarge infarcts or raise bleeding, so its harm likely comes from elsewhere",
-     "title": "Effect of intensive blood pressure lowering on follow-up infarct volume in acute ischemic stroke: a prespecified subgroup analysis of ENCHANTED2/MT trial.",
-     "journal": "J Neurol",
-     "pub_date": "Dec 2026",
-     "population": "407 of 816 ENCHANTED2/MT patients with large-vessel stroke and successful thrombectomy who had follow-up CT 12–72 hours after randomization, China",
-     "pmid": "43139990",
-     "summary": "Patients were randomized to a systolic target under 120 mm Hg or conventional management (140–180 mm Hg), and the groups stayed about 20 mm Hg apart over 72 hours. Follow-up infarct volume didn't differ (adjusted common OR 0.91, 95% CI 0.69–1.19), and neither did ASPECTS, intracranial hemorrhage (OR 0.96) or midline shift. The parent trial had stopped early because intensive lowering worsened 90-day function, and this substudy suggests larger infarcts aren't the reason, though no formal mediation analysis was done.",
-     "why": "Post-thrombectomy patients often board in the ED on antihypertensive drips. Keep SBP under about 180 mm Hg, but don't titrate nicardipine or clevidipine down toward 120; build the conventional target into the order set and watch for overshoot after a labetalol bolus."
-    },
-    {
-     "topic": "Toxicology / Overdose trends",
-     "study_type": "Ecological analysis (CDC provisional data)",
-     "takeaway": "US overdose deaths fell in almost every state since 2023, but stimulant deaths fell much more slowly than fentanyl deaths",
-     "title": "Diverging State Trajectories in Synthetic Opioid-, Cocaine-, and Psychostimulant-Involved Overdose Mortality During the National Decline, United States, 2023-2025.",
-     "journal": "Public Health Rep",
-     "pub_date": "Dec 2026",
-     "population": "Provisional overdose death counts for all 50 states and DC, CDC Vital Statistics Rapid Release, 12-month periods ending Dec 2023 vs Dec 2025",
-     "pmid": "43140297",
-     "summary": "Total overdose deaths fell in 47 of 51 jurisdictions (median −37%). Synthetic opioid deaths dropped a median 53%, compared with 31% for cocaine and 28% for psychostimulants such as methamphetamine, a gap of about 20–23 percentage points in paired state comparisons. The ratio of stimulant to synthetic opioid deaths rose almost everywhere, and states with more stimulant-heavy drug mixes saw smaller overall declines (Spearman ρ 0.70). Rate-based analyses agreed; the data are provisional and ecological.",
-     "why": "Stimulant toxicity (agitation, hyperthermia, dysrhythmias, ACS) is now a bigger share of fatal overdoses. ED pharmacists can make sure benzodiazepines, cooling and sodium bicarbonate for wide-QRS cocaine toxicity are ready, while still offering naloxone to stimulant users given frequent fentanyl co-exposure."
-    },
-    {
-     "topic": "Toxicology / Unintentional fentanyl",
-     "study_type": "Qualitative interview study",
-     "takeaway": "Stimulant users who overdosed on fentanyl were exposed during buying, storing and using drugs, not just through contaminated supply",
-     "title": "Mechanisms of overdose from unintentional fentanyl use when intending to use stimulants: a qualitative study of people who use stimulants and avoid opioids.",
-     "journal": "Harm Reduct J",
-     "pub_date": "Sep 2026",
-     "population": "17 people in San Francisco who use methamphetamine or cocaine and avoid opioids, interviewed after a nonfatal overdose attributed to unintentional fentanyl, Aug 2023–Jul 2024",
-     "pmid": "43140175",
-     "summary": "Participants smoked, injected or snorted stimulants in powder and crack forms. The authors identified three points of fentanyl exposure: buying (unreliable sources, look-alike products), storing (mix-ups with others' drugs) and using (shared or contaminated equipment and settings). People had protective habits, but intoxication, unstable housing and criminalization often made them unworkable. The authors argue that 'contamination' alone doesn't explain these overdoses.",
-     "why": "A patient who says 'I don't use opioids' can still arrive apneic from fentanyl. Titrate naloxone to breathing, and at discharge offer naloxone, fentanyl test strips and advice not to use alone to every stimulant-using patient."
-    },
-    {
-     "topic": "Antimicrobial stewardship / Biomarkers",
-     "study_type": "Prospective observational",
-     "takeaway": "MxA reliably separated viral from bacterial infections in acutely ill adults, and adding procalcitonin improved accuracy",
-     "title": "Clinical utility of Myxovirus resistance protein A (MxA) for differentiation between viral and bacterial infection in adult acute care: a prospective observational study.",
-     "journal": "BMC Infect Dis",
-     "pub_date": "Sep 2026",
-     "population": "869 consecutive acutely ill adults grouped by presence and cause of infection, adult acute care setting",
-     "pmid": "43140086",
-     "summary": "MxA, an interferon-driven protein, was elevated in viral infections and coinfections. At a cutoff of 21 µg/L it had an AUC of 0.87, sensitivity of 80% and specificity of 87% for viral infection. Combining it with CRP and procalcitonin (especially as an MxA/PCT ratio) performed about as well as the best statistical model, and comorbidities didn't consistently change MxA levels. The authors also built an antibiotic algorithm for respiratory infections, which still needs testing.",
-     "why": "Point-of-care MxA tests exist, and pairing them with procalcitonin could help ED clinicians skip antibiotics for viral respiratory illness. It shouldn't delay antibiotics in suspected sepsis, and coinfections also raise MxA, so a high value doesn't exclude bacterial disease."
-    },
-    {
-     "topic": "Anticoagulation / AF with coronary disease",
-     "study_type": "RCT secondary analysis (EPIC-CAD)",
-     "takeaway": "Edoxaban alone beat edoxaban plus an antiplatelet in stable AF with CAD, with the biggest benefit in patients 75 and older",
-     "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial.",
-     "journal": "Europace",
-     "pub_date": "Dec 2026",
-     "population": "1,040 patients with AF and stable CAD (mean age 72, mean CHA2DS2-VASc 4.3), 18 centers in South Korea, 2019–2022",
-     "pmid": "43140225",
-     "summary": "Patients got standard-dose edoxaban alone (60 mg daily, or 30 mg if dose-reduction criteria were met) or edoxaban plus aspirin or a P2Y12 inhibitor. The 12-month composite of death, MI, stroke, embolism, urgent revascularization and major or clinically relevant bleeding was lower with monotherapy in every age group: aHR 0.79 under 65, 0.51 at 65–74 and 0.30 at 75 or older (interaction P = 0.21). The difference came mainly from less bleeding, with similar ischemic events across ages.",
-     "why": "Older anticoagulated patients often arrive bleeding on a DOAC plus aspirin started years ago for stable CAD. After the acute bleed is managed, flag the antiplatelet for deprescribing when there's no recent ACS or stent, and check edoxaban dose-reduction criteria (CrCl 15–50, weight 60 kg or less, interacting P-gp inhibitors)."
-    },
-    {
-     "topic": "Acute pain / Acetaminophen in pregnancy",
-     "study_type": "Professional opinion paper (ACCP)",
-     "takeaway": "ACCP says sibling-controlled data don't support acetaminophen causing autism or ADHD, and avoidance risks untreated fever and pain",
-     "title": "A Pharmacist's Perspective on Acetaminophen Use in Pregnancy and Risk of Neurodevelopmental Disorders: A Joint Opinion of the Pediatrics and Women's Health Practice and Research Networks of the American College of Clinical Pharmacy.",
-     "journal": "J Am Coll Clin Pharm",
-     "pub_date": "Dec 2026",
-     "population": "Review of observational and sibling-controlled evidence on prenatal acetaminophen exposure and neurodevelopmental disorders",
-     "pmid": "43140364",
-     "summary": "The authors review studies linking prenatal acetaminophen to autism and ADHD and note that most are observational and confounded by the conditions it treats and by family factors. In sibling-controlled cohorts covering more than 4 million children, the association disappears. They agree with ACOG that judicious use remains appropriate and warn that broad avoidance could leave fever and pain untreated, which carries its own fetal risks. The paper offers counseling language for pharmacists.",
-     "why": "Pregnant ED patients increasingly refuse acetaminophen after recent media coverage, and the alternatives are worse: NSAIDs are generally avoided from 20 weeks, and opioids carry their own risks. Recommend the lowest effective dose for the shortest time (no more than 3–4 g/day), treat fever promptly and acknowledge the concern before explaining the evidence."
-    },
-    {
-     "topic": "Cardiology / GLP-1 in heart failure",
-     "study_type": "Systematic review & meta-analysis (6 RCTs)",
-     "takeaway": "Semaglutide and tirzepatide improved symptoms, walking distance and weight in obesity-related HFpEF, but not consistently in HFrEF",
-     "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
-     "journal": "Cardiovasc Ther",
-     "pub_date": "2026",
-     "population": "6 RCTs, 2,474 adults with established heart failure on semaglutide, tirzepatide, liraglutide or albiglutide, searched through Nov 2026",
-     "pmid": "43140309",
-     "summary": "In obesity-related HFpEF, GLP-1-based drugs improved KCCQ symptom scores by about 7 points, 6-minute walk distance by about 18 m and body weight by about 10 percentage points. Worsening heart failure events favored treatment but were too differently defined to pool. In HFrEF, mostly liraglutide and albiglutide data, results were limited and inconsistent. The authors caution against extending the findings to all GLP-1 agents.",
-     "why": "More HFpEF patients will arrive on semaglutide or tirzepatide. In the ED, think about volume depletion and AKI from GI side effects, delayed gastric emptying before sedation or RSI, and whether to hold doses during acute illness; don't stop them reflexively for a heart failure admission."
     }
    ]
   }
