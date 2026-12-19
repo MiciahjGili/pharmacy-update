@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-19",
+   "window": "Dec 18, 2026",
+   "note": "A thin Friday window with no ED drug RCTs and nothing pharmacotherapy-focused from the big general or core pharmacy journals, so this issue runs at 8 picks with a few weaker designs flagged. The EM items are a Philadelphia time series on withdrawal visits after medetomidine entered the fentanyl supply, a simulation RCT of a checklist for TCA poisoning, a pooled pediatric alteplase safety series in Stroke, a pediatric ED nerve block registry and an Icelandic study of who needs naloxone in hospital. An AJRCCM summit report on corticosteroids in critical illness, an ICU antibiotic checklist study and an FDA adverse event analysis of xanomeline-trospium (Cobenfy) round it out. A small meta-analysis of early vs late heparin after ICH was skipped as too low-certainty to add to Thursday's ICH guideline.",
+   "bottom_line": [
+    "In simulated life-threatening TCA poisoning, emergency physicians with a one-page checklist finished faster and completed more critical steps (median 88% vs 63%), and gave bicarbonate about 40 seconds sooner. A bedside sodium channel blocker card with bicarbonate dosing (1–2 mEq/kg bolus for a QRS over 100 ms, repeated to narrow it) is a cheap ED pharmacist project.",
+    "Withdrawal-related ED visits in Philadelphia climbed about 6% a week in the 87 weeks after medetomidine appeared in the fentanyl supply. When a patient who uses fentanyl arrives with severe hypertension, tachycardia and agitation that standard opioid withdrawal treatment isn't fixing, think medetomidine and alpha-2 agonist replacement, and call the poison center.",
+    "Of 270 hospital patients who needed naloxone, a third were opioid-naive and 72% were on two or more other CNS depressants, while structured sedation scoring was documented in only 7%. For opioid orders on ED boarders, check for stacked sedatives and build POSS checks into the order before the first dose."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology / Medetomidine withdrawal",
+     "study_type": "Interrupted time series (syndromic surveillance)",
+     "takeaway": "Withdrawal ED visits in Philadelphia rose steadily after medetomidine entered the fentanyl supply",
+     "title": "Changes in withdrawal-related emergency department use after medetomidine emerged in Philadelphia's drug supply, 2022-2025: an interrupted time-series analysis.",
+     "journal": "Inj Epidemiol",
+     "pub_date": "Sep 2026",
+     "population": "10,019 withdrawal-related ED visits (about 48 a week) in Philadelphia syndromic surveillance data, Jan 2022–Dec 2025",
+     "pmid": "43207124",
+     "summary": "Medetomidine, a potent veterinary alpha-2 agonist, was first detected in Philadelphia's fentanyl in late April 2024, and ED clinicians soon reported severe withdrawal that didn't respond to usual protocols. Using opioid withdrawal ICD-10 codes as a proxy, the authors found no immediate jump when medetomidine appeared, but over the next 87 weeks withdrawal visits rose by 0.74 per 10,000 ED visits each week (95% CI 0.68–0.80), about 6.3% a week, unchanged after demographic adjustment. There's no medetomidine-specific code or routine testing, so the link is circumstantial.",
+     "why": "Medetomidine withdrawal looks different from opioid or xylazine withdrawal: marked hypertension, tachycardia, tremor, vomiting and agitation that buprenorphine or benzodiazepines alone don't settle. Health department advisories and early case reports describe alpha-2 agonist replacement (oral clonidine or guanfacine, and dexmedetomidine infusions for severe cases in a monitored bed), still treating the opioid component; ED pharmacists can help build that protocol and track blood pressure and heart rate closely as doses are tapered."
+    },
+    {
+     "topic": "Toxicology / TCA poisoning checklist",
+     "study_type": "Simulation-based RCT",
+     "takeaway": "A paper checklist helped emergency physicians manage simulated TCA poisoning faster and more completely",
+     "title": "Effect of a medical checklist on performance in a tricyclic antidepressant poisoning scenario: a simulation-based randomized controlled trial.",
+     "journal": "BMC Emerg Med",
+     "pub_date": "Sep 2026",
+     "population": "56 emergency physicians randomized 1:1, high-fidelity simulation of life-threatening TCA poisoning, Amsterdam, the Netherlands",
+     "pmid": "43206720",
+     "summary": "Physicians managed the same scenario with or without an evidence-based paper checklist. Mean scenario time fell from 666 to 521 seconds (P < 0.001), and adherence to critical interventions rose from a median 62.5% to 87.5% (P < 0.001). Median time to sodium bicarbonate was 125 vs 164 seconds, which wasn't significant (P = 0.08). Nearly all checklist users (27 of 28) said they'd use it again. Simulation performance doesn't guarantee better real-patient outcomes.",
+     "why": "TCA overdose is rare enough that teams forget steps under pressure, which is exactly where checklists help. ED pharmacists can build a sodium channel blocker card: hypertonic sodium bicarbonate 1–2 mEq/kg IV bolus for QRS over 100 ms or arrhythmias, repeated to a narrower QRS with a serum pH goal around 7.45–7.55, benzodiazepines for seizures, norepinephrine for refractory hypotension, avoidance of class IA and IC antiarrhythmics and physostigmine, and lipid emulsion as a rescue."
+    },
+    {
+     "topic": "Stroke / Pediatric thrombolysis",
+     "study_type": "Pooled observational cohort (4 studies)",
+     "takeaway": "No brain bleeds occurred in 15 young children given IV alteplase for arterial ischemic stroke",
+     "title": "Safety of Intravenous Alteplase in Children 29 Days to 6 Years of Age With Acute Ischemic Stroke.",
+     "journal": "Stroke",
+     "pub_date": "Dec 2026",
+     "population": "15 children aged 29 days to 6 years (median 4.0; 4 under age 2) with imaging-confirmed arterial occlusion given IV alteplase, individual data pooled from 4 multicenter pediatric stroke studies",
+     "pmid": "43208870",
+     "summary": "All children got alteplase 0.9 mg/kg at a median 4 hours from onset, and 8 also had thrombectomy; median pediatric NIHSS was 11. Follow-up imaging in all 15 showed no symptomatic intracranial hemorrhage (0/15, 95% CI 0–21.8%), no asymptomatic hemorrhage, no systemic bleeding and no craniectomy. Median 90-day pediatric mRS was 1, and 80% scored 0–2. The cohort is tiny and selected, so it can't establish safety or efficacy.",
+     "why": "Alteplase isn't labeled for children, and pediatric stroke is often recognized late, so the rare ED case usually means improvising. Pharmacists can keep a pediatric thrombolysis protocol ready: the adult-equivalent 0.9 mg/kg (max 90 mg), 10% as a bolus and the rest over 60 minutes, with a verified weight, an independent double-check of the calculation and age-specific BP limits agreed with pediatric neurology."
+    },
+    {
+     "topic": "Acute pain / Pediatric nerve blocks",
+     "study_type": "Retrospective registry (single pediatric ED)",
+     "takeaway": "Ultrasound-guided nerve blocks worked 99% of the time in a pediatric ED and mostly replaced procedural sedation",
+     "title": "Efficacy and safety of ultrasound-guided regional anesthesia in a multi-year registry of a pediatric emergency department.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "347 ultrasound-guided blocks in patients under 18, 1 secondary-level pediatric ED, Hillel Yaffe Medical Center, Israel, 2023–2025",
+     "pmid": "43211419",
+     "summary": "Most blocks were forearm (59%) or brachial plexus (29%) blocks, mainly for fracture reduction and wound care. Success was about 99%, and minor adverse effects occurred in 0.8% (3 patients). Most blocks (85%) needed no sedation, 10% used anxiolysis and 5% procedural sedation. Forearm reductions under a block alone had a shorter median stay than those under sedation alone (3 h 30 min vs 4 h 17 min), though the groups weren't randomized.",
+     "why": "Blocks avoid the fasting, monitoring and airway risk of ketamine or propofol sedation in children. They also shift the drug risk to local anesthetic dosing, so pair any ED block program with a weight-based maximum-dose calculator (for example, bupivacaine about 2.5 mg/kg, lidocaine about 4.5 mg/kg plain) and 20% lipid emulsion with its dosing card nearby, as Thursday's poison center series showed."
+    },
+    {
+     "topic": "Opioid safety / Inpatient naloxone",
+     "study_type": "Retrospective descriptive study",
+     "takeaway": "Hospital patients who needed naloxone were mostly older, often opioid-naive and usually on other sedatives",
+     "title": "Risk factors for naloxone use in hospitalised patients in a university hospital: a retrospective, descriptive study.",
+     "journal": "Scand J Pain",
+     "pub_date": "Dec 2026",
+     "population": "270 naloxone administrations for suspected opioid adverse effects in adult inpatients (mean age 72), Landspítali University Hospital, Iceland, 2010–2014, 2019 and 2022",
+     "pmid": "43210129",
+     "summary": "Most patients were 65 or older (78%), and many had cardiovascular disease (59%), kidney impairment (46%) or lung disease (40%). A third were opioid-naive, 72% were on two or more other CNS depressants and the median opioid dose in the prior day was 60 mg oral morphine equivalents, with events across a wide dose range. Structured sedation scoring (POSS) was documented in only 6.8% and validated pain assessment in 12.3%. Full, sustained reversal followed in 37%, and 6.4% went to the ICU.",
+     "why": "These are the same risk factors as an older ED boarder with renal impairment getting IV opioids on top of a home gabapentinoid or benzodiazepine. ED pharmacists can flag stacked sedatives, renally adjust or avoid morphine, push for POSS checks before repeat doses and, when reversal is needed in a patient who isn't apneic, use small diluted naloxone doses (about 0.04–0.1 mg IV, repeated) to restore breathing without stripping analgesia."
+    },
+    {
+     "topic": "Critical care / Corticosteroids",
+     "study_type": "International summit report (OCEAN)",
+     "takeaway": "An international summit mapped what's still unknown about steroids in septic shock, severe pneumonia and ARDS",
+     "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+     "journal": "Am J Respir Crit Care Med",
+     "pub_date": "Dec 2026",
+     "population": "More than 40 international investigators at the OCEAN meeting, Toronto, Canada, Dec 2025, focused on septic shock, severe CAP and ARDS",
+     "pmid": "43209816",
+     "summary": "RCTs support steroids in septic shock, severe community-acquired pneumonia and ARDS, but results vary across trials, children, immunocompromised and low-resource populations are under-represented, and agents, doses, durations and combinations have rarely been compared head to head. The group's priorities are comparing strategies (agent, adding fludrocortisone, timing, duration) inside existing platform trials, using patient-centered outcomes such as days alive and out of hospital, coordinating trials with shared data and sampling, and using biomarker endotypes to target therapy. It sets a research agenda rather than new recommendations.",
+     "why": "Useful context for the questions boarding ICU patients raise in the ED. Current evidence-based regimens are hydrocortisone 50 mg IV every 6 hours (with or without fludrocortisone 50 mcg daily) for vasopressor-dependent septic shock, hydrocortisone 200 mg/day for severe CAP per CAPE COD, and dexamethasone for ARDS; this report says which of those choices are still guesses, so expect future platform trial results to refine them."
+    },
+    {
+     "topic": "Antimicrobial stewardship / ICU checklist",
+     "study_type": "Prospective before-after study",
+     "takeaway": "A daily ICU antibiotic checklist improved dosing, duration and drug monitoring but not overall appropriateness",
+     "title": "Impact of an antibiotic checklist on antibiotic prescription in an adult medical intensive care unit: a before-after study.",
+     "journal": "Antimicrob Resist Infect Control",
+     "pub_date": "Sep 2026",
+     "population": "385 infectious episodes in 347 adults on antibiotics for over 48 hours, 1 medical ICU, Rouen University Hospital, France, 2020–2022",
+     "pmid": "43207056",
+     "summary": "A daily paper checklist was completed for about half of eligible patients in the intervention period. The composite of appropriate drug choice, dose, reassessment and duration didn't change (23% vs 22%), but appropriate dosing (81% to 91%), guideline-concordant duration (59% to 69%) and therapeutic drug monitoring (31% to 49%) all improved. Antibiotic use and costs fell slightly, and ICU mortality and stay didn't differ significantly. Only patients whose checklist was started were included afterward, which may flatter the results.",
+     "why": "The gains were in the pharmacist-shaped parts of antibiotic care: dose, monitoring and stopping on time. For ED boarders, a short daily prompt (cultures reviewed, dose matched to weight and renal function, level ordered, stop date set) can do the same, especially for vancomycin and beta-lactams started in the ED and never revisited."
+    },
+    {
+     "topic": "Medication safety / Xanomeline-trospium",
+     "study_type": "Pharmacovigilance study (FAERS)",
+     "takeaway": "Cobenfy's adverse event reports were mostly GI and cholinergic, with urinary retention and drooling standing out",
+     "title": "Real-World Reporting Profile of Xanomeline-Trospium (Cobenfy), the First Muscarinic Agonist Antipsychotic: A Disproportionality Analysis of the FDA Adverse Event Reporting System.",
+     "journal": "Schizophr Bull",
+     "pub_date": "Oct 2026",
+     "population": "1,758 FDA Adverse Event Reporting System cases listing xanomeline-trospium as suspect, Q4 2024–Q1 2026, compared with 6 D2-blocking antipsychotics",
+     "pmid": "43210944",
+     "summary": "Of 64 consensus signals, the strongest drug-related ones were nausea, vomiting and constipation (reporting odds ratios about 6–9) plus urinary retention (ROR 43.9) and drooling (ROR 63.6). Compared with D2 antagonists, GI events were reported more often and weight gain (ROR 0.12 vs olanzapine), extrapyramidal symptoms and metabolic events less often. Most events began within a day or so of starting. FAERS shows reporting patterns, not true incidence, and this was a single-author study.",
+     "why": "More ED patients with schizophrenia will be on Cobenfy, and its problems look different from older antipsychotics: early vomiting, urinary retention, drooling and constipation rather than dystonia or weight gain. Check a bladder scan in a newly started patient with abdominal pain or agitation, avoid stacking anticholinergics such as diphenhydramine on top of trospium, and remember the label contraindicates it in urinary retention, gastric retention, narrow-angle glaucoma and moderate or severe hepatic impairment."
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "window": "Dec 17, 2026",
    "note": "A thin Thursday window with no ED drug RCTs, but two big reference documents landed: the 2026 AHA/ASA intracerebral hemorrhage guideline in Stroke (replacing the 2022 version) and the 2025 NPDS annual report from America's Poison Centers. The other EM items are a point-of-care apixaban level test, an Australian poison center series on local anesthetic toxicity, a target trial emulation of empiric anaerobic coverage in sepsis and a scoping review of pharmacists in sepsis care (Cureus, so weigh it lightly). An angiotensin II on ECMO cohort and a dexmedetomidine bradycardia study round out 8 picks. The BMJ news item on REMAP-CAP oseltamivir was covered yesterday.",
@@ -1125,114 +1233,6 @@
      "pmid": "43147578",
      "summary": "Over a median 3.2 years, SGLT2 inhibitors were linked to less heart failure (HR 0.76, 95% CI 0.69–0.84), stroke (HR 0.80) and MACE (HR 0.84), but more genital infections (HR 1.67) and diabetic ketoacidosis (HR 1.24, 95% CI 1.03–1.50). The relative benefit was similar across predicted heart failure risk, but the absolute 3-year reduction was near zero at low risk and about 1 percentage point at high risk. It's observational, so residual confounding is possible.",
      "why": "More ED patients will arrive on empagliflozin or dapagliflozin. Remember euglycemic DKA: check ketones and an anion gap in any vomiting, fasting or septic patient on an SGLT2 inhibitor even with normal glucose, hold the drug during acute illness, and stop it about 3 days before planned surgery (4 for ertugliflozin)."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "window": "Dec 6, 2026",
-   "note": "A thin Sunday window with no ED drug RCTs and nothing from the core EM journals, so this issue leans on observational work and flags two weaker designs: a single-arm phase II meningitis trial and a rat study of nitazene reversal. The EM items are a post-intubation hypotension score for septic ED patients, a pediatric septic shock vasopressor meta-analysis, adjunctive daptomycin for pneumococcal meningitis, follow-up methods after ED-started buprenorphine and naloxone vs nalmefene for isotonitazene. A sedative comparison in ventilated shock, an AJHP audit of DOAC anti-Xa testing and a large COPD opioid and neuropathic pain drug study round out 8 picks.",
-   "bottom_line": [
-    "In septic ED patients, a 4-point score (age 75 or older, SBP under 110, non-RSI intubation, no etomidate) took post-intubation hypotension risk from about 8% at 0 points to 64% at 4. At 2 or more points, have norepinephrine or push-dose pressors drawn up and cut the induction dose before the tube goes in.",
-    "Across 7 pediatric RCTs, epinephrine matched dopamine and norepinephrine on mortality and resolved shock faster at 1 hour in children past the newborn period. There's no case for dopamine as the first pressor in pediatric septic shock.",
-    "In rats, standard naloxone reversed isotonitazene respiratory depression as well as nalmefene did, but toxicity came back when the opioid dose was raised. For suspected nitazene overdose, titrate naloxone to breathing and plan for repeat doses or an infusion rather than reaching for a longer-acting antagonist."
-   ],
-   "articles": [
-    {
-     "topic": "RSI / Post-intubation hypotension",
-     "study_type": "Retrospective cohort (prediction model)",
-     "takeaway": "A 4-item bedside score flagged septic ED patients likely to crash after intubation, from 8% to 64% risk",
-     "title": "Clinical Prediction Score for Post-Intubation Hypotension Among Patients with Suspected Sepsis: A Retrospective Cohort Study.",
-     "journal": "Arch Acad Emerg Med",
-     "pub_date": "2026",
-     "population": "372 patients aged 15 or older with suspected or confirmed sepsis intubated in the ED, Ramathibodi Hospital, Bangkok, Thailand, 2013–2023",
-     "pmid": "43141168",
-     "summary": "Post-intubation hypotension (SBP under 90 mm Hg within 30 minutes) occurred in 17.7%. Older age (aOR 1.04 per year), lower pre-intubation SBP and intubation without RSI (aOR 2.50) raised the odds, while etomidate use was linked to lower odds (aOR 0.46). One point each for age 75 or older, SBP under 110, non-RSI and no etomidate gave risks rising from 7.7% at 0 points to 63.6% at 4, with moderate discrimination (AUROC about 0.71). The score was only validated internally, and the etomidate finding is observational.",
-     "why": "Septic patients have little hemodynamic reserve, and the peri-intubation period is when they arrest. ED pharmacists can use these four items as a quick pre-RSI checklist: for high scores, start or ready norepinephrine (or push-dose phenylephrine or epinephrine), reduce the induction dose (for example, ketamine 0.5–1 mg/kg or etomidate 0.15–0.2 mg/kg) and use full RSI rather than sedation-only intubation."
-    },
-    {
-     "topic": "Shock / Pediatric vasopressors",
-     "study_type": "Systematic review & meta-analysis (7 RCTs)",
-     "takeaway": "Epinephrine matched dopamine and norepinephrine on mortality in pediatric septic shock, with faster shock reversal past the newborn period",
-     "title": "Epinephrine Versus Vasoactive Agents for Pediatric Septic Shock: A Systematic Review and Meta-Analysis of RCTs.",
-     "journal": "Sage Open Pediatr",
-     "pub_date": "2026",
-     "population": "7 RCTs, 472 children with fluid-refractory septic shock (233 given epinephrine), searched through Oct 2025",
-     "pmid": "43140713",
-     "summary": "Compared with dopamine, epinephrine didn't significantly change all-cause mortality (RR 0.92, 95% CI 0.70–1.22), persistent shock at 1 hour or the need for more vasoactive drugs, and results were similar against norepinephrine. In children older than 1 month, epinephrine resolved shock more often at 1 hour, but neonates showed no benefit. The trials were small, so the pooled estimates are imprecise.",
-     "why": "Fits the Surviving Sepsis Campaign pediatric guidance to choose epinephrine or norepinephrine over dopamine. Epinephrine (often started at 0.05–0.1 mcg/kg/min) can run through a peripheral IV or IO line while central access is pending, so pharmacists can keep a weight-based pediatric infusion ready rather than delaying pressors for a line."
-    },
-    {
-     "topic": "Neuro emergencies / Bacterial meningitis",
-     "study_type": "Single-arm phase II trial (AddaMAP)",
-     "takeaway": "Adding daptomycin to standard treatment for pneumococcal meningitis was well tolerated, with 65% disability-free survival at 30 days",
-     "title": "Adjunctive daptomycin for pneumococcal meningitis: results of the French multicenter phase II AddaMAP trial.",
-     "journal": "EClinicalMedicine",
-     "pub_date": "Dec 2026",
-     "population": "86 adults (mean age 60) with pneumococcal meningitis, multicenter in France, 2018–2024",
-     "pmid": "43140389",
-     "summary": "Daptomycin 10 mg/kg daily for 8 days was added to a third-generation cephalosporin and dexamethasone, on the theory that a non-lytic bactericidal drug limits the inflammation caused by bacterial breakdown. At day 30, 65.1% were alive with an mRS of 2 or less (95% CI 54.1–75.1) and 12% had died. Four patients stopped daptomycin, and 4 had grade 3 study-related events, including one anaphylaxis and one liver injury. With no control group, the comparison is only with historical outcomes.",
-     "why": "This doesn't change the ED regimen yet: dexamethasone 10 mg IV just before or with the first antibiotic dose, then ceftriaxone 2 g every 12 hours plus vancomycin, without waiting for a CT or LP. Pharmacists can make sure dexamethasone isn't skipped or given late, since that's the proven adjunct while daptomycin awaits a randomized trial."
-    },
-    {
-     "topic": "Toxicology / ED-started buprenorphine",
-     "study_type": "Secondary analysis of an RCT",
-     "takeaway": "After ED-started buprenorphine, phone calls beat texts and take-back paper surveys beat outreach visits for reaching patients",
-     "title": "Optimizing follow-up strategies for emergency department-initiated opioid agonist therapy: insights from a randomized controlled trial in Vancouver, British Columbia.",
-     "journal": "CJEM",
-     "pub_date": "Dec 2026",
-     "population": "251 adults (median age 39, 75% male) started on buprenorphine-naloxone at 2 Vancouver EDs who consented to follow-up, 2021–2025",
-     "pmid": "43142401",
-     "summary": "At 5 days, each phone call attempt reached patients more often than each text (15.2% vs 9.2%), and patients contacted both ways responded most often (45% vs 35% phone-only and 27% text-only, not significant). At 30 days, paper surveys patients could drop off at the ED got 42% back, compared with 18% for surveys given by an outreach team. Response rates were low across the board, which shows how hard follow-up is in this population.",
-     "why": "ED buprenorphine only works if patients reach ongoing care. ED pharmacists can collect several contact methods, send patients home with a bridge prescription or take-home doses that cover the gap to their first appointment, add naloxone and give a walk-in option for returning, since flexible, low-barrier contact did best."
-    },
-    {
-     "topic": "Toxicology / Nitazene reversal",
-     "study_type": "Animal study (rats)",
-     "takeaway": "Naloxone and nalmefene reversed isotonitazene respiratory depression about equally in rats",
-     "title": "Isotonitazene cardiorespiratory toxicity and antagonism by naloxone and nalmefene.",
-     "journal": "Drug Alcohol Depend",
-     "pub_date": "Nov 2026",
-     "population": "16 Sprague-Dawley rats (8 per sex, 13 completed) given IV isotonitazene with or without naloxone or nalmefene",
-     "pmid": "43143037",
-     "summary": "Isotonitazene caused dose-dependent, sustained drops in oxygen saturation, with more variable effects on breathing rate and heart rate. Both antagonists substantially blunted the toxicity. At a matched 0.01 mg/kg dose against the same isotonitazene challenge, naloxone and nalmefene protected oxygen saturation, respiratory rate and heart rate about equally over 90 minutes. Toxicity returned when the isotonitazene dose was raised against a fixed antagonist dose.",
-     "why": "Nitazenes are far more potent than fentanyl and are showing up in counterfeit pills and heroin. These animal data support standard naloxone titrated to ventilation, with repeat boluses or an infusion if breathing slips again. Nalmefene showed no edge here, and its long action can lock dependent patients into hours of precipitated withdrawal."
-    },
-    {
-     "topic": "Shock / ICU sedation",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Propofol, dexmedetomidine and midazolam caused similar rates of hypotension in ventilated shock patients",
-     "title": "Hemodynamic Effects of Sedative Medications in Mechanically Ventilated Patients With Shock in the ICU.",
-     "journal": "J Pharm Pract",
-     "pub_date": "Dec 2026",
-     "population": "273 mechanically ventilated ICU patients with shock on a continuous sedative infusion, 1 rural US academic hospital, 2020–2025",
-     "pmid": "43144535",
-     "summary": "Hypotension occurred in 41.7% on propofol, 42.9% on dexmedetomidine and 25.0% on midazolam, a difference that wasn't statistically significant (P = 0.199). Dexmedetomidine was linked to lower odds of deep sedation (OR 0.28, 95% CI 0.11–0.67), and midazolam had the shortest ICU and hospital stays. Patients after cardiac surgery, on ECMO or on paralytics were excluded; the abstract doesn't give group sizes or shock types, and choice of agent wasn't random.",
-     "why": "Shock patients often board in the ED on a ventilator, and no single sedative is clearly safer for blood pressure. The basics still apply: treat pain first (for example, fentanyl), titrate to light sedation, and use propofol or dexmedetomidine over benzodiazepine infusions per PADIS guidance, while watching for hypotension with propofol and bradycardia with dexmedetomidine."
-    },
-    {
-     "topic": "Anticoagulation / DOAC levels",
-     "study_type": "Retrospective chart review",
-     "takeaway": "Most apixaban and rivaroxaban level tests in Alberta changed nothing, and many returned too late to guide care",
-     "title": "Rationale & Clinical Limitations of Unrestricted Anti-Xa Direct Oral Anticoagulant Concentration Measurements within Alberta.",
-     "journal": "Am J Health Syst Pharm",
-     "pub_date": "Dec 2026",
-     "population": "287 apixaban or rivaroxaban anti-Xa assays in 232 adults (of 446 ordered), Alberta, Canada, Feb 2019–Jun 2022",
-     "pmid": "43142696",
-     "summary": "Of 446 assays ordered, 159 were excluded, mostly because the drug calibration ordered didn't match the patient's DOAC. Among the rest, most were for apixaban (79%), 54% came from EDs, and bleeding (45%), pre-operative checks (26%), clotting (16%) and renal dysfunction (14%) were the main reasons. Results changed DOAC therapy in only about 31% of cases, turnaround ranged from about 5 hours in Calgary to about 5 days in Edmonton, and only 12% had a documented clinician interpretation.",
-     "why": "A level that arrives after the patient has left the ED can't guide reversal. For bleeding patients, decisions on 4F-PCC or andexanet still rest on the agent, last dose time, renal function and bleed severity. When a level is useful, pharmacists can make sure the assay matches the drug and remember that prophylactic LMWH or fondaparinux can falsely raise results."
-    },
-    {
-     "topic": "Medication safety / COPD and analgesics",
-     "study_type": "Case-control (CPRD, England)",
-     "takeaway": "Opioids and neuropathic pain drugs were linked to up to 80% higher odds of pneumonia admission in people with COPD",
-     "title": "Opioid and neuropathic pain medication use and adverse respiratory outcomes in people with COPD: a case-control study.",
-     "journal": "Lancet Reg Health Eur",
-     "pub_date": "Feb 2027",
-     "population": "652,240 adults aged 40 or older with COPD in English primary care records linked to hospital data (CPRD and HES)",
-     "pmid": "43141762",
-     "summary": "Recent opioid exposure was linked to higher odds of pneumonia, lower respiratory tract infection and COPD exacerbation, from aOR 1.29 for LRTI treated in primary care to 1.80 for pneumonia hospitalization. Neuropathic pain drugs showed a similar pattern (aOR 1.30 to 1.83). Risk rose with the number of prescriptions, and opioids accounted for an estimated 6.6–6.8% of LRTIs and pneumonia admissions. As a case-control study, it can't rule out confounding by the illness behind the prescription.",
-     "why": "When discharging a COPD patient with pain, lean on acetaminophen, topical NSAIDs and non-drug options, keep opioid courses short and low-dose, and avoid stacking opioids with gabapentinoids or benzodiazepines. When a COPD patient presents with pneumonia or an exacerbation, a recent new opioid or gabapentinoid is worth noting at med reconciliation."
     }
    ]
   }
