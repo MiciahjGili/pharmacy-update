@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2026-12-20",
+   "window": "Dec 19, 2026",
+   "note": "A very thin Saturday window: most new PubMed entries were an Alzheimer's & Dementia conference abstract supplement, and there were no ED drug RCTs or pharmacotherapy papers from the big general or core EM and pharmacy journals, so this issue runs short at 7 picks. The EM items are an ESC consensus statement on when to measure DOAC and warfarin levels, the 2026 Tactical Combat Casualty Care TBI update (which swaps crystalloid for plasma), a Queensland ambulance study of atropine and epinephrine for symptomatic bradycardia and a UK safety study of IV bolus diclofenac. A ceftazidime drug-level study in melioidosis, a systematic review of vonoprazan-type acid blockers vs PPIs on antithrombotics and an FDA adverse event comparison of fezolinetant and elinzanetant round it out. An industry-linked cost model of HAE attack treatments was skipped.",
+   "bottom_line": [
+    "A new ESC consensus says DOAC levels aren't for routine use but can help in major bleeding, urgent surgery, possible thrombolysis and frail or multimorbid patients. Use a drug-calibrated anti-Xa level (or dilute thrombin time for dabigatran) rather than PT/aPTT, and never hold 4F-PCC in a life-threatening bleed waiting for the result.",
+    "In 2,418 ambulance bradycardia cases (median age 77), only 18% got atropine and 6% epinephrine, and atropine came a median 51–68 minutes after the call. In the ED, give atropine 1 mg IV every 3–5 minutes (max 3 mg), move quickly to an epinephrine infusion or pacing if it fails, and look for a drug cause such as beta-blocker, calcium channel blocker or digoxin toxicity, or hyperkalemia.",
+    "In melioidosis, standard ceftazidime doses gave levels far above the MIC, and neurotoxicity tracked with concentration (16% with intermittent dosing vs 4% with continuous infusion). In a confused patient with poor renal function on ceftazidime or cefepime, think beta-lactam neurotoxicity and check that continuation doses are renally adjusted."
+   ],
+   "articles": [
+    {
+     "topic": "Anticoagulant reversal / DOAC levels",
+     "study_type": "Clinical consensus statement (ESC, Delphi)",
+     "takeaway": "European cardiology groups define when measuring DOAC or warfarin levels can actually guide acute decisions",
+     "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
+     "journal": "Eur Heart J Cardiovasc Pharmacother",
+     "pub_date": "Dec 2026",
+     "population": "Expert panel from the ESC Working Groups on Cardiovascular Pharmacotherapy and on Thrombosis, covering patients on DOACs or vitamin K antagonists; evidence framed by PICO questions and graded by Oxford CEBM levels",
+     "pmid": "43213304",
+     "summary": "DOACs were approved at fixed doses without monitoring, but on-treatment levels vary a lot between patients. Mostly this doesn't matter, but the panel identifies settings where a level may change management: major bleeding, thrombosis on treatment, urgent procedures, candidates for thrombolysis and older or multimorbid patients. It reviews how routine coagulation tests and drug-specific lab assays perform for DOACs and warfarin and where each falls short, then sets out Delphi-based consensus statements and evidence gaps. The abstract doesn't list specific level thresholds, so those need the full text.",
+     "why": "This is the framework behind Thursday's point-of-care apixaban test. In the ED, a normal PT or aPTT doesn't rule out a clinically important factor Xa inhibitor level; a drug-calibrated anti-Xa assay does, and many protocols use about 50 ng/mL as the reversal threshold in serious bleeding and 30 ng/mL before urgent surgery. Pharmacists can push labs to offer calibrated levels 24/7 while making sure reversal with 4F-PCC is never delayed for a result in a life-threatening bleed."
+    },
+    {
+     "topic": "Neuro emergencies / Traumatic brain injury",
+     "study_type": "Guideline update (TCCC Change 25-5)",
+     "takeaway": "The 2026 combat TBI guideline replaces crystalloid with plasma and updates TXA, hypertonic saline and seizure prophylaxis",
+     "title": "Traumatic Brain Injury in Tactical Combat Casualty Care 2026: TCCC Change 25-5 15 August 2026.",
+     "journal": "J Spec Oper Med",
+     "pub_date": "Dec 2026",
+     "population": "Moderate or severe TBI in combat casualties; multidisciplinary working group, approved by at least 75% of voting members of the Committee on Tactical Combat Casualty Care",
+     "pmid": "43212670",
+     "summary": "The group reviewed nine clinical questions covering triage, oxygenation thresholds, blood pressure goals, resuscitation fluids, seizure prophylaxis, antibiotics, tranexamic acid, hypertonic saline and evacuation timing. The main changes are clearer initial and repeat neurologic exam criteria, clarified steps to prevent and treat raised intracranial pressure, defined evacuation timelines and plasma instead of crystalloid for resuscitation. The abstract doesn't give the updated doses or targets, so those need the full guideline.",
+     "why": "Military TBI guidance often previews civilian prehospital and ED practice. The drug pieces an ED pharmacist owns are the same: TXA within 3 hours of injury, hypertonic saline ready for signs of herniation (for example, 3% bolus or 23.4% through a central line), a seizure prophylaxis agent such as levetiracetam, and blood products rather than large crystalloid volumes in hypotensive head-injured patients. Check the full text before changing order sets."
+    },
+    {
+     "topic": "Resuscitation / Symptomatic bradycardia",
+     "study_type": "Retrospective cohort (state ambulance service)",
+     "takeaway": "Paramedics gave atropine in under one in five bradycardia cases, and rural patients waited longer for it",
+     "title": "Prehospital treatment of symptomatic bradycardia: A retrospective observational study.",
+     "journal": "Paramedicine",
+     "pub_date": "Sep 2026",
+     "population": "2,418 adults (median age 77, 58% male) with clinically significant symptomatic bradycardia attended by Queensland Ambulance Service paramedics, Australia, 2023",
+     "pmid": "43213427",
+     "summary": "Atropine was given in 18% of cases and epinephrine in 6%, and transcutaneous pacing was used in 10% of patients who got atropine. Median heart rate rose from 40 to 60 beats per minute after treatment. Remote areas had faster ambulance arrival (median 14.8 vs 18.2 minutes) but a longer gap from call to atropine (67.6 vs 51.3 minutes), likely reflecting fewer critical care paramedics. The design is descriptive and doesn't link treatment to outcomes.",
+     "why": "Many of these older patients will arrive in the ED still bradycardic, often from medications. Keep atropine 1 mg IV every 3–5 minutes (max 3 mg) as first-line, with an epinephrine infusion (about 2–10 mcg/min) or pacing when it fails, and screen early for treatable drug causes: calcium and high-dose insulin for calcium channel blocker toxicity, glucagon for beta-blockers, digoxin immune Fab, and calcium for hyperkalemia or BRASH physiology."
+    },
+    {
+     "topic": "Acute pain / IV NSAIDs",
+     "study_type": "Post-authorisation safety study (prospective cohort)",
+     "takeaway": "IV bolus diclofenac had few serious adverse events, but over half of patients had a listed contraindication or warning",
+     "title": "Enhancing Pharmacovigilance Through Bespoke Real-World Data Collection: A Case Study from an Observational Post-authorisation Safety Study of IV Bolus Diclofenac Use in the UK Secondary Care Setting.",
+     "journal": "Drug Saf",
+     "pub_date": "Dec 2026",
+     "population": "1,592 adults given IV bolus diclofenac (Akis) for postoperative pain, UK hospitals recruited through NIHR research networks, May 2022–Dec 2024",
+     "pmid": "43212383",
+     "summary": "Data were abstracted from medical records onto study-specific forms rather than relying on routine databases. The most common adverse events were pain (2.6%), vomiting (1.0%) and nausea (0.9%), and serious adverse events totaled 2.7%, with urinary retention the most frequent at 0.5%. Notably, 56% of patients had at least one condition listed as a contraindication or special warning in the product label. It's a surgical population followed only short term, and the study was a regulatory requirement for the product.",
+     "why": "The striking number is how often an IV NSAID was given to patients with a labeled reason for caution, which is just as common with ketorolac in the ED. Screen for kidney injury, GI bleeding history, anticoagulants, heart failure and late pregnancy before IV NSAIDs, and remember the analgesic ceiling: ketorolac 10–15 mg IV works as well as 30 mg."
+    },
+    {
+     "topic": "Antimicrobial dosing / Ceftazidime levels",
+     "study_type": "Retrospective TDM cohort",
+     "takeaway": "Standard ceftazidime doses for melioidosis overshot the MIC by about 40-fold, and higher levels went with neurotoxicity",
+     "title": "Ceftazidime therapeutic drug monitoring in patients with melioidosis.",
+     "journal": "J Antimicrob Chemother",
+     "pub_date": "Dec 2026",
+     "population": "122 patients with culture-confirmed melioidosis (31 on intermittent dosing with troughs, 91 on continuous infusion with steady-state levels), Cairns Hospital, Queensland, Australia",
+     "pmid": "43212728",
+     "summary": "Median free ceftazidime concentration-to-MIC ratios were 37.7 with intermittent dosing and 47.5 with continuous infusion, far above usual targets. Neurotoxicity occurred in 16% (5 of 31) with intermittent dosing and 4% (4 of 91) with continuous infusion, and it correlated with serum concentration. Levels weren't linked to later relapse. It's a single-center study in one region's B. pseudomallei, and the authors suggest TDM-guided dose reductions rather than a fixed rule.",
+     "why": "Melioidosis is rare in the US, but the lesson applies to every cephalosporin: confusion, myoclonus or nonconvulsive seizures in a patient with reduced kidney function on ceftazidime or cefepime may be the drug. Give the full first dose in the ED, then make sure continuation doses are adjusted for renal function, prefer extended or continuous infusion where possible, and use beta-lactam levels when available."
+    },
+    {
+     "topic": "Cardiology / GI protection on antithrombotics",
+     "study_type": "Systematic review (23 studies, 3 RCTs)",
+     "takeaway": "There's no good evidence that vonoprazan-type acid blockers prevent bleeding on antithrombotics better than PPIs",
+     "title": "Potassium-Competitive Acid Blockers Versus Proton Pump Inhibitors for Gastrointestinal Bleeding Prevention in Adults Receiving Antithrombotic Therapy: A Systematic Review.",
+     "journal": "J Gastroenterol Hepatol",
+     "pub_date": "Dec 2026",
+     "population": "23 studies (3 RCTs) of adults on antiplatelets or anticoagulants comparing potassium-competitive acid blockers with PPIs, searched through Oct 2026",
+     "pmid": "43212740",
+     "summary": "After gastric endoscopic submucosal dissection, neither the one RCT (RR 1.63, 95% CI 0.56–4.69) nor pooled observational data (RR 0.86, 0.31–2.39) showed less delayed bleeding with P-CABs. After PCI, the largest cohort found no difference in upper GI bleeding (HR 1.17, 0.62–2.19), while an overlapping MI cohort reported less combined bleeding (HR 0.72). Other long-term cohorts ranged from HR 0.22 to 0.88, and overall certainty was very low. The authors don't support routinely swapping PPIs for P-CABs.",
+     "why": "Vonoprazan is now on US shelves and marketed as a stronger acid blocker, so expect questions about switching patients on DAPT or a DOAC. For GI protection on antithrombotics, a standard PPI (for example, pantoprazole 40 mg daily, which avoids the clopidogrel interaction concern with omeprazole) remains the evidence-based choice."
+    },
+    {
+     "topic": "Medication safety / Neurokinin antagonists",
+     "study_type": "Pharmacovigilance study (FAERS)",
+     "takeaway": "Fezolinetant reports clustered around liver injury, while elinzanetant reports were mostly sleepiness, dizziness and seizures",
+     "title": "Safety of non-hormonal neurokinin receptor antagonists for the treatment of menopausal vasomotor symptoms: A real-world study based on the FAERS database.",
+     "journal": "Int J Gynaecol Obstet",
+     "pub_date": "Dec 2026",
+     "population": "2,314 fezolinetant and 256 elinzanetant FDA Adverse Event Reporting System reports in women, Apr 2023–Jun 2026",
+     "pmid": "43212680",
+     "summary": "Signals had to pass all four disproportionality methods. Fezolinetant had 26 signals, led by raised ALT, AST and other liver test abnormalities, plus insomnia, nightmares and abnormal dreams. Elinzanetant had 6, led by somnolence, dizziness, vertigo, seizure and liver enzyme rises. Median time to onset was about 20 days for fezolinetant and half a day for elinzanetant, and both showed an early-onset pattern. FAERS can't give true rates or prove causation.",
+     "why": "These menopause drugs are new enough to be missed on medication reconciliation. In a woman with jaundice, unexplained liver tests or a first seizure, ask about them; fezolinetant already carries an FDA boxed warning for liver injury. Watch interactions at discharge too: fezolinetant is contraindicated with CYP1A2 inhibitors such as ciprofloxacin or fluvoxamine, and elinzanetant is cleared by CYP3A4, so strong inhibitors like clarithromycin can raise levels."
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "window": "Dec 18, 2026",
    "note": "A thin Friday window with no ED drug RCTs and nothing pharmacotherapy-focused from the big general or core pharmacy journals, so this issue runs at 8 picks with a few weaker designs flagged. The EM items are a Philadelphia time series on withdrawal visits after medetomidine entered the fentanyl supply, a simulation RCT of a checklist for TCA poisoning, a pooled pediatric alteplase safety series in Stroke, a pediatric ED nerve block registry and an Icelandic study of who needs naloxone in hospital. An AJRCCM summit report on corticosteroids in critical illness, an ICU antibiotic checklist study and an FDA adverse event analysis of xanomeline-trospium (Cobenfy) round it out. A small meta-analysis of early vs late heparin after ICH was skipped as too low-certainty to add to Thursday's ICH guideline.",
@@ -1125,114 +1221,6 @@
      "pmid": "43151400",
      "summary": "Early clinical response at 72–120 hours was 92.9% with omadacycline vs 91.2% with moxifloxacin, and overall response (96.5% vs 94.1%) and bacterial eradication were similar. Documented adverse events were less common with omadacycline (15.3% vs 31.7%), mainly fewer GI reactions (5.9% vs 21.8%). The study was too small to assess rare fluoroquinolone harms, included only patients treated at least 72 hours, and was single-center.",
      "why": "For CAP patients where a fluoroquinolone is a poor fit (older adults, QT risk, aortic aneurysm, tendon problems), omadacycline is an FDA-approved oral or IV option. Cost and formulary access usually limit it, so the practical ED choice is still a beta-lactam plus azithromycin or doxycycline for most admitted patients."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "window": "Dec 7, 2026",
-   "note": "A quiet Monday window with no ED-pharmacist, sepsis or vasopressor papers worth including, and the 2026 ILCOR resuscitation summary in Circulation posted without drug-level detail, so it's held for now. The EM items are a FASTEST subgroup on rFVIIa in antiplatelet-associated ICH, a three-way induction RCT in patients 80 and older, an Italian registry on lytics before thrombectomy for distal occlusions, a Japanese study of hyperkalemia care after SZC approval, a 7.6-million-patient ibuprofen vs naproxen comparison and a spider-bite RCT. A pharmacist-led PADIS ICU study and a JAMA Internal Medicine SGLT2 inhibitor cohort round out 8 picks.",
-   "bottom_line": [
-    "In patients 80 and older, propofol induction caused hypotension in 39% vs 13% with remimazolam and 19% with etomidate, and needed pressors far more often. For frail elderly RSI, favor etomidate or reduced-dose ketamine over propofol and have a pressor ready.",
-    "In the FASTEST trial, rFVIIa within 2 hours of ICH onset limited hematoma growth most in patients already on an antiplatelet (8.5 mL less). It's not a practice change yet, but antiplatelet ICH may be the group where hemostatic therapy matters most; platelet transfusion still isn't the answer.",
-    "In 7.6 million Danish NSAID starters, ibuprofen carried modestly more short-term stroke and vascular risk than naproxen but about half the upper GI bleeding. Pick the NSAID by the patient's dominant risk: naproxen for cardiovascular disease, ibuprofen for GI bleed risk, and the shortest course either way."
-   ],
-   "articles": [
-    {
-     "topic": "Neuro emergencies / ICH hemostasis",
-     "study_type": "RCT subgroup analysis (FASTEST)",
-     "takeaway": "rFVIIa given within 2 hours of brain bleed onset limited hematoma growth most in patients on antiplatelets",
-     "title": "Pre-Intracerebral Hemorrhage Antiplatelet Medications and Hematoma Expansion With Recombinant Factor VII.",
-     "journal": "JAMA Neurol",
-     "pub_date": "Dec 2026",
-     "population": "626 adults with acute ICH randomized within 2 hours of onset in the ED or a mobile stroke unit (85 on an antiplatelet), sites in the US, Canada, UK, EU and Japan, 2021–2025",
-     "pmid": "43147575",
-     "summary": "Hematoma volumes on baseline and 24-hour CT were read centrally by blinded assessors. Among patients taking an antiplatelet before the bleed, hematoma growth averaged 11.5 mL with placebo vs 3 mL with rFVIIa (difference 8.5 mL, 95% CI 1.55–15.47). Without prior antiplatelets, growth was 4.7 vs 1.5 mL (difference 3.2 mL, 95% CI 1.5–4.9). Results including intraventricular blood were similar. This abstract reports imaging only, not functional outcome, and the antiplatelet subgroup is small.",
-     "why": "Antiplatelet-associated ICH has no proven reversal: platelet transfusion was harmful in PATCH, and desmopressin data are limited. If FASTEST's clinical results hold up, ultra-early rFVIIa could become the first hemostatic option for this group, and it would only work with door-to-drug times measured in minutes. For now, stick to rapid BP control and document the antiplatelet and last dose."
-    },
-    {
-     "topic": "RSI / Induction in older adults",
-     "study_type": "RCT (single-center, blinded)",
-     "takeaway": "In patients 80 and older, remimazolam and etomidate caused far less post-induction hypotension than propofol",
-     "title": "Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial.",
-     "journal": "Anaesthesia",
-     "pub_date": "Dec 2026",
-     "population": "209 adults aged 80 or older having elective non-cardiac surgery, 1 center",
-     "pmid": "43144702",
-     "summary": "Patients were randomized to induction with propofol, remimazolam or etomidate, with patients and assessors blinded. A MAP below 65 for at least a minute before incision occurred in 39% with propofol, 13% with remimazolam (RR 0.33, 95% CI 0.17–0.64) and 19% with etomidate (RR 0.49, 95% CI 0.27–0.85); remimazolam and etomidate didn't differ from each other. Vasopressors were needed in 61%, 34% and 42%, and postoperative complications were similar. These were elective OR inductions, not emergent intubations.",
-     "why": "Very old ED patients have the same limited reserve, plus sepsis or volume loss on top. Etomidate (consider about 0.15–0.2 mg/kg in the frail) or reduced-dose ketamine are safer defaults than propofol for RSI, with push-dose phenylephrine or norepinephrine drawn up first. Remimazolam is FDA-approved only for procedural sedation, so it's not an ED induction option yet."
-    },
-    {
-     "topic": "Stroke / Thrombolysis before thrombectomy",
-     "study_type": "Prospective registry cohort (IPTW)",
-     "takeaway": "IV lytics before thrombectomy for distal occlusions didn't shift disability scores but were linked to lower mortality",
-     "title": "Intravenous thrombolysis before endovascular thrombectomy in distal medium vessel occlusion: Analysis from the IRETAS registry.",
-     "journal": "J Neurol Sci",
-     "pub_date": "Dec 2026",
-     "population": "4,365 patients with distal medium vessel occlusion stroke (2,319 lytic plus thrombectomy, 2,046 thrombectomy alone; median age 77), Italian national registry",
-     "pmid": "43148501",
-     "summary": "After inverse-probability weighting, adding IV thrombolysis didn't shift the overall 90-day mRS (common aOR 1.13, 95% CI 0.95–1.34). It was associated with more patients at mRS 0–3 (aOR 1.27), lower 90-day mortality (aOR 0.66, 95% CI 0.47–0.94) and about 3 times the odds of early reperfusion, with no increase in symptomatic ICH or procedural complications. Benefit concentrated in patients reaching groin puncture within 270 minutes. Secondary results are exploratory and the design is observational.",
-     "why": "Recent RCTs have not shown thrombectomy itself helps most distal occlusions, so IV lytics remain the core treatment for these patients. Don't hold tenecteplase (0.25 mg/kg, max 25 mg) or alteplase while waiting on a thrombectomy decision; pharmacists can keep the bolus ready so it goes in before transfer or the angio suite."
-    },
-    {
-     "topic": "Electrolyte emergencies / Hyperkalemia",
-     "study_type": "Interrupted time series (claims/EHR)",
-     "takeaway": "After sodium zirconium cyclosilicate was approved in Japan, emergency dialysis for hyperkalemia steadily declined",
-     "title": "Effect of Sodium Zirconium Cyclosilicate Approval on the Management of Acute Hyperkalemia in Japan: Interrupted Time Series Analysis.",
-     "journal": "Am J Nephrol",
-     "pub_date": "Dec 2026",
-     "population": "38,540 adult hospitalizations with potassium 5.5 mmol/L or higher, nationwide Japanese database, Apr 2015–Dec 2024",
-     "pmid": "43147952",
-     "summary": "There was no immediate drop in renal replacement therapy use when SZC was approved in April 2020, but the trend then fell by 0.7 percentage points per month (95% CI −1.2 to −0.1), most clearly after the pandemic. ICU admissions also trended down post-pandemic (−4.2% per month), while in-hospital mortality and new long-term dialysis were unchanged. SZC use wasn't measured patient by patient, and COVID-19 confounds the timeline.",
-     "why": "SZC (10 g three times daily for up to 48 hours) works within hours and may help some patients avoid emergency dialysis, but it never replaces the first steps: IV calcium for ECG changes, then insulin with dextrose and albuterol. Pharmacists can add SZC as the preferred binder in ED hyperkalemia order sets and drop routine sodium polystyrene sulfonate."
-    },
-    {
-     "topic": "Acute pain / NSAID choice",
-     "study_type": "Target trial emulation (Danish registries)",
-     "takeaway": "Ibuprofen carried slightly more stroke and vascular risk than naproxen in the first month, but half the GI bleeding",
-     "title": "Short-term cardiovascular risks associated with ibuprofen versus naproxen initiation: a target trial emulation.",
-     "journal": "Eur Heart J Cardiovasc Pharmacother",
-     "pub_date": "Dec 2026",
-     "population": "7,143,555 new ibuprofen and 489,110 new naproxen users without recent NSAID use, Danish national registries, 1996–2022",
-     "pmid": "43145947",
-     "summary": "Over 30 days, crude major vascular event rates were nearly identical (639 vs 632 per 100,000 person-years). After adjustment, ibuprofen was linked to more major vascular events (HR 1.18, 95% CI 1.02–1.37) and ischemic stroke (HR 1.28), with a non-significant trend for MI (HR 1.22). Upper GI bleeding was about half as common with ibuprofen (HR 0.51, 95% CI 0.43–0.61). Over-the-counter use isn't captured, and residual confounding is possible.",
-     "why": "Short NSAID courses are an ED discharge staple, and the absolute differences here are small. Match the drug to the patient: naproxen (e.g., 500 mg twice daily) for those with cardiovascular disease or prior stroke, ibuprofen (e.g., 400 mg every 6–8 hours) for those at higher GI bleed risk, and consider a PPI or avoiding NSAIDs entirely when both risks are high."
-    },
-    {
-     "topic": "Toxicology / Spider envenomation",
-     "study_type": "RCT (multicenter, placebo-controlled)",
-     "takeaway": "Topical tetracycline nearly doubled complete healing of recluse spider bite wounds at 10 days",
-     "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial.",
-     "journal": "PLoS Negl Trop Dis",
-     "pub_date": "Dec 2026",
-     "population": "375 adults with cutaneous Loxosceles (recluse spider) bites randomized, 181 analyzed, 10 health units in Santa Catarina, Brazil, Oct 2018–Mar 2024",
-     "pmid": "43147867",
-     "summary": "On top of standard care (5 days of oral prednisone, plus antivenom when indicated), patients applied 5% tetracycline or placebo twice daily for 10 days. Complete healing by day 10 occurred in 32.0% vs 17.6% of lesions (HR about 1.88, 95% CI 1.06–3.36; NNT about 7), and the wound-healing rate was 78.3% vs 69.8%. Only 3 mild adverse events occurred. About half of randomized patients lacked complete photos and were left out of the primary analysis, which weakens confidence.",
-     "why": "Brown recluse bites are common in the US South and Midwest, where there's no antivenom and dapsone and steroids lack good evidence. A cheap topical with RCT support is interesting, but there's no commercial 5% tetracycline product in the US; for now, ED care is wound care, tetanus status, analgesia and watching for systemic loxoscelism (hemolysis, AKI)."
-    },
-    {
-     "topic": "Pharmacist-led care / ICU analgosedation",
-     "study_type": "Prospective sequential controlled study",
-     "takeaway": "Adding a pharmacist making PADIS-based recommendations cut opioid adverse events and delirium by about half",
-     "title": "Clinical Pharmacist-Led PADIS-Guided Analgesia, Sedation, and Delirium Management Is Associated With Fewer Opioid-Related Adverse Events in a Resource-Limited Intensive Care Unit: A Prospective Sequential Controlled Study.",
-     "journal": "J Am Coll Clin Pharm",
-     "pub_date": "Dec 2026",
-     "population": "112 adults (56 per period) in an 18-bed ICU with no prior clinical pharmacist, Nov 2022–Apr 2024",
-     "pmid": "43149506",
-     "summary": "In the control period the pharmacist observed rounds silently; in the intervention period she gave advisory recommendations from a written PADIS framework. At least one opioid-related adverse event occurred in 30.4% vs 10.7% (adjusted OR 0.28, 95% CI 0.10–0.77), and delirium in 51.8% vs 26.8%. Every intervention patient got a non-opioid analgesic (vs 73.2%), midazolam use fell (16.1% vs 37.5%), and fewer needed invasive ventilation, with a shorter ICU stay. Opioid totals and mortality didn't change, and the before-after design can't prove cause.",
-     "why": "The gains came from adding multimodal analgesia and cutting benzodiazepines, not from withholding opioids, which is exactly what an ED pharmacist can do for ventilated boarders: scheduled acetaminophen, analgesia-first sedation, propofol or dexmedetomidine over midazolam drips, and daily light-sedation targets. It's also useful data for justifying pharmacist positions."
-    },
-    {
-     "topic": "Cardiology / SGLT2 inhibitors",
-     "study_type": "Active-comparator cohort (UK CPRD)",
-     "takeaway": "SGLT2 inhibitors cut new heart failure by about a quarter, with the biggest absolute benefit in high-risk diabetics",
-     "title": "SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes.",
-     "journal": "JAMA Intern Med",
-     "pub_date": "Dec 2026",
-     "population": "107,419 adults with type 2 diabetes and no cardiovascular disease starting an SGLT2 inhibitor (34,499) or DPP-4 inhibitor (72,920), UK primary care, 2013–2020",
-     "pmid": "43147578",
-     "summary": "Over a median 3.2 years, SGLT2 inhibitors were linked to less heart failure (HR 0.76, 95% CI 0.69–0.84), stroke (HR 0.80) and MACE (HR 0.84), but more genital infections (HR 1.67) and diabetic ketoacidosis (HR 1.24, 95% CI 1.03–1.50). The relative benefit was similar across predicted heart failure risk, but the absolute 3-year reduction was near zero at low risk and about 1 percentage point at high risk. It's observational, so residual confounding is possible.",
-     "why": "More ED patients will arrive on empagliflozin or dapagliflozin. Remember euglycemic DKA: check ketones and an anion gap in any vomiting, fasting or septic patient on an SGLT2 inhibitor even with normal glucose, hold the drug during acute illness, and stop it about 3 days before planned surgery (4 for ertugliflozin)."
     }
    ]
   }
