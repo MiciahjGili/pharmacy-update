@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-21",
+   "window": "Dec 20, 2026",
+   "note": "A thin Sunday window with almost nothing from the big general or core EM and pharmacy journals, so most of these 8 picks are small or observational. The lead is an AJEM study of ED pharmacists at cardiac arrests. The other EM items are a small, early-stopped RCT of push-dose epinephrine in children, a trauma center comparison of andexanet and 4F-PCC for traumatic brain bleeds and a review of buccal midazolam for pediatric seizures (Cureus, so weigh it lightly). A terlipressin vs norepinephrine cohort, a Hong Kong RCT of rapid urine testing before antibiotics, an umbrella review of inhaled sedation and a Medicare study of DOACs vs warfarin after heart surgery round it out.",
+   "bottom_line": [
+    "With an EM pharmacist at the resuscitation, ACLS drug doses and timing followed the algorithm in 77% of ED cardiac arrests vs 40% without one. Only 10 arrests had no pharmacist and survival wasn't shown to differ, so use it to support pharmacist code response, not to claim lives saved.",
+    "In 64 matched patients with traumatic brain bleeds on apixaban or rivaroxaban, bleeding expanded in 41% with a fixed 2,000 units of 4F-PCC vs 26% with andexanet, a gap that wasn't statistically significant. Andexanet is off the US market, so 4F-PCC remains the agent to give, and quickly.",
+    "For a seizing child without an IV, buccal midazolam worked at least as well as rectal diazepam across 5 RCTs. Don't wait for access: give IM or intranasal midazolam, the usual US options, at a full weight-based dose."
+   ],
+   "articles": [
+    {
+     "topic": "ED pharmacist / Cardiac arrest",
+     "study_type": "Retrospective cohort",
+     "takeaway": "ACLS drug doses and timing were right far more often when an EM pharmacist was at the arrest",
+     "title": "Emergency medicine pharmacist impact on cardiac arrest in the emergency department.",
+     "journal": "Am J Emerg Med",
+     "pub_date": "Dec 2026",
+     "population": "72 adult ED patients with out-of-hospital or in-ED cardiac arrest (62 with an EM pharmacist present, 10 without), study by University of Rochester pharmacists, New York, Jul 2023–Jul 2025",
+     "pmid": "43216325",
+     "summary": "The primary outcome was whether epinephrine and antiarrhythmic doses and timing matched the ACLS algorithm: 77% with a pharmacist present vs 40% without (P = 0.02). Calcium use, rhythm checks, short compression pauses and post-ROSC pressor and sedation starts all leaned in the pharmacist's favor, but none reached significance. The comparison group was only 10 patients, and whoever was working when no pharmacist was available may also have differed.",
+     "why": "This is direct evidence for a job ED pharmacists already do: calling out epinephrine 1 mg every 3–5 minutes, having amiodarone 300 mg ready for shock-refractory VF or pVT, and questioning routine calcium and bicarbonate. It supports a case for wider pharmacist coverage, but the outcome is a process measure. A multicenter version of this would make a good resident project."
+    },
+    {
+     "topic": "Resuscitation / Push-dose epinephrine",
+     "study_type": "RCT (double-blind, stopped early)",
+     "takeaway": "In hypotensive children, 1 mcg/kg and 0.5 mcg/kg of push-dose epinephrine weren't significantly different, but only 15 were enrolled",
+     "title": "Bolus epinephrine for acute hypotension in critically ill children: a randomized dose-effect trial.",
+     "journal": "Ann Intensive Care",
+     "pub_date": "Jan 2027",
+     "population": "15 patients with acute hypotension (median age 2.8 years), non-cardiac pediatric ICUs at Boston Children's Hospital, Feb 2023–May 2025",
+     "pmid": "43214519",
+     "summary": "Systolic pressure rose a median 48 mm Hg with 1 mcg/kg and 40 mm Hg with 0.5 mcg/kg (P = 0.14). Stage II or worse hypertension followed in 4 of 6 vs 2 of 9 patients, while repeat doses were needed in 1 of 6 vs 6 of 9; neither difference was significant. The trial aimed for 86 patients but stopped for feasibility and funding. Individual responses varied widely, from 9 to 170 mm Hg.",
+     "why": "Push-dose epinephrine is widely used around pediatric intubation and sepsis with almost no dosing trials. A practical reading is to start at 0.5 mcg/kg and repeat, since overshoot looked more common at 1 mcg/kg, though this trial can't prove it. At 10 mcg/mL, 1 mcg/kg is 0.1 mL/kg; use labeled, premade syringes, because dilution errors are the real danger, and have an infusion on the way."
+    },
+    {
+     "topic": "Anticoagulant reversal / Traumatic brain bleeds",
+     "study_type": "Propensity-matched cohort (single center)",
+     "takeaway": "Andexanet and 4F-PCC didn't differ significantly for stopping traumatic brain bleed growth, though the numbers leaned toward andexanet",
+     "title": "Use of reversal agents for factor Xa inhibitors and progression of traumatic intracranial hemorrhage: A propensity-matched analysis.",
+     "journal": "World J Crit Care Med",
+     "pub_date": "Dec 2026",
+     "population": "64 matched adults (47 andexanet, 17 4F-PCC) from 118 with blunt head trauma and intracranial hemorrhage on a factor Xa inhibitor, 1 US level I trauma center, Nov 2019–Sep 2023",
+     "pmid": "43214276",
+     "summary": "Bleeding grew or a new bleed appeared within 24 hours in 25.5% with andexanet vs 41.2% with 4F-PCC (P = 0.23). Hospital stay, complications and discharge destination were similar, while ICU stay was a day longer with andexanet (3 vs 2 days, P = 0.04). Thrombotic events were rare: one DVT with andexanet and one stroke with 4F-PCC. With just 17 patients on 4F-PCC, the study can't rule out a meaningful difference either way.",
+     "why": "Andexanet was withdrawn from the US market in December 2025, so this won't change which drug you reach for. The useful detail is that everyone here got a fixed 2,000 units of 4F-PCC. Many protocols use 25–50 units/kg for factor Xa inhibitor brain bleeds, so check what your site does for larger patients, and pair reversal with BP control and an early repeat CT."
+    },
+    {
+     "topic": "Neuro emergencies / Pediatric seizures",
+     "study_type": "Systematic review (9 RCTs)",
+     "takeaway": "Buccal midazolam stopped children's seizures at least as well as rectal diazepam, without needing an IV",
+     "title": "Efficacy and Safety of Buccal Midazolam for Acute Seizures in Pediatric Populations: A Systematic Review of Randomized Controlled Trials.",
+     "journal": "Cureus",
+     "pub_date": "Nov 2026",
+     "population": "9 RCTs, 1,360 children with acute seizures given buccal midazolam or another benzodiazepine, searched through Jun 2026",
+     "pmid": "43214841",
+     "summary": "Against rectal diazepam (5 trials), buccal midazolam had numerically higher seizure cessation in 4 trials and the same rate in 1; in one trial, 65% vs 41% stopped within 10 minutes. It stopped seizures about as often as IV diazepam. Against IM midazolam, 46% vs 61% stopped within 5 minutes (P = 0.07). Respiratory depression was uncommon. Most trials were open-label with some or high risk of bias, and results weren't pooled.",
+     "why": "Buccal midazolam is standard in the UK and elsewhere but has no FDA-approved product, so the US equivalents are IM midazolam (5 mg for 13–40 kg, 10 mg above 40 kg) and intranasal midazolam (about 0.2 mg/kg, max 10 mg). The usual ED mistake is underdosing or waiting for IV access. At discharge, check that the family has a rescue drug in the right strength and knows how to use it."
+    },
+    {
+     "topic": "Vasopressors / Hepatorenal syndrome",
+     "study_type": "Propensity-matched cohort (TriNetX)",
+     "takeaway": "Terlipressin was linked to lower 30-day mortality than norepinephrine in hepatorenal syndrome, but confounding is likely",
+     "title": "Comparative Effectiveness of Terlipressin Versus Norepinephrine in HRS-AKI: A Multicenter Propensity-Matched Retrospective Study.",
+     "journal": "JGH Open",
+     "pub_date": "Dec 2026",
+     "population": "442 matched US adults hospitalized with cirrhosis and coded AKI or hepatorenal syndrome (221 per group), TriNetX network",
+     "pmid": "43214401",
+     "summary": "Thirty-day mortality was 31.8% with terlipressin vs 43.7% with norepinephrine (RR 0.73, 95% CI 0.56–0.94). The gap was also seen at 14 and 90 days but not at 1 year. Terlipressin patients had more ED visits within 90 days and higher 30-day creatinine, though survivorship muddies both. The database lacked MELD scores, albumin use and transplant data, and patients were identified by billing codes, which could include some given norepinephrine for ordinary shock.",
+     "why": "Treat this as a signal, not proof: norepinephrine patients are usually in the ICU and sicker. Terlipressin (0.85 mg IV every 6 hours, given with albumin) can run outside the ICU, but it has a boxed warning for serious respiratory failure. Check SpO2 and volume status first, don't start it with SpO2 under 90%, and avoid it with active coronary, peripheral or mesenteric ischemia."
+    },
+    {
+     "topic": "Antimicrobial stewardship / UTI",
+     "study_type": "RCT (single-blind, single center)",
+     "takeaway": "A rapid urine analyzer cut antibiotics for suspected UTIs that turned out culture-negative, without worse short-term outcomes",
+     "title": "UF-5000-guided Antibiotic Stewardship for Clinically Suspected Urinary Tract Infection: A Single-blind Randomized Controlled Trial.",
+     "journal": "Eur Urol Open Sci",
+     "pub_date": "Jan 2027",
+     "population": "197 adult outpatients with suspected UTI and no signs of systemic infection, Queen Mary Hospital, Hong Kong, Nov 2023–Feb 2026",
+     "pmid": "43214574",
+     "summary": "Patients were randomized to treatment guided by the UF-5000, a flow cytometry analyzer that counts bacteria and white cells, or to usual empiric care. Among those given immediate antibiotics, cultures were negative or insignificant in 33% (16 of 49) with the analyzer vs 56% (43 of 77) with usual care (P = 0.018). Delayed prescribing was more common with the analyzer (51% vs 21%). Persistent symptoms and follow-up cultures were similar. It was a small outpatient trial with short follow-up.",
+     "why": "The ED faces the same problem: treating a dirty urinalysis before the culture is back. Few US EDs have this workflow, but the principle carries over. In stable patients with vague symptoms, a wait-and-see prescription plus pharmacist culture callback is reasonable. This doesn't apply to sepsis, pyelonephritis, pregnancy or immunosuppression, where antibiotics shouldn't wait."
+    },
+    {
+     "topic": "Critical care / Inhaled sedation",
+     "study_type": "Umbrella review (16 meta-analyses)",
+     "takeaway": "Inhaled anesthetics for ICU sedation showed no consistent patient benefit, with a mortality signal driven by one sevoflurane trial",
+     "title": "Volatile versus intravenous sedation in invasively ventilated adults: An umbrella review of abundant syntheses and sparse independent evidence.",
+     "journal": "J Clin Anesth",
+     "pub_date": "Dec 2026",
+     "population": "16 systematic reviews covering 86 primary studies of ventilated, critically ill adults, searched through Aug 2026",
+     "pmid": "43217895",
+     "summary": "In the randomized trials, mortality was higher with volatile sedation (RR 1.18, 95% CI 1.02–1.35), but one trial of sevoflurane in ARDS carried 78% of the weight. Adding the large SAVE-ICU isoflurane trial softened this to RR 1.08 (0.98–1.20), with isoflurane alone at 1.00. Time to extubation was about 90 minutes shorter. Certainty was low at best, and the authors say the evidence supports neither routine use nor avoidance.",
+     "why": "Inhaled sedation comes up whenever propofol or midazolam is short, or for refractory bronchospasm and status epilepticus. If your ICU uses it, isoflurane looks safer than prolonged sevoflurane in ARDS, and any volatile agent can trigger malignant hyperthermia, so dantrolene needs to be stocked. For ventilated ED boarders, analgesia first and then propofol or dexmedetomidine stays standard."
+    },
+    {
+     "topic": "Cardiology / Postoperative atrial fibrillation",
+     "study_type": "Propensity-matched cohort (Medicare)",
+     "takeaway": "DOACs and warfarin had similar 1-year bleeding and clotting for new atrial fibrillation after heart surgery",
+     "title": "Comparative Outcomes of Warfarin Versus Direct Oral Anticoagulants for New Atrial Fibrillation Following Cardiac Surgery.",
+     "journal": "J Am Heart Assoc",
+     "pub_date": "Dec 2026",
+     "population": "19,758 matched Medicare patients aged 65 or older with new atrial fibrillation after bypass, bioprosthetic aortic valve or aortic surgery, 2016–2019",
+     "pmid": "43218245",
+     "summary": "Major bleeding at 1 year was 9.9% with warfarin vs 10.5% with DOACs (subdistribution HR 1.07, 95% CI 0.98–1.17). Thrombosis, survival and the combined endpoint didn't differ significantly either, while hospital stay and Medicare payments were lower with DOACs. Mechanical valves and mitral or tricuspid procedures were excluded. Only about 30% of eligible patients filled either drug, so this doesn't show whether anticoagulating is better than not.",
+     "why": "About 1 in 10 of these patients had a major bleed within a year, so expect them in the ED. When one arrives, confirm the drug, last dose, renal function and whether the anticoagulant was meant to be temporary, since it is often left running after the rhythm settles. DOACs remain wrong for mechanical valves and moderate-to-severe mitral stenosis."
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "window": "Dec 19, 2026",
    "note": "A very thin Saturday window: most new PubMed entries were an Alzheimer's & Dementia conference abstract supplement, and there were no ED drug RCTs or pharmacotherapy papers from the big general or core EM and pharmacy journals, so this issue runs short at 7 picks. The EM items are an ESC consensus statement on when to measure DOAC and warfarin levels, the 2026 Tactical Combat Casualty Care TBI update (which swaps crystalloid for plasma), a Queensland ambulance study of atropine and epinephrine for symptomatic bradycardia and a UK safety study of IV bolus diclofenac. A ceftazidime drug-level study in melioidosis, a systematic review of vonoprazan-type acid blockers vs PPIs on antithrombotics and an FDA adverse event comparison of fezolinetant and elinzanetant round it out. An industry-linked cost model of HAE attack treatments was skipped.",
@@ -1113,114 +1221,6 @@
      "pmid": "43159101",
      "summary": "Men got pravastatin 40 mg daily or placebo for a mean of 4.9 years, and by 20 years about 77% in both groups were taking statins anyway. At a median of 25.9 years, the original pravastatin group still had fewer MI hospitalizations (rate ratio 0.80, 95% CI 0.70–0.93) and lower cardiovascular mortality (17.6% vs 20.5%; rate ratio 0.84). All-cause mortality wasn't significantly lower (HR 0.95), though mean survival was about 5 months longer, and noncardiovascular hospitalizations and deaths didn't increase.",
      "why": "Early LDL lowering pays off for decades, which argues against stopping statins casually. When an ED patient says they quit a statin over side effects, it's worth flagging for follow-up; many complaints resolve with a different agent, lower dose or alternate-day dosing."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "window": "Dec 8, 2026",
-   "note": "A light Tuesday window with no ED drug RCTs and nothing pharmacotherapy-related from the core EM or pharmacy journals, so this issue leans on secondary analyses and reviews. The EM items are a TRACE-III analysis of late-window tenecteplase timing, a tenecteplase vs alteplase cohort, a meta-analysis of intra-arterial alteplase after thrombectomy, an ED validation of the Opioid Risk Tool and a procalcitonin meta-analysis for viral respiratory infections. An esketamine meta-analysis, a perioperative methadone safety series and an omadacycline vs moxifloxacin CAP cohort round out 8 picks.",
-   "bottom_line": [
-    "In TRACE-III, tenecteplase's benefit over standard care held steady whether given at 4.5–9, 9–16 or 16–24 hours after last known well in LVO patients with salvageable tissue on imaging. In selected late-window patients who can't get thrombectomy, the clock alone shouldn't rule out a tenecteplase bolus (0.25 mg/kg, max 25 mg).",
-    "Procalcitonin caught only about half of bacterial co-infections in patients with a confirmed respiratory virus (sensitivity 52% at 0.5 ng/mL). A low PCT in a sick flu or COVID patient isn't a reason to hold antibiotics; use it to support stopping them later, not to skip them up front.",
-    "The Opioid Risk Tool overestimated opioid use disorder risk badly in 21,000 ED patients (1.2% developed OUD). Don't let an ORT score alone decide whether a patient in real pain gets an opioid; short courses, naloxone and follow-up are the safer levers."
-   ],
-   "articles": [
-    {
-     "topic": "Stroke / Late-window tenecteplase",
-     "study_type": "RCT secondary analysis (TRACE-III)",
-     "takeaway": "Tenecteplase's benefit didn't fade from 4.5 to 24 hours in LVO patients with salvageable tissue",
-     "title": "Effect of time to treatment with intravenous tenecteplase on clinical outcomes in acute ischaemic stroke: a secondary analysis of the TRACE-III trial.",
-     "journal": "Eur Stroke J",
-     "pub_date": "Dec 2026",
-     "population": "516 patients with large-vessel occlusion and salvageable tissue on perfusion imaging, treated 4.5–24 hours after last known well, mostly without thrombectomy access, China",
-     "pmid": "43153336",
-     "summary": "Patients were split by last-known-well-to-treatment time: 134 at 4.5–9 hours, 232 at 9–16 and 150 at 16–24. Excellent 90-day outcome (mRS 0–1) favored tenecteplase over standard care in every window (31.9% vs 23.1%, 30.6% vs 21.3% and 38.0% vs 29.1%), with no significant interaction by time (P = 0.88). The individual windows weren't significant on their own (e.g., aOR 2.02, 95% CI 0.94–4.34 at 16–24 hours), since the subgroups were small.",
-     "why": "Late-window lysis is being written into some stroke pathways for LVO patients at centers without thrombectomy. ED pharmacists can make sure the weight-based tenecteplase dose (0.25 mg/kg, max 25 mg) is ready the moment perfusion imaging is read, and keep BP under 185/110 before and 180/105 after the bolus."
-    },
-    {
-     "topic": "Stroke / Thrombolytic choice",
-     "study_type": "Propensity-matched cohort",
-     "takeaway": "Tenecteplase beat alteplase on excellent 90-day recovery, and not because of smaller infarcts",
-     "title": "Tenecteplase Benefit in Acute Ischemic Stroke: Counterfactual Mediation Analysis by Infarct Volume and Effect Modification by Diabetes.",
-     "journal": "Neurocrit Care",
-     "pub_date": "Dec 2026",
-     "population": "234 matched patients (117 tenecteplase, 117 alteplase) from 328 eligible IV-lytic stroke patients, 1 center over 6 years",
-     "pmid": "43149839",
-     "summary": "Tenecteplase was linked to better 90-day mRS overall (common OR 0.62, 95% CI 0.39–0.98) and higher odds of mRS 0–1 (OR 1.84, 95% CI 1.04–3.26), while mRS 0–2 didn't differ significantly. Final infarct volume was similar, and mediation analysis found the benefit didn't run through infarct size. The advantage was seen only in patients without diabetes, but that interaction wasn't significant (P = 0.06) and the authors call it exploratory.",
-     "why": "Adds real-world support for the switch to tenecteplase, which is a single 5-second bolus instead of a bolus plus 1-hour alteplase infusion. Pharmacists should guard against mixing up the stroke dose (0.25 mg/kg) with the higher weight-tiered STEMI dose, since both may sit in the same ED."
-    },
-    {
-     "topic": "Stroke / Intra-arterial lytics",
-     "study_type": "Systematic review & meta-analysis (4 RCTs)",
-     "takeaway": "Intra-arterial alteplase after successful thrombectomy modestly raised excellent recovery, but one trial showed higher mortality",
-     "title": "Adjunctive intra-arterial alteplase after successful thrombectomy for acute ischemic stroke: a systematic review and meta-analysis of randomized controlled trials.",
-     "journal": "Front Stroke",
-     "pub_date": "2026",
-     "population": "4 RCTs, 1,116 patients with large-vessel occlusion stroke and successful thrombectomy, searched through Aug 2026",
-     "pmid": "43151135",
-     "summary": "Adjunctive IA alteplase increased mRS 0–1 at 90 days (RR 1.29, 95% CI 1.07–1.56), with the effect limited to anterior-circulation strokes. Functional independence (mRS 0–2), symptomatic ICH and pooled mortality didn't differ significantly, but in CHOICE-2 mortality was higher with alteplase (12.1% vs 6.4%). Trial sequential analysis showed the evidence isn't yet conclusive.",
-     "why": "IA lytics happen in the angio suite, but pharmacists often prepare and verify the dose and track total lytic exposure when the patient already got IV tenecteplase or alteplase in the ED. It isn't standard practice yet, so expect it mostly within protocols or trials."
-    },
-    {
-     "topic": "Acute pain / Opioid risk screening",
-     "study_type": "Validation study (EHR cohort)",
-     "takeaway": "The Opioid Risk Tool sorted ED patients only moderately well and badly overestimated their risk of opioid use disorder",
-     "title": "Validation of the Opioid Risk Tool for predicting opioid use disorder in an emergency department population.",
-     "journal": "BMC Emerg Med",
-     "pub_date": "Sep 2026",
-     "population": "21,266 adults screened with the ORT in the ED and prescribed an opioid within 30 days, 1 urban US health system, 2021–2023",
-     "pmid": "43150023",
-     "summary": "Only 1.2% (244) developed opioid use disorder within a year. The ORT's discrimination was moderate (AUC 0.65, 95% CI 0.61–0.69), and its risk estimates were far too high and too extreme. Decision-curve analysis showed some net benefit only at very low risk thresholds (below 3.5%) and net harm above that, which doesn't fit the tool's original cutoffs.",
-     "why": "Labeling patients 'high risk' from an ORT score can mean undertreated pain without preventing OUD. A better ED approach for opioid discharges: the smallest effective quantity, a check of the state PDMP, naloxone co-prescribing and avoiding co-prescribed benzodiazepines or gabapentinoids."
-    },
-    {
-     "topic": "Antimicrobial stewardship / Procalcitonin",
-     "study_type": "Diagnostic accuracy meta-analysis (22 reports)",
-     "takeaway": "Procalcitonin missed about half of bacterial co-infections in patients with a confirmed respiratory virus",
-     "title": "Procalcitonin at initial hospital assessment for bacterial co-infection in patients with laboratory-confirmed respiratory viral infection: a systematic review and hierarchical diagnostic-accuracy meta-analysis.",
-     "journal": "Front Med (Lausanne)",
-     "pub_date": "2026",
-     "population": "22 reports of hospitalized patients with lab-confirmed respiratory viral infection (about 17,000 in the main analysis), searched through Aug 2026",
-     "pmid": "43151055",
-     "summary": "At 0.5 ng/mL, procalcitonin had a sensitivity of 52% and specificity of 76%, with a negative likelihood ratio of 0.64. Lowering the cutoff to 0.25 ng/mL raised sensitivity to 66% but dropped specificity to 55%. Certainty of evidence was very low, with varied reference standards and sampling.",
-     "why": "With flu, COVID and RSV season underway, a positive viral swab plus a low PCT doesn't rule out bacterial pneumonia in a sick patient. Start empiric antibiotics when the clinical picture calls for it, then use PCT trends and cultures at 48–72 hours to support stopping."
-    },
-    {
-     "topic": "Acute pain / Ketamine adjunct",
-     "study_type": "Systematic review & meta-analysis (16 RCTs)",
-     "takeaway": "Perioperative esketamine cut early pain, emergence agitation and intraoperative hypotension under sevoflurane anesthesia",
-     "title": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.",
-     "journal": "Eur J Clin Pharmacol",
-     "pub_date": "Dec 2026",
-     "population": "16 RCTs, 2,072 adults having sevoflurane-based general anesthesia, esketamine vs placebo, searched through Mar 2026",
-     "pmid": "43149846",
-     "summary": "Esketamine lowered resting pain at 24 hours (SMD −0.86, 95% CI −1.50 to −0.21) but not significantly at 48 hours. Emergence agitation (OR 0.39) and intraoperative hypotension (OR 0.51) were less common, while nausea, vomiting, dizziness and recovery-unit stay didn't differ. Certainty for the pain outcomes was low, and the clinical size of the pain effect is uncertain.",
-     "why": "Esketamine isn't used in US EDs, but racemic ketamine is, and these data echo what we see: modest opioid-sparing analgesia and less blood pressure drop than other sedatives. It supports subdissociative ketamine (about 0.1–0.3 mg/kg IV over 10–15 minutes) as an adjunct, not a replacement, for acute pain."
-    },
-    {
-     "topic": "Medication safety / Perioperative methadone",
-     "study_type": "Incident report case series (webAIRS)",
-     "takeaway": "Most reported perioperative methadone incidents involved respiratory depression, often with other sedatives and dosing errors",
-     "title": "Insights into perioperative methadone safety: A webAIRS case series analysis.",
-     "journal": "Anaesth Intensive Care",
-     "pub_date": "Dec 2026",
-     "population": "18 perioperative methadone incidents among 12,760 anesthesia incident reports, Australia and New Zealand, 2009–2025",
-     "pmid": "43152444",
-     "summary": "Methadone was judged likely or possibly contributory in 14 incidents, and 11 of those (79%) involved opioid-induced ventilatory impairment. Naloxone was given in 8 (typically 40–400 mcg boluses) with variable response, and 10 patients needed unplanned ICU or high-dependency admission. Half of incidents involved drug, dosing, communication or systems errors, often alongside other opioids, sedatives or pregabalin; no cardiac complications were attributed to methadone.",
-     "why": "Methadone's long, variable half-life means delayed respiratory depression after a patient leaves the ED or PACU. When a patient on methadone (perioperative or maintenance) gets extra opioids, gabapentinoids or benzodiazepines, plan for prolonged monitoring and a naloxone infusion rather than single boluses."
-    },
-    {
-     "topic": "Infectious disease / CAP",
-     "study_type": "Propensity-matched retrospective cohort",
-     "takeaway": "Omadacycline matched moxifloxacin for pneumonia response with half the adverse events, mostly GI",
-     "title": "Omadacycline vs. moxifloxacin for community-acquired pneumonia: a real-world retrospective comparative effectiveness and safety study.",
-     "journal": "Front Pharmacol",
-     "pub_date": "2026",
-     "population": "340 matched adults (170 per group) with community-acquired pneumonia, 1 hospital in Guangxi, China, Jun 2022–Dec 2024",
-     "pmid": "43151400",
-     "summary": "Early clinical response at 72–120 hours was 92.9% with omadacycline vs 91.2% with moxifloxacin, and overall response (96.5% vs 94.1%) and bacterial eradication were similar. Documented adverse events were less common with omadacycline (15.3% vs 31.7%), mainly fewer GI reactions (5.9% vs 21.8%). The study was too small to assess rare fluoroquinolone harms, included only patients treated at least 72 hours, and was single-center.",
-     "why": "For CAP patients where a fluoroquinolone is a poor fit (older adults, QT risk, aortic aneurysm, tendon problems), omadacycline is an FDA-approved oral or IV option. Cost and formulary access usually limit it, so the practical ED choice is still a beta-lactam plus azithromycin or doxycycline for most admitted patients."
     }
    ]
   }
