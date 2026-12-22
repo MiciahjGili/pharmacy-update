@@ -1,6 +1,90 @@
 {
  "issues": [
   {
+   "date": "2026-12-22",
+   "window": "Dec 21, 2026",
+   "note": "Quiet indexing day for EM pharmacotherapy, so this issue has 6 articles rather than padding with weaker ones.",
+   "bottom_line": [
+    "Pediatric septic shock: neither hydrocortisone nor vitamin C + hydrocortisone shortened time on vasoactives, and the combination doubled hypernatremia, so there is no case for routine vitamin C.",
+    "Ketorolac/NSAIDs after elective craniotomy were not linked to more 30-day ICH in a large matched cohort, which supports opioid-sparing analgesia in selected neuro patients.",
+    "ETCO2 that stays under 10 mmHg at 20 minutes of CPR predicted no ROSC (0/66), a useful data point for code-team discussions, though it is not yet a stand-alone termination rule."
+   ],
+   "articles": [
+    {
+     "topic": "Sepsis / Shock",
+     "study_type": "RCT",
+     "takeaway": "Hydrocortisone, with or without vitamin C, did not speed shock reversal in children with septic shock.",
+     "title": "Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.",
+     "journal": "JAMA Pediatrics",
+     "pub_date": "Dec 2026",
+     "population": "386 children (7 days to <18 y) with septic shock on vasoactives, 15 PICUs in Australia, NZ, India and Brazil",
+     "pmid": "43222190",
+     "summary": "In this open-label 3-arm trial, children got vitamin C 100 mg/kg + hydrocortisone 1 mg/kg q6h, hydrocortisone alone, or standard care for 72 h. Median time alive and free of vasoactives at day 7 was similar (5.2 vs 5.3 vs 4.9 days; adjusted differences of 0.39 and 0.71 days, not significant), and 28-day mortality and organ-support-free survival did not differ. Hypernatremia was more common with the combination (18.8% vs 9.0% vs 6.6%), and nearly half of the standard-care group got steroids anyway.",
+     "why": "It adds to the adult evidence against vitamin C in shock and is a reminder to watch sodium when stacking hydrocortisone with high-dose IV ascorbate."
+    },
+    {
+     "topic": "Resuscitation",
+     "study_type": "Prospective cohort",
+     "takeaway": "Serial ETCO2 during CPR predicted ROSC better than the first value; <10 mmHg at 20 min meant no ROSC.",
+     "title": "Serial ETCO2 Measurements During Cardiopulmonary Resuscitation: Association with ROSC and Prognostic Relevance to Termination of Resuscitation - A Multicentre Prospective Observational Study.",
+     "journal": "Resuscitation",
+     "pub_date": "Dec 2026",
+     "population": "516 intubated adults with nontraumatic in- or out-of-hospital cardiac arrest, multicentre",
+     "pmid": "43223444",
+     "summary": "ETCO2 was recorded every minute after intubation; 29.3% achieved ROSC. The initial value was not independently predictive, but discrimination improved over time (AUC 0.75 at 10 min, 0.80 at 20 min), and none of the 66 patients with ETCO2 <10 mmHg at minute 20 achieved ROSC. Adding the change in ETCO2 at 10 minutes modestly improved prediction.",
+     "why": "The pharmacist at the bedside during a code helps decide how long to keep giving drugs, and ETCO2 trends are part of that conversation."
+    },
+    {
+     "topic": "Acute pain / Neuro",
+     "study_type": "Cohort (propensity-matched)",
+     "takeaway": "Early NSAIDs, including ketorolac, after elective craniotomy were not linked to more intracranial hemorrhage.",
+     "title": "Association Between Early Postoperative Nonsteroidal Anti-inflammatory Drug Use and Intracranial Hemorrhage Rates Following Elective Craniotomy Procedures: A Multi-institutional Propensity Score Matched Study.",
+     "journal": "Neurosurgery",
+     "pub_date": "Dec 2026",
+     "population": "8,260 matched adults after elective craniotomy, TriNetX multi-institutional database, 2016–2026",
+     "pmid": "43221648",
+     "summary": "Patients given an NSAID on postoperative days 0–7 were matched 1:1 with patients who got none. 30-day ICH was 3.90% vs 3.35% (RR 1.16, 95% CI 0.93–1.46), and ketorolac specifically showed no excess (2.96% vs 3.32%; RR 0.89). Reoperations for bleeding were too rare to analyze.",
+     "why": "It supports NSAIDs as part of opioid-sparing analgesia in neurosurgical patients, a common question when these patients come back to the ED in pain."
+    },
+    {
+     "topic": "Antithrombotic management",
+     "study_type": "Retrospective cohort",
+     "takeaway": "A single antithrombotic agent did not raise bleeding after early bedside drainage of chronic subdural hematoma.",
+     "title": "Single antithrombotic therapy is not associated with symptomatic acute intracranial hemorrhage after early twist-drill craniostomy for chronic subdural hematoma.",
+     "journal": "Brain & Spine",
+     "pub_date": "2027",
+     "population": "1,300 twist-drill craniostomies within 24 h of cSDH diagnosis at one center, 2018–2025",
+     "pmid": "43219497",
+     "summary": "About 40% of procedures were in patients on antiplatelets, warfarin, DOACs or dual therapy, which were stopped and reversed under a standard protocol. Symptomatic new hemorrhage occurred in 1.6% overall, with no difference for any single agent vs none (RR 0.68, 95% CI 0.27–1.71); dual therapy was numerically higher (3.6%) but based on one event.",
+     "why": "With a standard reversal protocol in place, antithrombotic use alone need not delay drainage, which shapes how fast ED reversal decisions need to happen."
+    },
+    {
+     "topic": "Antimicrobial stewardship",
+     "study_type": "Systematic review / Meta-analysis",
+     "takeaway": "Rapid microbiology tests for bloodstream infection and pneumonia have not been shown to lower mortality.",
+     "title": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis.",
+     "journal": "Clinical Microbiology and Infection",
+     "pub_date": "Dec 2026",
+     "population": "43 studies, 26,068 patients with bloodstream infections or pneumonia",
+     "pmid": "43223452",
+     "summary": "Compared with conventional cultures, rapid tests showed no mortality difference (risk difference 0.00, 95% CI −0.01 to 0.01; moderate certainty) and no clear change in admissions, antibiotic adverse events or readmissions. Few studies targeted the sickest patients or those on ineffective empiric therapy, and inconsistent definitions limited pooling of process outcomes like time to effective therapy.",
+     "why": "Rapid tests only help when someone acts on the result, which argues for pharmacist-driven stewardship pathways rather than the test alone."
+    },
+    {
+     "topic": "Cardiology / Diabetes",
+     "study_type": "Cohort (propensity-matched)",
+     "takeaway": "Tirzepatide and semaglutide had similar cardiovascular outcomes in type 2 diabetes with PAD.",
+     "title": "Tirzepatide Versus Semaglutide in Patients with Type 2 Diabetes and Peripheral Artery Disease.",
+     "journal": "The American Journal of Medicine",
+     "pub_date": "Dec 2026",
+     "population": "14,794 matched adults with T2D and PAD, EHR data from 115 healthcare organizations",
+     "pmid": "43223435",
+     "summary": "Over one year, MACE (HR 1.04, 95% CI 0.90–1.20) and mortality (HR 0.85, 95% CI 0.67–1.07) did not differ. Revascularization was less frequent with tirzepatide (HR 0.66), but the major-amputation estimate leaned the other way and was imprecise (HR 1.68, 95% CI 0.90–3.10).",
+     "why": "For patients with PAD, the choice between incretin agents can rest on access, tolerability and weight goals; neither shows a clear limb advantage."
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "window": "Dec 20, 2026",
    "note": "A thin Sunday window with almost nothing from the big general or core EM and pharmacy journals, so most of these 8 picks are small or observational. The lead is an AJEM study of ED pharmacists at cardiac arrests. The other EM items are a small, early-stopped RCT of push-dose epinephrine in children, a trauma center comparison of andexanet and 4F-PCC for traumatic brain bleeds and a review of buccal midazolam for pediatric seizures (Cureus, so weigh it lightly). A terlipressin vs norepinephrine cohort, a Hong Kong RCT of rapid urine testing before antibiotics, an umbrella review of inhaled sedation and a Medicare study of DOACs vs warfarin after heart surgery round it out.",
@@ -1113,114 +1197,6 @@
      "pmid": "43166580",
      "summary": "Patients got dapagliflozin 10 mg daily plus standard care or standard care alone, started within 24 hours. Median discharge B-line count on 8-zone lung ultrasound was 4 vs 9 (shift −3, 95% CI −5 to −1), and complete decongestion (under 5 B-lines) was reached in 51% vs 17% (RR 2.99). Results held after adjusting for baseline B-lines, ejection fraction, kidney disease and NT-proBNP, though weight loss wasn't greater. Discharge timing varied and 14% lacked discharge scans.",
      "why": "SGLT2 inhibitors are being started earlier in heart failure admissions, sometimes while patients are still boarding. Starting dapagliflozin or empagliflozin 10 mg daily alongside IV loop diuretics is reasonable once the patient is eating and euvolemia isn't threatened; check ketones in anyone vomiting or fasting, and avoid it with an eGFR under about 20–25."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "window": "Dec 9, 2026",
-   "note": "A stronger Wednesday window with one major ED drug RCT: a double-blind trial of empiric 4F-PCC in bleeding trauma patients that showed harm. The other EM items are an Annals of Pharmacotherapy hydrocortisone vs methylprednisolone septic shock cohort, a large Australian GHB concentration-response study, a registry study of restraint and sedation in drug-related agitation, an ANGEL-TNK subgroup analysis of intra-arterial tenecteplase and a CDC analysis of overdose deaths in adults 65 and older. An NEJM cholera prophylaxis RCT and the 30-year WOSCOPS statin follow-up in JAMA round out 8 picks.",
-   "bottom_line": [
-    "Empiric 4F-PCC in trauma patients predicted to need massive transfusion raised 6-hour mortality (7.2% vs 4.1% with placebo) and nearly doubled dialysis-requiring AKI. Keep PCC for anticoagulant reversal; trauma-induced coagulopathy still gets balanced blood products and early TXA.",
-    "Methylprednisolone reversed septic shock about as fast as hydrocortisone, and steroids started within 12 hours of shock onset were linked to faster reversal. If hydrocortisone is short, an equivalent methylprednisolone dose is a reasonable substitute; either way, don't sit on steroids once pressor needs climb.",
-    "In 1,816 confirmed GHB poisonings, higher blood levels tracked with intubation and deep coma, but levels never come back in time to matter. Base airway decisions on serial exams of airway protection and ventilation, not on the reported dose."
-   ],
-   "articles": [
-    {
-     "topic": "Trauma hemorrhage / Empiric 4F-PCC",
-     "study_type": "RCT (double-blind, placebo-controlled)",
-     "takeaway": "Early empiric 4F-PCC in bleeding trauma patients raised 6-hour mortality and dialysis-requiring AKI vs placebo",
-     "title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion.",
-     "journal": "J Trauma Acute Care Surg",
-     "pub_date": "Dec 2026",
-     "population": "868 injured adults predicted to need a large-volume transfusion (median age 36, median ISS 29, median admission SBP 99), US-led large simple trial, Mar 2023–Sep 2024",
-     "pmid": "43159597",
-     "summary": "Patients got fixed-dose 4F-PCC (2,000 IU under 75 kg, 3,000 IU at 75 kg or more) or placebo on top of standard resuscitation. Death within 6 hours occurred in 7.2% with PCC vs 4.1% with placebo, and the Bayesian model gave only about a 3% probability that PCC lowered mortality at 6 or 24 hours (1.4% at 30 days). Dialysis-requiring AKI was more common with PCC (RR 1.82, 95% CI 1.17–2.83), while thromboembolism, ARDS and multiorgan failure didn't differ. The trial stopped early because of slow enrollment and lower-than-expected mortality.",
-     "why": "This tested PCC as an empiric hemostatic for trauma coagulopathy, not reversal of a known anticoagulant, and it argues firmly against that use. Keep 4F-PCC for documented warfarin or factor Xa inhibitor bleeding, and for trauma coagulopathy stick to balanced blood products plus TXA within 3 hours of injury (1 g over 10 minutes, then 1 g over 8 hours)."
-    },
-    {
-     "topic": "Sepsis / Corticosteroids in septic shock",
-     "study_type": "Retrospective cohort",
-     "takeaway": "Methylprednisolone reversed septic shock about as fast as hydrocortisone during the 2023 shortage",
-     "title": "Time to Shock Reversal with Hydrocortisone Versus Methylprednisolone in Patients with Septic Shock: A Retrospective Cohort Study.",
-     "journal": "Ann Pharmacother",
-     "pub_date": "Dec 2026",
-     "population": "131 medical ICU adults with septic shock (82 hydrocortisone, 49 methylprednisolone; median SOFA 9), UT Southwestern Medical Center, Dallas",
-     "pmid": "43155422",
-     "summary": "Patients were on a median 0.21 mcg/kg/min norepinephrine equivalent when steroids started. Median time to shock reversal was 71 hours with hydrocortisone vs 61 hours with methylprednisolone (P = 0.64), and mortality, ICU and hospital stay and shock recurrence didn't differ. Starting a steroid within 12 hours of shock onset went with faster reversal (51.5 vs 72.5 hours), as did starting it after vasopressin rather than before (62.3 vs 85.8 hours). The study is small, single-center and not randomized.",
-     "why": "Hydrocortisone 50 mg IV every 6 hours stays the default, but if it's short, methylprednisolone at an equivalent dose (about 40 mg/day, with little mineralocorticoid effect) looks like a workable substitute. The more actionable point for boarding patients is timing: start steroids once norepinephrine reaches about 0.25 mcg/kg/min for 4 hours or more rather than letting the decision drift to the ICU."
-    },
-    {
-     "topic": "Toxicology / GHB poisoning",
-     "study_type": "Multicenter ED cohort",
-     "takeaway": "Higher GHB blood levels predicted intubation and deep coma, but other effects plateaued, so levels can't guide airway decisions",
-     "title": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "1,816 patients with quantified blood GHB levels, 18 EDs in Victoria, Australia, Nov 2021–Jun 2026",
-     "pmid": "43158614",
-     "summary": "Median blood GHB was 130 mg/L (range 5–1,800). Intubation and severe CNS depression rose steeply above about 150–200 mg/L, while slow breathing and hypoxemia rose earlier and plateaued by about 250–300 mg/L; hypotension appeared mainly at high levels and hypothermia rose and then fell. Compared with the lowest quartile, the highest had about 6 times the odds of intubation (aOR 6.27, 95% CI 4.50–8.72) and 5 times the odds of severe CNS depression, after adjusting for opioid, benzodiazepine and methamphetamine co-detection.",
-     "why": "GHB has no antidote, and patients often wake abruptly within a few hours. Most do well with positioning, oxygen and close observation; decide on intubation from airway protection, ventilation and aspiration risk, and remember that co-ingested alcohol, benzodiazepines or opioids deepen respiratory depression. Expect withdrawal (sometimes severe) in daily users."
-    },
-    {
-     "topic": "Agitation / Drug-related behavioral disturbance",
-     "study_type": "Multicenter registry cohort",
-     "takeaway": "One in five ED drug-toxicity visits needed restraint or sedation, mostly with methamphetamine, often with two or more sedatives",
-     "title": "Physical Restraint, Parenteral Sedation and Clinical Outcomes in Acute Behavioural Disturbance Associated With Illicit Drug Toxicity: A Multicentre Emergency Department Cohort Study.",
-     "journal": "Emerg Med Australas",
-     "pub_date": "Dec 2026",
-     "population": "4,786 ED presentations with suspected illicit drug toxicity, Emerging Drugs Network of Australia–Victoria registry, Sep 2020–Dec 2025",
-     "pmid": "43156209",
-     "summary": "Restraint or parenteral sedation was used in 22% (1,035): restraint alone in 204, sedation alone in 521 and both in 310. Methamphetamine was detected slightly more often with intervention (73% vs 69%; OR 1.26), though blood levels were similar, while sedative drugs were more common in patients who didn't need it. Sedated patients typically received two agents, and rhabdomyolysis (6% vs 3%; OR 1.81) and longer ED and hospital stays were more common with intervention.",
-     "why": "Stacking several partial sedative doses prolongs restraint and raises the risk of oversedation. ED pharmacists can help standardize an adequate first dose (for example, IM droperidol 5–10 mg or midazolam 5–10 mg, or ketamine 4–5 mg/kg IM for severe agitation) and prompt CK, temperature checks and IV fluids, since stimulant-driven agitation plus restraint is a setup for rhabdomyolysis."
-    },
-    {
-     "topic": "Stroke / Intra-arterial lytics",
-     "study_type": "RCT prespecified secondary analysis (ANGEL-TNK)",
-     "takeaway": "Intra-arterial tenecteplase after thrombectomy improved recovery in moderate strokes but not clearly in the most severe",
-     "title": "Impact of Baseline Clinical Severity on Outcomes of Intra-Arterial Tenecteplase After Successful Endovascular Therapy: A Secondary Analysis of the ANGEL-TNK Trial.",
-     "journal": "J Am Heart Assoc",
-     "pub_date": "Dec 2026",
-     "population": "255 patients with anterior-circulation large-vessel occlusion and successful reperfusion 4.5–24 hours after onset, ANGEL-TNK trial, China",
-     "pmid": "43158146",
-     "summary": "Patients were randomized to IA tenecteplase or standard medical care after successful thrombectomy. With baseline NIHSS under 16, excellent 90-day outcome (mRS 0–1) occurred in 53.5% vs 36.5% (RR 1.48, 95% CI 1.06–2.07); with NIHSS 16 or more it was 23.6% vs 16.7% and not significant. The interaction test wasn't significant (P = 0.79), so the difference between subgroups may be chance, and safety outcomes were similar in both.",
-     "why": "Pairs with yesterday's IA alteplase meta-analysis: adjunctive IA lytics after thrombectomy are gaining evidence but aren't standard yet. Pharmacists verifying IA doses should account for any IV tenecteplase (0.25 mg/kg, max 25 mg) or alteplase already given in the ED, and protocols may end up targeting moderate rather than the most severe strokes."
-    },
-    {
-     "topic": "Toxicology / Overdose in older adults",
-     "study_type": "Population trend analysis (CDC WONDER)",
-     "takeaway": "Overdose deaths in adults 65 and older rose about 7-fold since 2013, with stimulants now involved in nearly two-thirds",
-     "title": "Opioid- and Stimulant-Involved Overdose Mortality Among US Adults Aged 65 Years or Older, 2013-2024.",
-     "journal": "J Am Geriatr Soc",
-     "pub_date": "Dec 2026",
-     "population": "43,391 opioid- or stimulant-involved overdose deaths in US adults aged 65 or older, CDC WONDER mortality data, 2013–2024",
-     "pmid": "43161086",
-     "summary": "Annual deaths climbed from 1,059 in 2013 to 7,290 in 2023 before dipping to 6,829 in 2024 (age-adjusted 2.27, 11.29 and 10.32 per 100,000). Stimulant involvement rose from 21% to 63% of deaths, and opioid-stimulant co-involvement from 5% to 26%. Most deaths were in adults aged 65–74, and non-Hispanic Black men had the steepest rise and the highest rates in every category.",
-     "why": "Older ED patients are rarely asked about drug use, yet they increasingly present with stimulant and opioid toxicity layered on cardiac disease and polypharmacy. Ask regardless of age, offer naloxone at discharge, and consider cocaine or methamphetamine in an older patient with chest pain, stroke symptoms or agitation."
-    },
-    {
-     "topic": "Infectious disease / Cholera prophylaxis",
-     "study_type": "RCT (double-blind, household-randomized)",
-     "takeaway": "One dose of azithromycin cut cholera infection in child household contacts by about 60% without lasting resistance",
-     "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
-     "journal": "N Engl J Med",
-     "pub_date": "Dec 2026",
-     "population": "627 children aged 1–15 in 402 households of patients with confirmed cholera, Bangladesh",
-     "pmid": "43159668",
-     "summary": "Households were randomized to a single dose of azithromycin or placebo for the children. Culture-confirmed V. cholerae infection within 7 days occurred in 8.6% vs 21.4% (HR 0.41, 95% CI 0.25–0.68), and in children who were culture-negative at baseline, 0.4% vs 11.0%. No azithromycin-resistant cholera emerged; stool macrolide-resistance genes rose at day 4 but didn't differ from placebo by 6 months, and no treatment-related serious adverse events occurred.",
-     "why": "Cholera is uncommon in US EDs but appears in returning travelers and outbreak settings, and azithromycin is already the preferred treatment for children and pregnant patients. The broader stewardship takeaway is that a single targeted prophylactic dose worked without a lasting shift in resistance genes."
-    },
-    {
-     "topic": "Cardiology / Statins",
-     "study_type": "RCT long-term follow-up (WOSCOPS)",
-     "takeaway": "Five years of pravastatin in midlife men still cut cardiovascular deaths by 16% nearly 30 years later",
-     "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
-     "journal": "JAMA",
-     "pub_date": "Dec 2026",
-     "population": "6,595 Scottish men aged 45–64 with high LDL-C and no prior MI, randomized 1989–1991 and followed up to 30 years through health record linkage",
-     "pmid": "43159101",
-     "summary": "Men got pravastatin 40 mg daily or placebo for a mean of 4.9 years, and by 20 years about 77% in both groups were taking statins anyway. At a median of 25.9 years, the original pravastatin group still had fewer MI hospitalizations (rate ratio 0.80, 95% CI 0.70–0.93) and lower cardiovascular mortality (17.6% vs 20.5%; rate ratio 0.84). All-cause mortality wasn't significantly lower (HR 0.95), though mean survival was about 5 months longer, and noncardiovascular hospitalizations and deaths didn't increase.",
-     "why": "Early LDL lowering pays off for decades, which argues against stopping statins casually. When an ED patient says they quit a statin over side effects, it's worth flagging for follow-up; many complaints resolve with a different agent, lower dose or alternate-day dosing."
     }
    ]
   }
