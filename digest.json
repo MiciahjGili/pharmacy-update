@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2026-12-27",
+   "window": "Dec 26, 2026",
+   "note": "Another light post-holiday PubMed day with no new ED pharmacy trials, so this issue leans on meta-analyses and observational cohorts.",
+   "bottom_line": [
+    "A negative MRSA nasal PCR had a ~93% NPV in diabetic foot infection, osteomyelitis and septic joint, so it can support stopping empiric vancomycin when cultures agree.",
+    "Acetylcholinesterase inhibitors in sepsis look promising in 4 small RCTs (low certainty), but they are not ready for routine use.",
+    "Eplerenone caused far less gynecomastia and hyperkalemia than spironolactone in HF. Its mortality signal is mostly observational."
+   ],
+   "articles": [
+    {
+     "topic": "Sepsis",
+     "study_type": "Meta-analysis",
+     "takeaway": "Adding an acetylcholinesterase inhibitor in sepsis may lower 28–30-day mortality, but the evidence is low certainty.",
+     "title": "Effect of Adjunctive Acetylcholinesterase Inhibitor Therapy on Mortality in Sepsis and Septic Shock: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "journal": "Journal of Intensive Care Medicine",
+     "pub_date": "Dec 2026",
+     "population": "4 RCTs, 335 adults with sepsis or septic shock (including severe COVID-19)",
+     "pmid": "43242537",
+     "summary": "The authors pooled RCTs comparing adjunctive acetylcholinesterase inhibitors with standard care. Mortality at 28–30 days was lower with treatment (RR 0.60, 95% CI 0.43–0.84), and SOFA scores (about 3 points) and ICU stay were also lower, all rated low certainty. Safety reporting varied too much between trials to pool, so the authors advise against routine use for now.",
+     "why": "This is an anti-inflammatory 'cholinergic pathway' idea to watch, but too small and too uncertain on safety to change sepsis bundles yet."
+    },
+    {
+     "topic": "Toxicology / harm reduction",
+     "study_type": "Mixed-methods evaluation",
+     "takeaway": "A campus naloxone vending machine was well accepted, and students who carried naloxone felt more ready to respond to an overdose.",
+     "title": "\"You Never Know When You're Gonna Need It.\" Preventing Opioid Overdose on a College Campus: Evaluation of a Naloxone Vending Machine.",
+     "journal": "Health Promotion Practice",
+     "pub_date": "Dec 2026",
+     "population": "320 survey respondents and 18 interviewees at one US university",
+     "pmid": "43242318",
+     "summary": "After a naloxone vending machine was installed in 2023, investigators surveyed and interviewed students about awareness, use and barriers. Students used it mainly to be prepared and because access was easy and free. Stigma and logistics were the main barriers. Students who carried naloxone reported more confidence in recognizing and reversing an overdose.",
+     "why": "This supports low-barrier naloxone distribution, which ED pharmacists can push alongside take-home naloxone at discharge."
+    },
+    {
+     "topic": "Stroke / antiplatelets",
+     "study_type": "Cohort",
+     "takeaway": "Generic clopidogrel and cilostazol worked as well as the brand-name drugs for preventing recurrent stroke, with no added bleeding.",
+     "title": "Comparison of benefit and risk between generic and brand antiplatelet drugs in patients with non-cardioembolic ischaemic stroke: a retrospective cohort study using MID-NET in Japan.",
+     "journal": "BMJ Open",
+     "pub_date": "Dec 2026",
+     "population": "13,804 Japanese patients with non-cardioembolic ischemic stroke (8,794 on clopidogrel, 5,010 on cilostazol)",
+     "pmid": "43243301",
+     "summary": "Using a national hospital database, this study compared new users of generic and brand antiplatelets with weighted Cox models. Recurrent stroke did not differ significantly (clopidogrel HR 1.23, 95% CI 0.89–1.69; cilostazol HR 0.87, 0.69–1.10). Bleeding needing admission was similar for clopidogrel and slightly lower with generic cilostazol (HR 0.68).",
+     "why": "This is real-world evidence you can use to reassure patients and prescribers about generic substitution for secondary stroke prevention."
+    },
+    {
+     "topic": "Antimicrobial stewardship",
+     "study_type": "Cohort",
+     "takeaway": "A negative MRSA nasal PCR rules out MRSA well in diabetic foot, bone and joint infections (NPV about 93%).",
+     "title": "Clinical utility of methicillin-resistant Staphylococcus aureus (MRSA) nasal swab polymerase chain reaction (PCR) for diabetic foot infections, osteomyelitis, and joint infections in adult patients.",
+     "journal": "Diagnostic Microbiology and Infectious Disease",
+     "pub_date": "Dec 2026",
+     "population": "409 adults with DFI, osteomyelitis or joint infection, Northeast Florida health system",
+     "pmid": "43242826",
+     "summary": "This retrospective cohort compared nasal MRSA PCR results with culture data. Overall NPV was 93% (DFI 92%, osteomyelitis 93%, joint 94%), while PPV was only 49%, ranging from 36% in DFI to 61% in joint infection. The authors conclude a negative swab can support de-escalation alongside cultures and clinical judgment.",
+     "why": "This extends the nasal-swab de-escalation tool from pneumonia to common ED and inpatient bone and soft-tissue infections."
+    },
+    {
+     "topic": "Critical care / ID",
+     "study_type": "Cohort",
+     "takeaway": "Monitoring sulfamethoxazole levels in ICU patients with PCP often changed doses but did not improve survival or reduce toxicity.",
+     "title": "Sulfamethoxazole Therapeutic Drug Monitoring and Clinical Outcomes in Critically Ill Patients With Pneumocystis Pneumonia.",
+     "journal": "International Journal of Antimicrobial Agents",
+     "pub_date": "Dec 2026",
+     "population": "186 critically ill adults with PCP on TMP-SMX, multicenter, 2018–2025",
+     "pmid": "43243251",
+     "summary": "A day-10 landmark analysis compared patients with and without SMX level monitoring. TDM was not associated with 30-day mortality (aOR 0.69, 95% CI 0.32–1.49), 90-day mortality or toxicity, even though it led to dose changes in 48% of monitored patients. Only 56% of levels were drawn at the right time, and SMX concentrations did not track with outcomes.",
+     "why": "This questions routine SMX level targeting and puts the focus back on renal-adjusted dosing and clinical monitoring."
+    },
+    {
+     "topic": "Cardiology / heart failure",
+     "study_type": "Meta-analysis",
+     "takeaway": "Eplerenone was linked to lower mortality and much less gynecomastia and hyperkalemia than spironolactone in HF.",
+     "title": "Eplerenone Versus Spironolactone in Heart Failure: A Systematic Review and Meta-Analysis of Reconstructed Individual Participant Data.",
+     "journal": "Cardiology in Review",
+     "pub_date": "Dec 2026",
+     "population": "18 studies (4 RCTs), 123,798 patients with heart failure",
+     "pmid": "43242683",
+     "summary": "The authors rebuilt patient-level survival data from published curves. Eplerenone was associated with lower all-cause mortality (HR 0.81) and CV death (HR 0.76), with no difference in HF hospitalization. Gynecomastia (0/595 vs 50/597) and hyperkalemia (RR 0.60) were less common, but the mortality finding rests mostly on one large observational study.",
+     "why": "This is useful for choosing an MRA when hyperkalemia or gynecomastia is a concern, but it does not prove eplerenone saves more lives."
+    },
+    {
+     "topic": "Anticoagulation",
+     "study_type": "Cohort",
+     "takeaway": "Starting an anticoagulant early after bioprosthetic valve replacement was linked to better survival, but more bleeding after AVR.",
+     "title": "Early Anticoagulation and Survival After Surgical Bioprosthetic Aortic and Mitral Valve Replacement.",
+     "journal": "The Annals of Thoracic Surgery",
+     "pub_date": "Dec 2026",
+     "population": "37,395 US adults without AF after isolated bioprosthetic AVR (28,537) or MVR (8,858), EHR network",
+     "pmid": "43243174",
+     "summary": "In propensity-matched cohorts, an anticoagulant started within 7 days after surgery was associated with lower 1-year mortality after AVR (3.2% vs 5.0%; HR 0.58) and MVR (5.2% vs 13.6%; HR 0.31). Major bleeding doubled after AVR (4.0% vs 2.0%) but was not significantly higher after MVR. As an observational study, it may be affected by residual confounding.",
+     "why": "Expect these post-valve patients in the ED on anticoagulants. The study adds support for early anticoagulation after MVR in particular."
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "window": "Dec 25, 2026",
    "note": "Christmas Day was a very light PubMed day with no new ED pharmacy trials, so this issue is shorter and leans on reviews, a registry cohort and two case-level reports.",
@@ -1125,114 +1221,6 @@
      "pmid": "43189370",
      "summary": "After the pathway launched, median direct thrombin inhibitor duration fell from 9 to 7 days and initial DOAC use rose from 12% to 25%, but neither change was statistically significant. Median IV DTI cost per patient dropped from about $1,567 to $829, which was significant. Thrombosis remained common (58% vs 39%) and major bleeding was the same (3 patients in each group). Discharge on warfarin and VTE predicted longer DTI use. The study is small and underpowered for clinical outcomes.",
      "why": "When HIT is suspected in the ED (a 4T score of 4 or more), stop all heparin including flushes and heparin-coated lines, send an anti-PF4 test and start a non-heparin anticoagulant rather than nothing. Argatroban (reduced starting doses in hepatic dysfunction or critical illness) suits unstable patients, while ASH guidelines support a DOAC such as rivaroxaban for stable patients, which avoids days of drip titration."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "window": "Dec 14, 2026",
-   "note": "A better Monday window with two ED drug RCTs: PEITHO-3 in the Lancet, testing reduced-dose alteplase in intermediate-risk PE, and a three-arm French trial of insulin-dextrose, nebulized salbutamol or both for ED hyperkalemia. The other EM items are a 4,500-patient cohort on head CT in older anticoagulated fall patients, a JAMA Network Open study of early discharge for PE in pregnancy and a San Francisco series on 3-day methadone bridging. A review of precision beta-lactam dosing, a JAMA Network Open study of prescriber beliefs and prolonged opioid use, and a community pharmacist MOUD maintenance model round out 8 picks.",
-   "bottom_line": [
-    "In PEITHO-3, half-dose alteplase (0.6 mg/kg, max 50 mg) plus anticoagulation didn't reduce death, decompensation or recurrent PE in intermediate-risk PE (4% vs 5%), and caused 6 severe bleeds, including 2 intracranial, vs none with placebo. For normotensive PE with RV strain, anticoagulate, monitor closely and keep lytics for patients who decompensate.",
-    "In 398 ED patients with a median potassium of 6.2, insulin-dextrose plus 10 mg nebulized salbutamol (albuterol) lowered potassium more at 60 minutes (1.3 mEq/L) than insulin-dextrose (1.1) or salbutamol alone (0.8). For significant hyperkalemia, give both after IV calcium for ECG changes, and watch glucose for hours after the insulin.",
-    "Among 77 pregnant patients with PE, about a quarter got a UFH drip, mostly without a guideline reason, while all 24 sent home within 24 hours were on LMWH and none had a serious adverse event. Default pregnant PE patients to weight-based LMWH (DOACs and warfarin are avoided in pregnancy) and keep UFH for those who may need lytics or a procedure."
-   ],
-   "articles": [
-    {
-     "topic": "Pulmonary embolism / Reduced-dose thrombolysis",
-     "study_type": "RCT (double-blind, placebo-controlled, PEITHO-3)",
-     "takeaway": "Half-dose alteplase didn't improve outcomes in intermediate-risk PE and caused more severe bleeding",
-     "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
-     "journal": "Lancet",
-     "pub_date": "Dec 2026",
-     "population": "798 adults (median age 70) with PE, RV:LV ratio over 1.0, elevated troponin and at least one severity sign (SBP under 110, tachypnea or hypoxemia, or heart failure), 58 hospitals in 10 countries, 2021–2026",
-     "pmid": "43186684",
-     "summary": "Patients were randomized within 6 hours to alteplase 0.6 mg/kg (max 50 mg) over 15 minutes or placebo, with therapeutic anticoagulation in both arms. Death, hemodynamic decompensation or symptomatic recurrent PE within 30 days occurred in 4% (14) with alteplase vs 5% (20) with placebo (adjusted risk difference −1.5 points, 95.1% CI −4.3 to 1.3; P = 0.29). Severe or life-threatening bleeding occurred in 6 of 395 alteplase patients vs none of 400 on placebo, including 2 intracranial hemorrhages and none fatal. Events were fewer than the trial expected, which limited its power.",
-     "why": "Even a reduced dose didn't earn its bleeding risk in normotensive patients with RV strain, matching PEITHO's full-dose result. ED pharmacists can steer these patients toward prompt anticoagulation (LMWH or UFH if a procedure may follow) with close monitoring and a PE response team, and keep alteplase (100 mg over 2 hours, or a 50 mg bolus in arrest) for decompensation or high-risk PE."
-    },
-    {
-     "topic": "Electrolyte emergencies / Hyperkalemia",
-     "study_type": "RCT (multicenter, open-label, 3-arm)",
-     "takeaway": "Insulin-dextrose plus nebulized salbutamol lowered potassium more at an hour than either drug alone",
-     "title": "Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial.",
-     "journal": "JAMA Intern Med",
-     "pub_date": "Dec 2026",
-     "population": "398 adults (median age 76, median potassium 6.2 mEq/L) with potassium of 5.5 or higher, 13 French EDs, Dec 2019–Dec 2025",
-     "pmid": "43185201",
-     "summary": "Patients were randomized to nebulized salbutamol 10 mg over 30 minutes, IV regular insulin 10 units with 500 mL of 10% dextrose over 30 minutes, or both. Mean potassium fell by 0.8, 1.1 and 1.3 mEq/L at 60 minutes, and the combination beat salbutamol by 0.44 mEq/L (95% CI 0.28–0.59) and insulin-dextrose by 0.22 mEq/L (95% CI 0.06–0.39). Adverse events were similar except for less hyperglycemia with salbutamol alone. The trial was unblinded, its entry threshold was lowered from 6.0 to 5.5 mid-trial, and clinical outcomes weren't powered.",
-     "why": "Supports routinely pairing the two shifting agents rather than choosing one. In order sets, give IV calcium first for ECG changes, then insulin 10 units (or 5 units or 0.1 unit/kg in kidney failure or low body weight) with at least 50 g of dextrose, plus albuterol 10–20 mg nebulized; check glucose hourly for about 4–6 hours and remember these only buy time until potassium is removed."
-    },
-    {
-     "topic": "Anticoagulation / Head trauma in older adults",
-     "study_type": "Retrospective cohort (level 1 trauma center)",
-     "takeaway": "Only 6% of anticoagulated older adults had a brain bleed after a low-energy fall, and under 1% needed surgery",
-     "title": "Is a mandatory cranial computed tomography in elderly patients on anticoagulation without any neurological symptoms after a low-energy trauma necessary?",
-     "journal": "Injury",
-     "pub_date": "Dec 2026",
-     "population": "4,523 adults aged 65 or older on oral antithrombotic therapy who had head CT after a low-energy fall with head injury, 1 level 1 trauma center, 2013–2022",
-     "pmid": "43186522",
-     "summary": "Intracranial hemorrhage was found in 5.8% (264), but only 0.6% (29) needed surgery, and overall mortality was 0.8%. Clopidogrel monotherapy, taking more than one antithrombotic and a GCS below 15 were linked to bleeding. Over the decade, antithrombotic use among these patients rose 115% and CT use 46%. The authors estimate that limiting CT to higher-risk groups would cut scans by about 23.5%, but they stress the rule needs prospective testing before CT is withheld.",
-     "why": "Current guidelines still call for CT in these patients, so this doesn't change ED practice yet. It does show that most bleeds are small and few need surgery, which matters for reversal: give 4F-PCC or andexanet for a confirmed, significant bleed rather than empirically, and note that clopidogrel and dual therapy carried the most risk."
-    },
-    {
-     "topic": "Pulmonary embolism / PE in pregnancy",
-     "study_type": "Retrospective cohort (21 hospitals)",
-     "takeaway": "A third of pregnant patients with PE went home within 24 hours on LMWH, with no serious adverse events",
-     "title": "Pregnant Adults With Acute Pulmonary Embolism Selected for Early Discharge.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Dec 2026",
-     "population": "77 pregnant adults (median age 31.5, a third in the third trimester) with acute PE, 21 Kaiser Permanente Northern California community hospitals, 2011–2024",
-     "pmid": "43185228",
-     "summary": "Early discharge within 24 hours happened in 24 patients (31%), who had similar vital signs and symptoms to those who stayed longer but more often had segmental or subsegmental PE (88% vs 60%); distal PE was the only independent predictor (adjusted RR 3.94). All early-discharge patients started on LMWH, compared with 62% of those who stayed. Twenty patients (26%) got an IV UFH drip, only 3 with a guideline-based reason. No early-discharge patient had a serious adverse event or a 90-day major outcome, though 2 returned within a week for less serious PE-related admissions.",
-     "why": "Pregnant patients were left out of the trials behind outpatient PE care, so data like these help. LMWH is the anticoagulant of choice in pregnancy (for example, enoxaparin 1 mg/kg every 12 hours by actual weight); avoid DOACs and warfarin, reserve UFH for patients who may need thrombolysis, delivery or a procedure soon, and arrange close obstetric and anticoagulation follow-up before discharge."
-    },
-    {
-     "topic": "Toxicology / Methadone bridging",
-     "study_type": "Retrospective case series",
-     "takeaway": "Two-thirds of patients started on 3-day bridge methadone reached an opioid treatment program within a week, with no safety events",
-     "title": "Implementing three-day methadone in a low-threshold Bridge Clinic: impact of OTP referral pathways on treatment retention.",
-     "journal": "Addict Sci Clin Pract",
-     "pub_date": "Sep 2026",
-     "population": "166 adults with opioid use disorder given methadone under the 3-day rule, San Francisco General Hospital Bridge Clinic, Jun 2024–Jul 2025",
-     "pmid": "43181902",
-     "summary": "Federal rules let practitioners outside an opioid treatment program (OTP) give up to 3 days of methadone to bridge patients to enrollment. Of 166 patients, 63% linked to an OTP within 7 days, and 62% of those were still in treatment at 30 days. Patients referred over from the OTP when they couldn't finish intake had about 3 times the odds of 30-day retention. No methadone-related ED visits, hospitalizations or deaths occurred within 30 days, though the design has no comparison group.",
-     "why": "The same 3-day rule applies in the ED, and it can turn an overdose or withdrawal visit into a methadone start for patients who prefer it to buprenorphine. ED pharmacists can build a protocol with conservative first doses (commonly 20–30 mg, max 40 mg on day 1), PDMP and QT checks, a warm handoff to an OTP and naloxone at discharge."
-    },
-    {
-     "topic": "Antimicrobial dosing / Beta-lactams in critical illness",
-     "study_type": "Narrative review",
-     "takeaway": "Standard beta-lactam doses often miss exposures needed to suppress resistance, and precision dosing may help",
-     "title": "Can optimized beta-lactam dosing prevent gram-negative antimicrobial resistance in critically ill patients?",
-     "journal": "Expert Opin Drug Metab Toxicol",
-     "pub_date": "Dec 2026",
-     "population": "Review of PK/PD and model-informed precision dosing studies of beta-lactams in critically ill adults, 1980–2025",
-     "pmid": "43182136",
-     "summary": "Laboratory PK/PD studies consistently show that preventing resistance from emerging takes higher beta-lactam exposures than curing the infection does. Fixed dosing in critically ill patients often lands too low, or sometimes toxic. Model-informed precision dosing, which combines population PK models, patient factors and drug levels, can hit those targets more reliably and may improve cure, but clinical evidence that it prevents resistance is limited by small studies and a lack of patient- and pathogen-specific targets.",
-     "why": "Adds to Saturday's augmented renal clearance review: underdosing in the first days of sepsis risks both failure and resistance. In the ED, give full loading doses without renal adjustment, start extended infusions for piperacillin-tazobactam, cefepime and meropenem, and flag patients at high risk for underdosing (young, trauma, burns) for early level-guided dosing where available."
-    },
-    {
-     "topic": "Opioid stewardship / Prescriber beliefs",
-     "study_type": "Survey linked to case-control study",
-     "takeaway": "Clinicians who believed opioids work for chronic pain were more likely to have patients slide into prolonged use",
-     "title": "Unintended Prolonged Opioid Use and Clinician Factors.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Dec 2026",
-     "population": "235 clinicians (60% physicians) who wrote first opioid prescriptions to opioid-naive patients, Olmsted County, Minnesota, 2019–2023",
-     "pmid": "43185230",
-     "summary": "Clinicians completed a validated attitudes survey, and their index prescriptions were linked to whether patients were still using opioids episodically or long term at 3 months. Stronger belief that opioids work for chronic noncancer pain (OR 1.21 per point) or nociceptive pain (OR 1.17) was associated with unintended prolonged use. Clinicians who spent more of their week managing chronic pain (OR 0.40) and female clinicians (OR 0.49) had lower odds. Only a third of eligible clinicians responded, which may bias the results.",
-     "why": "ED discharges are a common first opioid exposure, so prescriber habits matter. ED pharmacists can support opioid-sparing defaults in discharge order sets (scheduled acetaminophen plus an NSAID where safe, small opioid quantities of about 3 days or less) and use stewardship feedback that targets beliefs, not just prescribing counts."
-    },
-    {
-     "topic": "Pharmacist-led care / Opioid use disorder",
-     "study_type": "Practice description (implementation study)",
-     "takeaway": "Three Washington community pharmacies set up pharmacist prescribing for MOUD maintenance, linked to ED-started patients",
-     "title": "A community pharmacist-delivered model of care for maintenance management of medications for opioid use disorder.",
-     "journal": "J Am Pharm Assoc (2003)",
-     "pub_date": "Dec 2026",
-     "population": "3 independent community pharmacies in different regions of Washington State, Sep 2025–Mar 2026",
-     "pmid": "43186763",
-     "summary": "The pharmacies already dispensed oral MOUD and naloxone and could bill for medical services, and the new model added pharmacist prescribing, medication management, education and care coordination. A state linkage service routed patients who started MOUD in EDs or other acute settings to these pharmacies for ongoing care. The authors mapped 10 implementation strategies used over 5 months before launch, grouped into champions, role changes, training and referral pathways. Patient outcomes aren't reported yet.",
-     "why": "The weak link in ED-started buprenorphine is the first follow-up visit. Where pharmacist prescribing is allowed, ED pharmacists can partner with community pharmacies like these as a bridge destination, sending a clear handoff with the dose, last dose time and a prescription that covers the gap."
     }
    ]
   }
