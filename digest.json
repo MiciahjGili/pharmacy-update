@@ -1,6 +1,90 @@
 {
  "issues": [
   {
+   "date": "2026-12-28",
+   "window": "Dec 27, 2026",
+   "note": "Quiet Sunday indexing day: 6 solid picks rather than padding to 8.",
+   "bottom_line": [
+    "Fentanyl-exposed patient with profound bradycardia and sedation out of proportion to opioid effect? Think medetomidine; naloxone treats only the opioid part, and withdrawal may need dexmedetomidine.",
+    "For undifferentiated ED agitation without a benzo-specific indication, a 201k-encounter cohort links antipsychotics to far less intubation than benzodiazepines (0.9% vs 4.8%), at the cost of more EPS and QT-type events.",
+    "Stopping an SGLT2 inhibitor after a GU infection admission was associated with roughly double the short-term MACE risk; restart decisions deserve a deliberate risk-benefit talk."
+   ],
+   "articles": [
+    {
+     "topic": "Toxicology",
+     "study_type": "Narrative review",
+     "takeaway": "Medetomidine adulterant causes deep sedation and bradycardia; withdrawal can need dexmedetomidine.",
+     "title": "Medetomidine in the Illicit Drug Supply: Emergency Management of Intoxication and Withdrawal.",
+     "journal": "Journal of Emergency Medicine",
+     "pub_date": "Nov 2026",
+     "population": "Literature through Oct 2026 (human studies, surveillance and public health reports)",
+     "pmid": "43243689",
+     "summary": "This review pulls together what is known about medetomidine, a potent veterinary alpha-2 agonist now mixed into the fentanyl supply. Intoxication brings marked CNS depression and bradycardia with labile blood pressure. Standard toxicology screens miss it, and naloxone only addresses the co-ingested opioid. Withdrawal looks like severe adrenergic storm (hypertension, tachycardia, agitation, vomiting) and is managed with oral alpha-2 agonists or IV dexmedetomidine plus opioid withdrawal treatment. Atipamezole is still investigational.",
+     "why": "Gives the ED pharmacist a practical framework for an emerging adulterant: titrate dexmedetomidine for withdrawal, and don't chase persistent bradycardia with more naloxone."
+    },
+    {
+     "topic": "Agitation / sedation",
+     "study_type": "Cohort (propensity-matched)",
+     "takeaway": "Antipsychotics for ED agitation tied to ~80% lower intubation odds than benzodiazepines.",
+     "title": "Outcomes After Antipsychotic Versus Benzodiazepine Treatment for Acute Agitation in the Emergency Department.",
+     "journal": "Journal of Emergency Medicine",
+     "pub_date": "Nov 2026",
+     "population": "201,729 adult ED agitation encounters, TriNetX multicenter network, 2014-2024 (61,027 matched pairs)",
+     "pmid": "43243690",
+     "summary": "Adults sedated for agitation (excluding seizure and alcohol withdrawal) were compared after propensity matching. Intubation within 24 hours occurred in 0.9% with antipsychotics vs 4.8% with benzodiazepines (OR 0.18), and ICU admission, NIV, hypotension, restraint use and aspiration pneumonia were also lower. Extrapyramidal symptoms, ventricular dysrhythmias and falls were more frequent with antipsychotics. Because this is retrospective EHR data, confounding by indication remains likely.",
+     "why": "Supports antipsychotic-first protocols for undifferentiated agitation, paired with EPS treatment and QTc and arrhythmia vigilance."
+    },
+    {
+     "topic": "Anticoagulation / GI bleed",
+     "study_type": "Cohort (claims)",
+     "takeaway": "Antithrombotics are only modestly more likely to be deprescribed after an ED GI-bleed visit.",
+     "title": "Patterns of Deprescribing After an Emergency Department Visit due to Gastrointestinal Bleeds Among Concomitant Users of Antithrombotics and Other Medications.",
+     "journal": "Pharmacoepidemiology and Drug Safety",
+     "pub_date": "Jan 2027",
+     "population": "375,510 ED patients on antithrombotics plus interacting meds, MarketScan 2016-2023 (9,145 with GI bleed)",
+     "pmid": "43243881",
+     "summary": "The authors compared antithrombotic deprescribing (stopping, switching or dose reduction) in patients whose ED visit was for a GI bleed vs any other reason. With weighting, a GI bleed raised the odds of antithrombotic deprescribing only modestly (OR 1.33). Bleed-promoting co-medications such as NSAIDs or SSRIs were not more often stopped overall, and only slightly more often (OR 1.06) among patients who stayed on the antithrombotic.",
+     "why": "An ED GI bleed is a missed chance to stop risky co-medications; this is a clear target for pharmacist discharge reconciliation."
+    },
+    {
+     "topic": "Toxicology / addiction",
+     "study_type": "Meta-analysis",
+     "takeaway": "GLP-1 RA use linked to fewer overdoses in SUD, but certainty is low.",
+     "title": "Incretin-Based Therapies Across Substance Use Disorders: A Systematic Review and Meta-Analysis.",
+     "journal": "Diabetes, Obesity & Metabolism",
+     "pub_date": "Dec 2026",
+     "population": "23 studies: 8 RCTs (n=707) and 15 observational studies (~1.69 million people)",
+     "pmid": "43243876",
+     "summary": "In observational data from people with established SUD, GLP-1 RA or tirzepatide use was associated with fewer overdoses (pooled ratio 0.61) and fewer SUD-related hospitalizations (0.74). GRADE certainty was low to very low, and the findings rest on a handful of overlapping datasets. In RCTs, semaglutide reduced heavy drinking in alcohol use disorder, while exenatide, and dulaglutide for smoking, did not show benefit. Results were null for cocaine.",
+     "why": "Useful context as patients ask about GLP-1s for addiction: there is a signal, but it is not yet a reason to prescribe for overdose prevention."
+    },
+    {
+     "topic": "Cardiology / ID",
+     "study_type": "Cohort (VA)",
+     "takeaway": "Continuing SGLT2i after a GU infection admission halved MACE but raised reinfection.",
+     "title": "Post-Discharge Sodium-Glucose Cotransporter-2 Inhibitor Exposure and Clinical Outcomes After Hospitalization for Genitourinary Infection.",
+     "journal": "Pharmacotherapy",
+     "pub_date": "Jan 2027",
+     "population": "3,999 Veterans on SGLT2i before admission for a GU infection, VHA 2016-2022",
+     "pmid": "43243616",
+     "summary": "SGLT2i use after discharge was modeled as a time-varying exposure over two years, and 36% of patients stopped permanently. Continued use was associated with lower MACE or death (aHR 0.50 at day 90, 0.70 at 2 years). It was also associated with more readmissions for uncomplicated GU infection (aHR 1.32-1.40) and, early on, complicated GU infection (aHR 1.20 at day 90).",
+     "why": "Argues against reflexively stopping an SGLT2i at discharge after a UTI. Weigh cardiorenal benefit against reinfection risk for each patient."
+    },
+    {
+     "topic": "Antiplatelets / OB",
+     "study_type": "Cohort",
+     "takeaway": "Neither 81 mg nor 162 mg aspirin significantly raised adjusted postpartum hemorrhage risk.",
+     "title": "Aspirin Dose and Risk of Postpartum Hemorrhage.",
+     "journal": "Obstetrics & Gynecology",
+     "pub_date": "Dec 2026",
+     "population": "23,166 singleton deliveries at one US academic center, 2017-2024",
+     "pmid": "43243519",
+     "summary": "Unadjusted PPH rates were higher with aspirin (17% vs 12%), but after adjusting for delivery mode and other factors, neither 81 mg (aOR 1.10) nor 162 mg (aOR 1.08) was significantly associated with PPH or transfusion. Blood loss rose slightly with 162 mg (geometric mean ratio 1.05), and 162 mg was linked to higher PPH odds in vaginal deliveries.",
+     "why": "Reassuring bleeding data as more practices move to 162 mg aspirin for preeclampsia prevention; keep watching vaginal deliveries."
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "window": "Dec 26, 2026",
    "note": "Another light post-holiday PubMed day with no new ED pharmacy trials, so this issue leans on meta-analyses and observational cohorts.",
@@ -1125,102 +1209,6 @@
      "pmid": "43195291",
      "summary": "The lab changed its culture report comment on inducible AmpC resistance in February 2023. Definitive ceftriaxone or piperacillin-tazobactam use rose from 5.0% to 45.8% (adjusted OR 17.7, 95% CI 1.9–162.6). No patient needed retreatment for the same organism, and no ceftriaxone or piperacillin-tazobactam resistance appeared within 30 days. The study is small and single-region, with too few events to judge safety precisely.",
      "why": "IDSA guidance already says organisms with low inducible AmpC risk (such as Serratia marcescens, Morganella morganii and Providencia) can be treated by their susceptibilities, while Enterobacter cloacae, Klebsiella aerogenes and Citrobacter freundii favor cefepime. Pharmacists doing ED culture callbacks can use that split to avoid reflexive carbapenems, and lobby their lab for clear report comments."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "window": "Dec 15, 2026",
-   "note": "A thin Tuesday window with no ED drug RCTs and nothing pharmacotherapy-focused in the big general journals, so this issue runs short at 7 picks rather than padding. The EM items are a 16-year UK poison center review of high-dose insulin therapy, an AEM study of who gets bystander naloxone, a TTM2 analysis of the pathogens behind infections after cardiac arrest and a pediatric ED review of UTI antibiotic choices. A Lancet Microbe ICU study of antifungals driving Candida resistance, a comparison of vancomycin AUC calculators and a health-system HIT treatment pathway round it out.",
-   "bottom_line": [
-    "UK poison center data show high-dose insulin doses for beta-blocker and calcium channel blocker poisoning tripled over 16 years (median 6.3 units/kg/h by 2024, up to 30), with hypoglycemia in 12% and hypokalemia in 7%. Escalate insulin for refractory shock but run dextrose and potassium protocols alongside it, with glucose checks every 15–30 minutes early on.",
-    "Black patients with opioid overdose were less likely than White patients to get naloxone from a bystander (25% vs 38%) and more often waited for EMS. Hand naloxone kits directly to patients and families at ED discharge rather than only writing a prescription.",
-    "After out-of-hospital cardiac arrest, 35% of TTM2 patients developed pneumonia and 10% sepsis; S. aureus was the single most common pathogen and Gram-negatives dominated overall. Empiric regimens for post-arrest pneumonia should cover both, then narrow quickly on cultures."
-   ],
-   "articles": [
-    {
-     "topic": "Toxicology / High-dose insulin",
-     "study_type": "Retrospective poison center review (16 years)",
-     "takeaway": "Use of high-dose insulin for cardiotoxic poisoning rose 10-fold in the UK, with doses climbing to a median 6.3 units/kg/h",
-     "title": "A sixteen-year retrospective review of enquiries to the National Poisons Information Service involving high-dose insulin euglycaemic therapy.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "787 patients given high-dose insulin euglycemic therapy reported by UK hospitals to the National Poisons Information Service, 2009–2024 (median age 48, 29 children)",
-     "pmid": "43191095",
-     "summary": "Yearly cases grew from 10 in 2009 to 102 in 2023, most involving several drugs, chiefly beta-blockers (51%), dihydropyridine calcium channel blockers (40%) and non-dihydropyridines (17%). The median insulin rate rose from 2 to 6.3 units/kg/h over the period, 5% of patients got more than 10 units/kg/h, and dihydropyridine poisonings got far higher doses (median 10) than beta-blocker or non-dihydropyridine cases (2). Hypoglycemia occurred in 12%, hypokalemia in 7% and rebound hyperkalemia after stopping in 1%. Poison center data can't link dose to outcome.",
-     "why": "Most ED order sets start at a 1 unit/kg bolus and 1 unit/kg/h, titrating up to about 10 units/kg/h for persistent shock; pharmacists should prepare concentrated insulin (for example, 1 or 10 units/mL) to limit fluid volume, run dextrose at about 0.5 g/kg/h with hourly or more frequent glucose checks, and replace potassium below about 3.0–3.5. The authors note the higher doses in amlodipine-type poisoning may be chasing vasodilatory shock, where vasopressors matter as much as insulin."
-    },
-    {
-     "topic": "Toxicology / Naloxone access",
-     "study_type": "Retrospective cohort (4 urban EDs)",
-     "takeaway": "Black overdose patients were less likely than White patients to get naloxone from bystanders and more often relied on EMS",
-     "title": "Racial Disparities in Naloxone Administration: A Retrospective Cohort Study.",
-     "journal": "Acad Emerg Med",
-     "pub_date": "Dec 2026",
-     "population": "511 ED encounters for suspected opioid overdose treated with naloxone (48% Black, 71% male, median age 43.5), 4 urban EDs in 1 US health system, Jul 2023–Jan 2025",
-     "pmid": "43188364",
-     "summary": "Bystanders gave naloxone in 31% of encounters, EMS in 64% and ED clinicians in 23%, with some patients getting it from more than one source. Black patients got bystander naloxone less often than White patients (24.5% vs 38.3%) and EMS naloxone more often (55.1% vs 38.2%). The study used chart and available EMS records and couldn't measure naloxone ownership or why bystanders didn't act.",
-     "why": "Every minute waiting for EMS matters in an opioid overdose. ED pharmacists can push for leave-behind naloxone kits handed to patients and companions at discharge (not just a prescription that may go unfilled), teach the family how to use the nasal spray and link to community distribution programs in the neighborhoods these patients come from."
-    },
-    {
-     "topic": "Resuscitation / Post-arrest infections",
-     "study_type": "RCT post hoc analysis (TTM2)",
-     "takeaway": "A third of cardiac arrest survivors got pneumonia, with S. aureus the top single pathogen and Gram-negatives most common overall",
-     "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
-     "journal": "Resuscitation",
-     "pub_date": "Dec 2026",
-     "population": "1,861 comatose adults after out-of-hospital cardiac arrest randomized to 33°C hypothermia or normothermia in the international TTM2 trial",
-     "pmid": "43192622",
-     "summary": "Sepsis or septic shock was diagnosed in 10% (182) and pneumonia in 35% (652) using criteria defined before the trial. A clinically relevant blood culture pathogen was found in 42% of the sepsis cases and a relevant respiratory pathogen in 63% of the pneumonia cases. S. aureus was the most frequent single organism, while Gram-negative bacteria made up the largest share of positive cultures. Sampling was at each site's discretion, so the true infection rate and spectrum may differ.",
-     "why": "Aspiration around the arrest and intubation makes early pneumonia common in post-arrest patients boarding in the ED. Prophylactic antibiotics aren't standard (in ANTHARTIC, 2 days of amoxicillin-clavulanate cut early ventilator pneumonia without changing survival), but when infection is suspected, send respiratory and blood cultures first and choose empiric coverage that handles S. aureus and Gram-negatives, adding MRSA coverage based on nasal PCR and local rates."
-    },
-    {
-     "topic": "Antimicrobial stewardship / Pediatric UTI",
-     "study_type": "Retrospective cohort (pediatric ED)",
-     "takeaway": "One in five pediatric ED UTI prescriptions broke local guidelines, mostly the wrong drug for simple cystitis",
-     "title": "Guideline adherence of antibiotic prescriptions for urinary tract infections in a pediatric emergency department: a retrospective cohort study.",
-     "journal": "BMC Pediatr",
-     "pub_date": "Sep 2026",
-     "population": "358 children (median age 34 months, 71% female) with a clinical UTI diagnosis and urine culture, randomly sampled from 1,029 visits, 1 tertiary pediatric ED in Montreal, 2022",
-     "pmid": "43188122",
-     "summary": "Overall, 20.9% of empiric prescriptions didn't follow the hospital guideline for drug or dose. The problem was concentrated in cystitis, where 61.5% were inappropriate, compared with 6.1% for pyelonephritis. In 83% of inappropriate prescriptions the issue was the antibiotic chosen rather than the dose. Being single-center, the specific drug errors reflect that hospital's guideline and antibiogram.",
-     "why": "Simple cystitis is where prescribers most often reach for a broader agent than needed. ED pharmacists can build UTI order sets that default to the narrowest agent the local antibiogram supports (often cephalexin) with weight-based dosing and a short course, and use culture callbacks to change or stop therapy."
-    },
-    {
-     "topic": "Infectious disease / Antifungal resistance",
-     "study_type": "Prospective multicenter cohort (CandiRes)",
-     "takeaway": "Even short antifungal courses in ICU patients shifted Candida species and raised fluconazole and echinocandin MICs",
-     "title": "Effect of antifungal exposure on Candida species distribution and antifungal susceptibility in critically ill patients in UK intensive care units (CandiRes): a prospective, multicentre cohort study.",
-     "journal": "Lancet Microbe",
-     "pub_date": "Dec 2026",
-     "population": "306 adults on IV antibiotics with at least one invasive candidiasis risk factor, 11 ICUs in 4 English hospitals, Jan 2022–Mar 2023",
-     "pmid": "43192599",
-     "summary": "Forty percent got systemic antifungals, mostly echinocandins, for a median of 8 days, and 84% were colonized with Candida during follow-up. Azole exposure reduced colonization overall, but echinocandin-exposed patients kept carrying N. glabratus and C. parapsilosis. A 4-fold or greater fluconazole MIC rise occurred in 18% of azole-exposed isolate series vs none unexposed, and anidulafungin MICs rose in 7% of echinocandin-exposed series vs none; 3 of 60 echinocandin-exposed series became intermediate or resistant. Sequencing showed these were the patient's own strains evolving, not new arrivals.",
-     "why": "Empiric antifungals are often started for septic ICU or boarding patients with lines, TPN or broad antibiotics, then left running. Antifungal stewardship matters as much as antibacterial: reserve empiric echinocandins for patients at real risk who are getting sicker, use beta-D-glucan and cultures to stop them early, and pick the narrowest agent once species and susceptibilities return."
-    },
-    {
-     "topic": "Antimicrobial dosing / Vancomycin AUC",
-     "study_type": "Prospective PK comparison",
-     "takeaway": "Free online calculators estimated vancomycin AUC from a single trough as well as or better than paid Bayesian software",
-     "title": "Predictive Performance of Free Calculators and Licensed Bayesian Software for Trough-Only Vancomycin Area Under the Curve Estimation.",
-     "journal": "Ther Drug Monit",
-     "pub_date": "Dec 2026",
-     "population": "22 non-critically ill adults (median age 72.5, median dose 2,000 mg/day) with 5 vancomycin levels each, 1 center",
-     "pmid": "43191214",
-     "summary": "A reference AUC from 5 levels (trapezoidal method) was compared with trough-only estimates from three free web calculators (VancoPK, ClinCalc, VancoCalc) and two licensed Bayesian programs (DoseMeRx, PrecisePK). VancoPK and ClinCalc had the smallest errors (mean absolute error about 34–37 mg·h/L) and put 82–91% of patients in the right therapeutic category, vs 68–76% for the licensed programs, which showed biases of about 50 mg·h/L in opposite directions. The sample was small and excluded critically ill patients.",
-     "why": "Hospitals without Bayesian software can still move from trough targets to AUC-guided dosing (goal AUC 400–600) using a free calculator and one trough, as long as a second level is drawn when the estimate lands near a cutoff. The ED's job is unchanged: a weight-based loading dose (about 20–25 mg/kg) so the maintenance calculations start from therapeutic levels."
-    },
-    {
-     "topic": "Anticoagulation / Heparin-induced thrombocytopenia",
-     "study_type": "Pre-post multicenter cohort (9 hospitals)",
-     "takeaway": "A system HIT pathway cut IV direct thrombin inhibitor costs by about half and nudged more patients onto DOACs",
-     "title": "Evaluation of the implementation of a heparin-induced thrombocytopenia (HIT) pathway on medication use and patient outcomes.",
-     "journal": "J Pharm Technol",
-     "pub_date": "Dec 2026",
-     "population": "69 adults with suspected or confirmed HIT on non-heparin anticoagulants (33 before, 36 after the pathway), 9 UPMC hospitals, Aug 2020–Sep 2021",
-     "pmid": "43189370",
-     "summary": "After the pathway launched, median direct thrombin inhibitor duration fell from 9 to 7 days and initial DOAC use rose from 12% to 25%, but neither change was statistically significant. Median IV DTI cost per patient dropped from about $1,567 to $829, which was significant. Thrombosis remained common (58% vs 39%) and major bleeding was the same (3 patients in each group). Discharge on warfarin and VTE predicted longer DTI use. The study is small and underpowered for clinical outcomes.",
-     "why": "When HIT is suspected in the ED (a 4T score of 4 or more), stop all heparin including flushes and heparin-coated lines, send an anti-PF4 test and start a non-heparin anticoagulant rather than nothing. Argatroban (reduced starting doses in hepatic dysfunction or critical illness) suits unstable patients, while ASH guidelines support a DOAC such as rivaroxaban for stable patients, which avoids days of drip titration."
     }
    ]
   }
