@@ -1,6 +1,114 @@
 {
  "issues": [
   {
+   "date": "2026-12-29",
+   "window": "Dec 28, 2026",
+   "note": "Holiday-week indexing was thin on EM pharmacy journals, so a few of today's picks come from critical care and general medicine.",
+   "bottom_line": [
+    "Prior reaction to iodinated contrast? Even with premedication, switching to an agent with a different side-chain structure about halved repeat reactions in a 1,106-patient RCT. Ask which agent caused the first reaction.",
+    "For levofloxacin on modern CKRT, simulations show 250–500 mg daily misses PK/PD targets at an MIC of 2. Doses of 750–1000 mg, matched to effluent rate, may be needed.",
+    "The 2026 SCAI SHOCK update stages cardiogenic shock by hypoperfusion (lactate, exam, hemodynamics) rather than by blood pressure or how many pressors are running. Reassess the stage as the patient changes."
+   ],
+   "articles": [
+    {
+     "topic": "Shock",
+     "study_type": "Guideline",
+     "takeaway": "2026 SCAI SHOCK update: stage cardiogenic shock by hypoperfusion and trajectory, not by drugs or devices used.",
+     "title": "2026 SCAI SHOCK Classification Expert Consensus Update: Refined Staging and Incorporation of Clinical Phenotypes and Patient Populations.",
+     "journal": "Journal of the Society for Cardiovascular Angiography & Interventions",
+     "pub_date": "Dec 2026",
+     "population": "Multidisciplinary SCAI writing group; consensus based on literature since the 2019 classification",
+     "pmid": "43245992",
+     "summary": "The writing group revised the five-stage SCAI cardiogenic shock framework through literature review, consensus voting and external peer review. Stage A is defined as at risk. The B-to-C step now depends on objective hypoperfusion (exam, lactate and other markers, hemodynamics) rather than on hypotension. Stage D means the first support strategy has failed, and stage E means actual or impending circulatory collapse. The update warns against assigning a stage from treatment intensity or device use alone, stresses serial reassessment, and adds guidance for AMI, heart-failure, RV-predominant, mixed, postcardiotomy and pediatric shock.",
+     "why": "Gives ED and ICU pharmacists a shared language when escalating vasopressors and inotropes. Rising pressor doses on their own no longer define the stage."
+    },
+    {
+     "topic": "Sepsis / Vasopressors",
+     "study_type": "RCT",
+     "takeaway": "Enteral ivabradine lowered heart rate in tachycardic septic shock, with no significant mortality benefit.",
+     "title": "Effectiveness of Enteral Ivabradine Plus Standard Therapy vs Standard Therapy Alone for Heart Rate Control in Patients with Septic Shock: A Single-blind Randomized Controlled Trial.",
+     "journal": "Indian Journal of Critical Care Medicine",
+     "pub_date": "Oct 2026",
+     "population": "234 adults with septic shock and HR >100 after 24 h of resuscitation, single center, India",
+     "pmid": "43245622",
+     "summary": "Patients were randomized to ivabradine (5 mg, titrated to 7.5 mg twice daily via enteral tube, for up to 96 h) plus usual care, or usual care alone. At 96 h, median heart rate was 88 vs 110 bpm (p<0.001), and MAP was slightly higher in the ivabradine group (80 vs 78 mm Hg). Lactate, SOFA score and noradrenaline requirement did not differ significantly between groups. Fourteen-day mortality was 23.9% vs 30.8% (p=0.38), and ejection fraction stayed stable.",
+     "why": "A single-center, single-blind signal that a non-beta-blocker rate-control option looks hemodynamically safe on pressors. It is not yet a reason to add ivabradine routinely."
+    },
+    {
+     "topic": "Stroke",
+     "study_type": "Meta-analysis",
+     "takeaway": "Higher systolic BP variability after thrombolysis is linked to worse outcomes, hemorrhagic transformation and death.",
+     "title": "Association between blood pressure variability and outcomes after intravenous thrombolysis for acute ischemic stroke: a systematic review and meta-analysis.",
+     "journal": "Frontiers in Neurology",
+     "pub_date": "Dec 2026",
+     "population": "18 observational studies of adults with acute ischemic stroke treated with IV thrombolysis",
+     "pmid": "43249424",
+     "summary": "This random-effects meta-analysis pooled studies that related BP variability to outcomes after IV thrombolysis. Greater systolic variability was associated with poor functional outcome (OR 1.11), early hemorrhagic transformation (OR 1.23) and mortality (OR 1.90, wide CI). Diastolic variability showed no significant associations. All included studies were observational, so the link may not be causal.",
+     "why": "Supports smooth post-lytic BP control, for example titratable nicardipine or clevidipine infusions over repeated IV pushes, though the data are associations only."
+    },
+    {
+     "topic": "Procedural sedation",
+     "study_type": "Meta-analysis",
+     "takeaway": "Pediatric ketamine-dexmedetomidine: low emergence delirium, but desaturation rates vary widely by setting.",
+     "title": "Ketamine-Dexmedetomidine in Pediatric Sedation and Anesthesia: A Systematic Review and Single-Arm Meta-Analysis of Clinical Outcomes and Adverse Events.",
+     "journal": "Cureus",
+     "pub_date": "Nov 2026",
+     "population": "15 RCTs, 482 children receiving ketamine (or esketamine) plus dexmedetomidine",
+     "pmid": "43249317",
+     "summary": "The authors pooled only the ketamine-dexmedetomidine arms of pediatric RCTs. Emergence delirium occurred in 6%, bradycardia in 6%, hypotension in 12% and oxygen desaturation in 15%, with desaturation ranging from 0% to 45% across procedure settings. Mean recovery time was about 26 minutes, and only 41% of procedures were rated excellent. Without comparator data, the review cannot say whether the combination is better than other regimens.",
+     "why": "Gives realistic adverse-event rates to quote when building or checking a pediatric ED ketodex sedation protocol. Have airway support ready despite the dexmedetomidine."
+    },
+    {
+     "topic": "ED antimicrobials",
+     "study_type": "Cohort",
+     "takeaway": "Almost 1 in 4 pediatric ED UTIs were on a non-susceptible antibiotic, yet most children improved.",
+     "title": "Urinary Tract Infection Antibiotic Susceptibility Mismatch in Children Discharged From the Pediatric Emergency Department.",
+     "journal": "Cureus",
+     "pub_date": "Nov 2026",
+     "population": "124 children discharged from an urban academic pediatric ED with UTI, 2019–2022",
+     "pmid": "43249320",
+     "summary": "In this retrospective review, 29 of 124 children (23%) had an organism that was not susceptible to the empiric antibiotic they were sent home on. Of the 27 reached for follow-up, 23 (85%) had improved clinically. The four who had not improved were switched to another antibiotic, and none needed admission. The study is small and from one center.",
+     "why": "Relevant to ED culture-callback programs: a mismatch result calls for a phone check on the child, and switching antibiotics may not be needed if the child is improving."
+    },
+    {
+     "topic": "Medication safety",
+     "study_type": "RCT",
+     "takeaway": "Switching contrast agent by side-chain structure halved repeat contrast reactions, even with premedication.",
+     "title": "Iodinated Contrast Medium Selection by Side Chain Structure for Recurrent Acute Adverse Reactions: The CT-SIDECARE Randomized Clinical Trial.",
+     "journal": "JAMA Internal Medicine",
+     "pub_date": "Dec 2026",
+     "population": "1,106 adult outpatients with a prior acute iodinated contrast reaction, single tertiary center, Seoul",
+     "pmid": "43245226",
+     "summary": "In this double-blind pragmatic RCT, all patients received premedication. They were then randomized to a contrast agent with either a different or the same DHPC side chain as the agent behind their prior reaction. Recurrent acute reactions occurred in 7.4% vs 15.2% (RR 0.49). The effect was largest after a prior moderate reaction (2.7% vs 26.9%). All four severe reactions occurred in the same-side-chain group, and delayed reactions were similar between groups.",
+     "why": "Gives pharmacists an evidence-based way to choose an alternative contrast agent for patients labeled with a contrast reaction who need an ED CT, alongside premedication."
+    },
+    {
+     "topic": "Critical care ID",
+     "study_type": "PK study",
+     "takeaway": "On modern CKRT, levofloxacin may need 750–1000 mg daily, adjusted to effluent rate.",
+     "title": "Levofloxacin Pharmacokinetic and Pharmacodynamic Target Attainment During Contemporary Continuous Kidney Replacement Therapy in Critically Ill Patients: Implications for Effluent-Rate-Guided Dosing.",
+     "journal": "Drug Design, Development and Therapy",
+     "pub_date": "Dec 2026",
+     "population": "15 critically ill adults on CKRT receiving levofloxacin (prospective population PK)",
+     "pmid": "43248426",
+     "summary": "A two-compartment population PK model found effluent rate to be the main driver of levofloxacin clearance (population clearance about 2.2 L/h). In Monte Carlo simulations targeting AUC/MIC ≥125 at an MIC of 2 mg/L, 250–500 mg daily never reached 90% target attainment. A 750 mg dose was adequate only at 1500 mL/h effluent, while 1000 mg daily reached the target at every effluent rate tested. The cohort was small, and clinical outcomes were not measured.",
+     "why": "Older renal-dosing tables underdose levofloxacin at current CKRT intensities. Check the effluent rate before renally reducing the dose."
+    },
+    {
+     "topic": "Medication monitoring",
+     "study_type": "Cohort",
+     "takeaway": "Routine low-dose methotrexate lab monitoring rarely caught clinically meaningful toxicity.",
+     "title": "Frequency of Clinically Significant Low-Dose Methotrexate Laboratory Abnormalities and Monitoring Harms.",
+     "journal": "JAMA Internal Medicine",
+     "pub_date": "Dec 2026",
+     "population": "2,414 new low-dose methotrexate users with immune-mediated disease, Rochester Epidemiology Project, 2012–2022",
+     "pmid": "43245240",
+     "summary": "Of about 122,000 monitoring labs, 3.7% were abnormal. Only 4% of those abnormal results were attributed to methotrexate, and 2.5% were clinically significant, meaning they led to a dose reduction or stopping the drug. That works out to 0.09% of all tests, or about 1.1 events per 100 person-years. Monitoring alone detected only one of the seven end-organ injuries possibly caused by methotrexate.",
+     "why": "Low-dose methotrexate toxicity in ED patients is usually caught from symptoms (mucositis, cytopenias, often after daily-instead-of-weekly dosing errors) rather than by routine labs."
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "window": "Dec 27, 2026",
    "note": "Quiet Sunday indexing day: 6 solid picks rather than padding to 8.",
@@ -1101,114 +1209,6 @@
      "pmid": "43200771",
      "summary": "Pharmacist authors looked at heart rate within an hour of starting or changing the infusion, grouping doses as low (0.3 mcg/kg/h or less), moderate or high (0.7 or more). Bradycardia (HR under 60 or a 20% drop) followed 12.3% of dosing events, at similar rates across dose groups. Dose predicted bradycardia no better than chance (AUC 0.47), and no patient factors studied were linked to it. The sample is small, and only the first hour after each change was examined.",
      "why": "Dropping the infusion rate may not prevent bradycardia, so watch heart rate after any start or titration, not just at high doses. For ventilated patients boarding in the ED, skip the loading dose, which drives most of the bradycardia and hypotension, use it cautiously with beta-blockers or other AV-nodal drugs, and treat analgesia first."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "window": "Dec 16, 2026",
-   "note": "A stronger Wednesday window led by REMAP-CAP in the Lancet, the first RCT of oseltamivir in critically ill influenza, which found no benefit and a signal of harm. The other EM items are a JAMA Network Open head-to-head of the two US 4F-PCC products for factor Xa inhibitor bleeding (now that andexanet is off the US market), a ToxIC registry look at rivastigmine for antimuscarinic delirium, a 10,500-patient prehospital RSI vs sedation-only intubation cohort, a meta-analysis of antipsychotics for acute agitation and a tenecteplase vs alteplase cohort before thrombectomy. A fentanyl test strip RCT and an AmpC carbapenem-sparing stewardship study round out 8 picks.",
-   "bottom_line": [
-    "In REMAP-CAP, 5 or 10 days of oseltamivir in critically ill flu patients on organ support didn't help and trended toward more deaths at 90 days (about 20% vs 14%, 98% probability of harm). It's open-label and small, and guidelines haven't changed yet, so keep giving it to ICU-bound flu patients for now, but expect this to be debated and watch for updated IDSA guidance.",
-    "Kcentra and Balfaxar gave the same 69% good-or-excellent hemostasis in 398 factor Xa inhibitor bleeds, with no significant difference in clots (5% vs 2%). With andexanet withdrawn from the US market, either 4F-PCC on formulary is a reasonable choice; the priority is getting it in fast.",
-    "Rivastigmine, used for antimuscarinic delirium during physostigmine shortages, wasn't linked to less intubation or rhabdomyolysis, while physostigmine-treated patients had lower observed intubation rates. Keep physostigmine as the antidote of choice when available and use benzodiazepines for agitation otherwise."
-   ],
-   "articles": [
-    {
-     "topic": "Anticoagulant reversal / Factor Xa inhibitors",
-     "study_type": "Retrospective multicenter cohort",
-     "takeaway": "Kcentra and Balfaxar worked equally well for factor Xa inhibitor bleeding, with similar clot rates",
-     "title": "Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor-Associated Coagulopathy.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Dec 2026",
-     "population": "398 adults (median age 77) given 4F-PCC (194) or 4F-PCC-lans (204) for factor Xa inhibitor major bleeding or before urgent procedures, 3 US academic medical centers, Jan 2024–Aug 2025",
-     "pmid": "43197441",
-     "summary": "Good or excellent hemostasis within 24 hours (modified Sarode criteria for brain bleeds, hemoglobin and transfusion criteria otherwise) was reached in 69% with both products (OR 0.97, 95% CI 0.62–1.50), and the result held after adjusting for site (aOR 0.79, 95% CI 0.30–2.07) and in the one hospital that used both. Thromboembolic events within 7 days occurred in 5% with 4F-PCC vs 2% with 4F-PCC-lans (OR 2.43, 95% CI 0.74–8.03). Product choice was largely set by hospital and confidence intervals were wide, so the study can't prove equivalence.",
-     "why": "With andexanet withdrawn in the US, 4F-PCC is the reversal agent for apixaban and rivaroxaban bleeds, and many hospitals now stock Balfaxar instead of Kcentra. ED pharmacists can keep one ready-to-mix protocol (commonly 50 units/kg, or a fixed 2,000 units in many institutions) regardless of brand, and focus on speed: the drug in within minutes of a confirmed bleed, with last dose time and renal function documented."
-    },
-    {
-     "topic": "Critical care / Influenza antivirals",
-     "study_type": "RCT (open-label, Bayesian adaptive platform, REMAP-CAP)",
-     "takeaway": "Oseltamivir didn't help critically ill flu patients and showed a signal of higher 90-day mortality",
-     "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
-     "journal": "Lancet",
-     "pub_date": "Dec 2026",
-     "population": "442 patients aged 12 or older with confirmed severe influenza on respiratory or cardiovascular organ support, 139 sites in 18 countries, Mar 2020–Mar 2026",
-     "pmid": "43198583",
-     "summary": "Patients were randomized to 5 days of oseltamivir, 10 days or no antiviral, and recruitment stopped when both oseltamivir arms crossed a prespecified inferiority threshold. Ninety-day mortality was 14% with no antiviral vs 20% with 5 days and 19% with 10 days (adjusted OR about 2.1 for each, 95% credible intervals roughly 1.0–4.6), giving a 98% posterior probability of harm. Reported drug-related adverse events didn't differ. The trial was unblinded, enrolled patients at varying times after symptom onset, and had fewer than 450 patients.",
-     "why": "Oseltamivir 75 mg twice daily is reflexively ordered for every flu patient bound for the ICU, and this is the first randomized test of that habit. One trial with a surprising harm signal isn't enough to stop it, and early outpatient and ward data still support use, but ED pharmacists should expect guidance to be revisited and should avoid extended 10-day courses, which added nothing."
-    },
-    {
-     "topic": "Toxicology / Antimuscarinic delirium",
-     "study_type": "Multicenter registry cohort (ToxIC)",
-     "takeaway": "Rivastigmine for anticholinergic delirium wasn't linked to less intubation or rhabdomyolysis",
-     "title": "Rivastigmine for antimuscarinic toxicity: patterns of use and outcomes from the ToxIC Core Registry.",
-     "journal": "Clin Toxicol (Phila)",
-     "pub_date": "Dec 2026",
-     "population": "1,462 patients with an antimuscarinic toxidrome seen by medical toxicologists (88 given rivastigmine; median age 20 in that group), ToxIC Core Registry, 2021–2025",
-     "pmid": "43196724",
-     "summary": "Rivastigmine was given to 6% of patients, more often after antihistamine or anticholinergic drug exposures (7.8% vs 3.9%). Intubation occurred in 10.2% with rivastigmine vs 11.6% without (OR 0.9, 95% CI 0.4–1.8), and rhabdomyolysis in 5.7% vs 5.2%. Patients given physostigmine had lower observed intubation rates. The registry lacked severity, dose, formulation and timing data, so the comparison can't establish cause.",
-     "why": "Rivastigmine (oral capsules or a transdermal patch) crosses the blood-brain barrier and became a workaround during physostigmine shortages, but this doesn't show it prevents the bad outcomes. Physostigmine (commonly 0.5–1 mg slow IV in adults, repeated as needed, with ECG monitoring and atropine at the bedside) remains first-line for pure antimuscarinic delirium; ED pharmacists can track stock and keep benzodiazepines as the fallback."
-    },
-    {
-     "topic": "RSI / Prehospital airway",
-     "study_type": "Retrospective cohort (national EMS registry)",
-     "takeaway": "Prehospital RSI had higher first-pass success than sedation-only intubation without more hypoxemia or hypotension",
-     "title": "The association between out-of-hospital drug-assisted airway management approach and peri-intubation hypoxemia or hypotension.",
-     "journal": "Am J Emerg Med",
-     "pub_date": "Dec 2026",
-     "population": "10,571 non-arrest adults intubated with medications during 911 responses (80.5% RSI, 19.5% sedation-assisted), 410 US EMS agencies, 2025 ESO Data Collaborative",
-     "pmid": "43199300",
-     "summary": "First-pass success was 85.8% with RSI vs 70.5% with sedation-only intubation. New or worsening hypoxemia (15.8% vs 18.2%; adjusted RR 0.93, 95% CI 0.79–1.09) and hypotension (12.5% vs 14.1%; aRR 1.01, 95% CI 0.86–1.20) didn't differ, and Bayesian analyses agreed across priors, placing about half the probability within a zone of practical equivalence. Drug choices and doses weren't the focus, and the design is observational.",
-     "why": "Adding a paralytic improves first-pass success without worsening peri-intubation physiology, which echoes ED data. For RSI order sets and EMS protocols, pair a reduced, weight-based induction dose in unstable patients with a full paralytic dose (rocuronium 1.2–1.6 mg/kg or succinylcholine 1.5 mg/kg) rather than relying on sedation alone, and have a pressor ready."
-    },
-    {
-     "topic": "Agitation / Antipsychotics",
-     "study_type": "Systematic review & meta-analysis (placebo-controlled RCTs)",
-     "takeaway": "IM olanzapine, haloperidol and aripiprazole and inhaled loxapine all calmed acute agitation in schizophrenia better than placebo",
-     "title": "A meta-analysis of the comparative efficacy of dopamine blockers versus placebo for agitation in schizophrenia.",
-     "journal": "J Psychopharmacol",
-     "pub_date": "Dec 2026",
-     "population": "Randomized placebo-controlled trials of dopamine blockers for acute agitation in schizophrenia, 5 databases searched",
-     "pmid": "43194447",
-     "summary": "Effect sizes vs placebo were moderate: inhaled loxapine 10 mg (d 0.60), IM olanzapine 10 mg (0.59), IM haloperidol 7.5 mg (0.57), inhaled loxapine 5 mg (0.44) and IM aripiprazole 9.75 mg (0.36). Sublingual asenapine and IV droperidol 10 mg also helped, though few of those patients had schizophrenia. Loxapine, olanzapine and haloperidol reduced rescue benzodiazepine use, and agitation benefit wasn't clearly tied to sedation. The authors note a single dose often doesn't remove the need for more medication.",
-     "why": "For the agitated patient with known psychosis, an IM antipsychotic is a sound first choice, and olanzapine 10 mg or haloperidol 5–10 mg perform similarly. ED pharmacists can build agitation order sets around an adequate first dose, warn against giving IM olanzapine together with a parenteral benzodiazepine, and check QTc and anticholinergic burden when choosing among agents."
-    },
-    {
-     "topic": "Stroke / Thrombolytic choice",
-     "study_type": "Retrospective registry cohort",
-     "takeaway": "Tenecteplase before thrombectomy was linked to better reperfusion than alteplase, with a non-significant rise in brain bleeds",
-     "title": "Tenecteplase versus alteplase before mechanical thrombectomy: associations with reperfusion quality, procedural efficiency, and hemorrhagic outcomes.",
-     "journal": "Neurol Res",
-     "pub_date": "Dec 2026",
-     "population": "356 consecutive patients with large-vessel occlusion stroke given IV lytics then thrombectomy (149 tenecteplase, 207 alteplase), 1 prospectively maintained registry",
-     "pmid": "43198927",
-     "summary": "Stroke severity and workflow times were similar, though tenecteplase patients had more atrial fibrillation and hypertension. Tenecteplase went with shorter puncture-to-reperfusion time (28 vs 35.5 minutes) and more TICI 2C or better reperfusion (86% vs 72%; adjusted OR 1.93, 95% CI 1.05–3.56). Symptomatic ICH was 9.4% vs 5.3% (aOR 1.98, 95% CI 0.77–5.06) and 90-day function was similar. The groups likely span a practice change over time, which confounds the comparison.",
-     "why": "Adds to real-world support for the tenecteplase switch in LVO patients heading to thrombectomy. ED pharmacists should keep the stroke dose (0.25 mg/kg, max 25 mg, single bolus) separate from STEMI dosing and hold BP under 185/110 before and 180/105 after; the bleeding signal here is worth watching but isn't significant."
-    },
-    {
-     "topic": "Toxicology / Harm reduction",
-     "study_type": "RCT (2 syringe service programs)",
-     "takeaway": "Handing out fentanyl test strips didn't reduce nonfatal overdoses, though overdose deaths trended lower",
-     "title": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
-     "journal": "JAMA Netw Open",
-     "pub_date": "Dec 2026",
-     "population": "491 adults aged 18–65 who use unregulated drugs, recruited from 2 syringe service programs in Rhode Island, Sep 2020–Feb 2023, followed 15 months",
-     "pmid": "43197445",
-     "summary": "Participants got about 30 minutes of fentanyl overdose education plus test strip training and supplies, or brief standard overdose education. Nonfatal overdose over 15 months, from self-report plus linked EMS and ED records, was 19.5% with test strips vs 13.7% with control (risk difference 5.9 points, 95% CI −0.6 to 12.4; adjusted HR 1.23, 95% CI 0.75–2.03). Overdose deaths were 68% lower with test strips, but not significantly (aHR 0.32, 95% CI 0.10–1.05). In a supply where fentanyl is already expected, knowing it's present may change little.",
-     "why": "Test strips are cheap and acceptable, but this trial suggests they aren't a substitute for the interventions with stronger evidence. ED discharge kits for people who use drugs should lead with naloxone, advice not to use alone and a buprenorphine offer, with test strips as an add-on rather than the centerpiece."
-    },
-    {
-     "topic": "Antimicrobial stewardship / AmpC organisms",
-     "study_type": "Pre-post quality improvement study",
-     "takeaway": "A microbiology report comment shifted low-risk AmpC bacteremia from carbapenems to ceftriaxone or pip-tazo without treatment failures",
-     "title": "Reducing carbapenem use for low-risk AmpC-producing Enterobacterales: impact of a microbiology comment-based stewardship initiative.",
-     "journal": "Antimicrob Steward Healthc Epidemiol",
-     "pub_date": "2026",
-     "population": "56 adults with bloodstream infection from low-risk AmpC-producing Enterobacterales (25 before, 31 after), Island Health, British Columbia, 2021–2024",
-     "pmid": "43195291",
-     "summary": "The lab changed its culture report comment on inducible AmpC resistance in February 2023. Definitive ceftriaxone or piperacillin-tazobactam use rose from 5.0% to 45.8% (adjusted OR 17.7, 95% CI 1.9–162.6). No patient needed retreatment for the same organism, and no ceftriaxone or piperacillin-tazobactam resistance appeared within 30 days. The study is small and single-region, with too few events to judge safety precisely.",
-     "why": "IDSA guidance already says organisms with low inducible AmpC risk (such as Serratia marcescens, Morganella morganii and Providencia) can be treated by their susceptibilities, while Enterobacter cloacae, Klebsiella aerogenes and Citrobacter freundii favor cefepime. Pharmacists doing ED culture callbacks can use that split to avoid reflexive carbapenems, and lobby their lab for clear report comments."
     }
    ]
   }
