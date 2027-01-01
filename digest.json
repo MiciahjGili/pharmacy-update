@@ -1,6 +1,102 @@
 {
  "issues": [
   {
+   "date": "2027-01-01",
+   "window": "Dec 31, 2026",
+   "note": "Quiet New Year's Eve window: nothing from the major EM, pharmacy or general journals was indexed, so this issue is 7 articles, mostly secondary evidence.",
+   "bottom_line": [
+    "Stroke: in patients aged 80+, pooled RCTs favor tenecteplase over alteplase for 90-day functional independence (47.5% vs 39.9%) with the same sICH rate, so age alone is no reason to choose alteplase.",
+    "Toxicology: compounded telehealth ED products can contain apomorphine, and giving ondansetron with apomorphine is contraindicated (profound hypotension, syncope). Ask about the exact product before treating nausea.",
+    "Concentrated 7-OH (\"kratom extract\") products act like potent opioids; withdrawal has been managed with standard or low-dose buprenorphine starts, but the evidence is 14 case patients."
+   ],
+   "articles": [
+    {
+     "topic": "Stroke",
+     "study_type": "Meta-analysis",
+     "takeaway": "Tenecteplase beat alteplase on 90-day independence in patients 80+, with no extra sICH",
+     "title": "Tenecteplase vs Alteplase in Older Patients With Acute Ischemic Stroke: A Meta-Analysis of Randomized Controlled Trials.",
+     "journal": "Neurology: Clinical Practice",
+     "pub_date": "Feb 2027",
+     "population": "5 RCTs, 1,328 patients aged ≥80 treated within 4.5 h",
+     "pmid": "43262662",
+     "summary": "Pooled the octogenarian subgroups of five trials comparing TNK 0.25 mg/kg with alteplase 0.9 mg/kg. TNK was associated with more functional independence at 90 days (47.5% vs 39.9%; RR 1.21, 95% CI 1.06–1.38; I² 0%), while excellent outcome was numerically higher but not significant (RR 1.46, 0.89–2.40). sICH (3.2% vs 3.0%) and 90-day mortality (19.5% vs 20.8%) did not differ.",
+     "why": "Supports using TNK as the single-bolus default across all ages, which simplifies ED thrombolytic protocols and stocking."
+    },
+    {
+     "topic": "Shock / vasopressors",
+     "study_type": "Pilot RCT",
+     "takeaway": "Methylene blue infusion in septic shock proved feasible and safe enough to test in a phase 3 trial",
+     "title": "Adjunctive methylene blue in septic shock - A multicentre pilot feasibility trial.",
+     "journal": "SAGE Open Medicine",
+     "pub_date": "Dec 2026",
+     "population": "50 ICU adults with septic shock on norepinephrine, 2 centers",
+     "pmid": "43260486",
+     "summary": "Open-label randomization to methylene blue 0.5 mg/kg/h for 6 h daily (up to 3 days) vs usual care. All feasibility targets were met: recruitment 2.4–3.6 patients/month per site, 83% consent, 99% protocol adherence, and no serious adverse events. Clinical outcomes were not compared by design (28-day mortality overall 34%).",
+     "why": "MB use is growing in refractory vasoplegia; this trial does not show benefit, but it sets up the definitive phase 3 that should answer whether it helps."
+    },
+    {
+     "topic": "Sedation",
+     "study_type": "Retrospective cohort",
+     "takeaway": "Propofol or dexmedetomidine linked to far fewer ventilator days than midazolam in ventilated trauma patients",
+     "title": "Propofol or dexmedetomidine versus midazolam for sedation in trauma patients requiring mechanical ventilation: a retrospective analysis.",
+     "journal": "Journal of Trauma and Injury",
+     "pub_date": "Dec 2026",
+     "population": "220 mechanically ventilated trauma patients, single Korean center",
+     "pmid": "43259201",
+     "summary": "Compared propofol and/or dexmedetomidine with midazolam-based sedation. The non-benzodiazepine group had lighter sedation (mean RASS −1.85 vs −2.27), fewer ventilator days (2.9 vs 9.1), shorter ICU stay (8.6 vs 15.0 days) and no in-hospital deaths vs 6.9% with midazolam (p=0.047). Unadjusted single-center data with likely confounding by injury severity.",
+     "why": "Consistent with guidelines favoring non-benzodiazepine sedation after intubation, which matters for the post-RSI sedation orders pharmacists help write in the ED."
+    },
+    {
+     "topic": "Toxicology",
+     "study_type": "Narrative review",
+     "takeaway": "Compounded telehealth ED meds may hide apomorphine, and pairing it with ondansetron can cause profound hypotension",
+     "title": "Hidden Apomorphine Exposure in Compounded Erectile Dysfunction Medications: Pharmacologic Risks, Drug-Drug Interactions, and Implications for Emergency Care.",
+     "journal": "Advanced Emergency Nursing Journal",
+     "pub_date": "Dec 2026",
+     "population": "Review of pharmacology and interaction evidence; 2 educational cases",
+     "pmid": "43262574",
+     "summary": "Direct-to-consumer telehealth compounded products may combine a PDE5 inhibitor with apomorphine, which patients often leave out when reporting home meds. Apomorphine causes nausea, vomiting, hypotension and syncope, and co-administration with 5-HT3 antagonists such as ondansetron is contraindicated. The authors note that safety data for these compounded formulations are largely extrapolated.",
+     "why": "A concrete med-rec pearl: a syncopal, vomiting patient on a telehealth ED product needs the exact ingredients identified before ondansetron is given."
+    },
+    {
+     "topic": "Toxicology / addiction",
+     "study_type": "Narrative review",
+     "takeaway": "Concentrated 7-OH products cause an opioid-like use disorder that so far has been treated with buprenorphine or methadone",
+     "title": "Treating concentrated 7-hydroxymitragynine use disorder: Emerging evidence, clinical uncertainty, and research priorities.",
+     "journal": "American Journal on Addictions",
+     "pub_date": "Dec 2026",
+     "population": "5 case reports + 1 case series (14 patients), plus PK, toxicology and FDA sources",
+     "pmid": "43261669",
+     "summary": "Separates evidence specific to concentrated or semisynthetic 7-OH from evidence extrapolated from leaf kratom or opioid use disorder. Reported treatment included standard and low-dose buprenorphine inductions and methadone with later transition to buprenorphine. There are no comparative trials, and COWS has not been validated for 7-OH withdrawal.",
+     "why": "7-OH shots and tablets are showing up in ED overdose and withdrawal visits, and may not show up on standard opioid screens. Knowing that buprenorphine has been used successfully helps in planning ED induction."
+    },
+    {
+     "topic": "Medication safety",
+     "study_type": "Pharmacovigilance (FAERS)",
+     "takeaway": "SGLT2 inhibitors gave the strongest acid-base disorder signal in FAERS, and metformin the most reports",
+     "title": "Global reporting patterns, implicated medications, and factors associated with reported fatal outcomes in drug-induced acid-base disorders: a comprehensive pharmacovigilance study.",
+     "journal": "Frontiers in Pharmacology",
+     "pub_date": "Dec 2026",
+     "population": "69,497 FAERS reports, 2004–2025",
+     "pmid": "43260307",
+     "summary": "Disproportionality analysis of drug-associated acid-base disorders using four signal methods. Ketoacidosis (33%), lactic acidosis (28%) and metabolic acidosis (20%) dominated, and 18.8% of reports recorded death. Metformin had the most reports, while dapagliflozin had the highest signal (ROR 227) and SGLT2 inhibitors led all drug classes. Older age was associated with a reported death (aOR 1.34).",
+     "why": "Reinforces checking the med list for SGLT2 inhibitors (euglycemic DKA) and metformin in any ED patient with an unexplained anion-gap acidosis."
+    },
+    {
+     "topic": "Cardiology / anticoagulation",
+     "study_type": "Meta-analysis",
+     "takeaway": "Asundexian works after non-cardioembolic stroke but is clearly worse than apixaban in AF",
+     "title": "Asundexian in Cardiovascular Disease: Does Factor XIa Inhibition Improve Clinical Outcomes? A Systematic Review and Meta-Analysis.",
+     "journal": "Clinical Cardiology",
+     "pub_date": "Jan 2027",
+     "population": "5 RCTs (PACIFIC and OCEANIC programs), 31,301 patients",
+     "pmid": "43261666",
+     "summary": "Effects differed sharply by indication (interaction p<0.001). In AF vs apixaban, asundexian roughly doubled MACE (RR 1.96) and nearly quadrupled ischemic stroke (RR 3.91) despite less bleeding (RR 0.44). After non-cardioembolic stroke vs placebo, it reduced MACE (RR 0.84) and ischemic stroke (RR 0.75) without a significant bleeding increase, mostly driven by OCEANIC-STROKE.",
+     "why": "Factor XIa inhibitors are coming, and pharmacists will need to keep them out of AF while knowing their secondary-stroke-prevention niche and the reversal questions they raise."
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "window": "Dec 30, 2026",
    "note": "Heavy on neuro emergencies today: two FASTEST/INTERACT3 secondary analyses from Stroke plus a TNK meta-analysis.",
@@ -1113,102 +1209,6 @@
      "pmid": "43218245",
      "summary": "Major bleeding at 1 year was 9.9% with warfarin vs 10.5% with DOACs (subdistribution HR 1.07, 95% CI 0.98–1.17). Thrombosis, survival and the combined endpoint didn't differ significantly either, while hospital stay and Medicare payments were lower with DOACs. Mechanical valves and mitral or tricuspid procedures were excluded. Only about 30% of eligible patients filled either drug, so this doesn't show whether anticoagulating is better than not.",
      "why": "About 1 in 10 of these patients had a major bleed within a year, so expect them in the ED. When one arrives, confirm the drug, last dose, renal function and whether the anticoagulant was meant to be temporary, since it is often left running after the rhythm settles. DOACs remain wrong for mechanical valves and moderate-to-severe mitral stenosis."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "window": "Dec 19, 2026",
-   "note": "A very thin Saturday window: most new PubMed entries were an Alzheimer's & Dementia conference abstract supplement, and there were no ED drug RCTs or pharmacotherapy papers from the big general or core EM and pharmacy journals, so this issue runs short at 7 picks. The EM items are an ESC consensus statement on when to measure DOAC and warfarin levels, the 2026 Tactical Combat Casualty Care TBI update (which swaps crystalloid for plasma), a Queensland ambulance study of atropine and epinephrine for symptomatic bradycardia and a UK safety study of IV bolus diclofenac. A ceftazidime drug-level study in melioidosis, a systematic review of vonoprazan-type acid blockers vs PPIs on antithrombotics and an FDA adverse event comparison of fezolinetant and elinzanetant round it out. An industry-linked cost model of HAE attack treatments was skipped.",
-   "bottom_line": [
-    "A new ESC consensus says DOAC levels aren't for routine use but can help in major bleeding, urgent surgery, possible thrombolysis and frail or multimorbid patients. Use a drug-calibrated anti-Xa level (or dilute thrombin time for dabigatran) rather than PT/aPTT, and never hold 4F-PCC in a life-threatening bleed waiting for the result.",
-    "In 2,418 ambulance bradycardia cases (median age 77), only 18% got atropine and 6% epinephrine, and atropine came a median 51–68 minutes after the call. In the ED, give atropine 1 mg IV every 3–5 minutes (max 3 mg), move quickly to an epinephrine infusion or pacing if it fails, and look for a drug cause such as beta-blocker, calcium channel blocker or digoxin toxicity, or hyperkalemia.",
-    "In melioidosis, standard ceftazidime doses gave levels far above the MIC, and neurotoxicity tracked with concentration (16% with intermittent dosing vs 4% with continuous infusion). In a confused patient with poor renal function on ceftazidime or cefepime, think beta-lactam neurotoxicity and check that continuation doses are renally adjusted."
-   ],
-   "articles": [
-    {
-     "topic": "Anticoagulant reversal / DOAC levels",
-     "study_type": "Clinical consensus statement (ESC, Delphi)",
-     "takeaway": "European cardiology groups define when measuring DOAC or warfarin levels can actually guide acute decisions",
-     "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
-     "journal": "Eur Heart J Cardiovasc Pharmacother",
-     "pub_date": "Dec 2026",
-     "population": "Expert panel from the ESC Working Groups on Cardiovascular Pharmacotherapy and on Thrombosis, covering patients on DOACs or vitamin K antagonists; evidence framed by PICO questions and graded by Oxford CEBM levels",
-     "pmid": "43213304",
-     "summary": "DOACs were approved at fixed doses without monitoring, but on-treatment levels vary a lot between patients. Mostly this doesn't matter, but the panel identifies settings where a level may change management: major bleeding, thrombosis on treatment, urgent procedures, candidates for thrombolysis and older or multimorbid patients. It reviews how routine coagulation tests and drug-specific lab assays perform for DOACs and warfarin and where each falls short, then sets out Delphi-based consensus statements and evidence gaps. The abstract doesn't list specific level thresholds, so those need the full text.",
-     "why": "This is the framework behind Thursday's point-of-care apixaban test. In the ED, a normal PT or aPTT doesn't rule out a clinically important factor Xa inhibitor level; a drug-calibrated anti-Xa assay does, and many protocols use about 50 ng/mL as the reversal threshold in serious bleeding and 30 ng/mL before urgent surgery. Pharmacists can push labs to offer calibrated levels 24/7 while making sure reversal with 4F-PCC is never delayed for a result in a life-threatening bleed."
-    },
-    {
-     "topic": "Neuro emergencies / Traumatic brain injury",
-     "study_type": "Guideline update (TCCC Change 25-5)",
-     "takeaway": "The 2026 combat TBI guideline replaces crystalloid with plasma and updates TXA, hypertonic saline and seizure prophylaxis",
-     "title": "Traumatic Brain Injury in Tactical Combat Casualty Care 2026: TCCC Change 25-5 15 August 2026.",
-     "journal": "J Spec Oper Med",
-     "pub_date": "Dec 2026",
-     "population": "Moderate or severe TBI in combat casualties; multidisciplinary working group, approved by at least 75% of voting members of the Committee on Tactical Combat Casualty Care",
-     "pmid": "43212670",
-     "summary": "The group reviewed nine clinical questions covering triage, oxygenation thresholds, blood pressure goals, resuscitation fluids, seizure prophylaxis, antibiotics, tranexamic acid, hypertonic saline and evacuation timing. The main changes are clearer initial and repeat neurologic exam criteria, clarified steps to prevent and treat raised intracranial pressure, defined evacuation timelines and plasma instead of crystalloid for resuscitation. The abstract doesn't give the updated doses or targets, so those need the full guideline.",
-     "why": "Military TBI guidance often previews civilian prehospital and ED practice. The drug pieces an ED pharmacist owns are the same: TXA within 3 hours of injury, hypertonic saline ready for signs of herniation (for example, 3% bolus or 23.4% through a central line), a seizure prophylaxis agent such as levetiracetam, and blood products rather than large crystalloid volumes in hypotensive head-injured patients. Check the full text before changing order sets."
-    },
-    {
-     "topic": "Resuscitation / Symptomatic bradycardia",
-     "study_type": "Retrospective cohort (state ambulance service)",
-     "takeaway": "Paramedics gave atropine in under one in five bradycardia cases, and rural patients waited longer for it",
-     "title": "Prehospital treatment of symptomatic bradycardia: A retrospective observational study.",
-     "journal": "Paramedicine",
-     "pub_date": "Sep 2026",
-     "population": "2,418 adults (median age 77, 58% male) with clinically significant symptomatic bradycardia attended by Queensland Ambulance Service paramedics, Australia, 2023",
-     "pmid": "43213427",
-     "summary": "Atropine was given in 18% of cases and epinephrine in 6%, and transcutaneous pacing was used in 10% of patients who got atropine. Median heart rate rose from 40 to 60 beats per minute after treatment. Remote areas had faster ambulance arrival (median 14.8 vs 18.2 minutes) but a longer gap from call to atropine (67.6 vs 51.3 minutes), likely reflecting fewer critical care paramedics. The design is descriptive and doesn't link treatment to outcomes.",
-     "why": "Many of these older patients will arrive in the ED still bradycardic, often from medications. Keep atropine 1 mg IV every 3–5 minutes (max 3 mg) as first-line, with an epinephrine infusion (about 2–10 mcg/min) or pacing when it fails, and screen early for treatable drug causes: calcium and high-dose insulin for calcium channel blocker toxicity, glucagon for beta-blockers, digoxin immune Fab, and calcium for hyperkalemia or BRASH physiology."
-    },
-    {
-     "topic": "Acute pain / IV NSAIDs",
-     "study_type": "Post-authorisation safety study (prospective cohort)",
-     "takeaway": "IV bolus diclofenac had few serious adverse events, but over half of patients had a listed contraindication or warning",
-     "title": "Enhancing Pharmacovigilance Through Bespoke Real-World Data Collection: A Case Study from an Observational Post-authorisation Safety Study of IV Bolus Diclofenac Use in the UK Secondary Care Setting.",
-     "journal": "Drug Saf",
-     "pub_date": "Dec 2026",
-     "population": "1,592 adults given IV bolus diclofenac (Akis) for postoperative pain, UK hospitals recruited through NIHR research networks, May 2022–Dec 2024",
-     "pmid": "43212383",
-     "summary": "Data were abstracted from medical records onto study-specific forms rather than relying on routine databases. The most common adverse events were pain (2.6%), vomiting (1.0%) and nausea (0.9%), and serious adverse events totaled 2.7%, with urinary retention the most frequent at 0.5%. Notably, 56% of patients had at least one condition listed as a contraindication or special warning in the product label. It's a surgical population followed only short term, and the study was a regulatory requirement for the product.",
-     "why": "The striking number is how often an IV NSAID was given to patients with a labeled reason for caution, which is just as common with ketorolac in the ED. Screen for kidney injury, GI bleeding history, anticoagulants, heart failure and late pregnancy before IV NSAIDs, and remember the analgesic ceiling: ketorolac 10–15 mg IV works as well as 30 mg."
-    },
-    {
-     "topic": "Antimicrobial dosing / Ceftazidime levels",
-     "study_type": "Retrospective TDM cohort",
-     "takeaway": "Standard ceftazidime doses for melioidosis overshot the MIC by about 40-fold, and higher levels went with neurotoxicity",
-     "title": "Ceftazidime therapeutic drug monitoring in patients with melioidosis.",
-     "journal": "J Antimicrob Chemother",
-     "pub_date": "Dec 2026",
-     "population": "122 patients with culture-confirmed melioidosis (31 on intermittent dosing with troughs, 91 on continuous infusion with steady-state levels), Cairns Hospital, Queensland, Australia",
-     "pmid": "43212728",
-     "summary": "Median free ceftazidime concentration-to-MIC ratios were 37.7 with intermittent dosing and 47.5 with continuous infusion, far above usual targets. Neurotoxicity occurred in 16% (5 of 31) with intermittent dosing and 4% (4 of 91) with continuous infusion, and it correlated with serum concentration. Levels weren't linked to later relapse. It's a single-center study in one region's B. pseudomallei, and the authors suggest TDM-guided dose reductions rather than a fixed rule.",
-     "why": "Melioidosis is rare in the US, but the lesson applies to every cephalosporin: confusion, myoclonus or nonconvulsive seizures in a patient with reduced kidney function on ceftazidime or cefepime may be the drug. Give the full first dose in the ED, then make sure continuation doses are adjusted for renal function, prefer extended or continuous infusion where possible, and use beta-lactam levels when available."
-    },
-    {
-     "topic": "Cardiology / GI protection on antithrombotics",
-     "study_type": "Systematic review (23 studies, 3 RCTs)",
-     "takeaway": "There's no good evidence that vonoprazan-type acid blockers prevent bleeding on antithrombotics better than PPIs",
-     "title": "Potassium-Competitive Acid Blockers Versus Proton Pump Inhibitors for Gastrointestinal Bleeding Prevention in Adults Receiving Antithrombotic Therapy: A Systematic Review.",
-     "journal": "J Gastroenterol Hepatol",
-     "pub_date": "Dec 2026",
-     "population": "23 studies (3 RCTs) of adults on antiplatelets or anticoagulants comparing potassium-competitive acid blockers with PPIs, searched through Oct 2026",
-     "pmid": "43212740",
-     "summary": "After gastric endoscopic submucosal dissection, neither the one RCT (RR 1.63, 95% CI 0.56–4.69) nor pooled observational data (RR 0.86, 0.31–2.39) showed less delayed bleeding with P-CABs. After PCI, the largest cohort found no difference in upper GI bleeding (HR 1.17, 0.62–2.19), while an overlapping MI cohort reported less combined bleeding (HR 0.72). Other long-term cohorts ranged from HR 0.22 to 0.88, and overall certainty was very low. The authors don't support routinely swapping PPIs for P-CABs.",
-     "why": "Vonoprazan is now on US shelves and marketed as a stronger acid blocker, so expect questions about switching patients on DAPT or a DOAC. For GI protection on antithrombotics, a standard PPI (for example, pantoprazole 40 mg daily, which avoids the clopidogrel interaction concern with omeprazole) remains the evidence-based choice."
-    },
-    {
-     "topic": "Medication safety / Neurokinin antagonists",
-     "study_type": "Pharmacovigilance study (FAERS)",
-     "takeaway": "Fezolinetant reports clustered around liver injury, while elinzanetant reports were mostly sleepiness, dizziness and seizures",
-     "title": "Safety of non-hormonal neurokinin receptor antagonists for the treatment of menopausal vasomotor symptoms: A real-world study based on the FAERS database.",
-     "journal": "Int J Gynaecol Obstet",
-     "pub_date": "Dec 2026",
-     "population": "2,314 fezolinetant and 256 elinzanetant FDA Adverse Event Reporting System reports in women, Apr 2023–Jun 2026",
-     "pmid": "43212680",
-     "summary": "Signals had to pass all four disproportionality methods. Fezolinetant had 26 signals, led by raised ALT, AST and other liver test abnormalities, plus insomnia, nightmares and abnormal dreams. Elinzanetant had 6, led by somnolence, dizziness, vertigo, seizure and liver enzyme rises. Median time to onset was about 20 days for fezolinetant and half a day for elinzanetant, and both showed an early-onset pattern. FAERS can't give true rates or prove causation.",
-     "why": "These menopause drugs are new enough to be missed on medication reconciliation. In a woman with jaundice, unexplained liver tests or a first seizure, ask about them; fezolinetant already carries an FDA boxed warning for liver injury. Watch interactions at discharge too: fezolinetant is contraindicated with CYP1A2 inhibitors such as ciprofloxacin or fluvoxamine, and elinzanetant is cleared by CYP3A4, so strong inhibitors like clarithromycin can raise levels."
     }
    ]
   }
